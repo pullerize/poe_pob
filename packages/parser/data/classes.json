@@ -1,0 +1,74 @@
+[
+  {
+    "id": "warrior",
+    "name": "Warrior",
+    "nameRu": "Воин",
+    "baseStr": 25,
+    "baseDex": 14,
+    "baseInt": 11,
+    "ascendancies": [
+      "titan",
+      "warbringer"
+    ]
+  },
+  {
+    "id": "ranger",
+    "name": "Ranger",
+    "nameRu": "Охотница",
+    "baseStr": 14,
+    "baseDex": 25,
+    "baseInt": 11,
+    "ascendancies": [
+      "deadeye",
+      "pathfinder"
+    ]
+  },
+  {
+    "id": "witch",
+    "name": "Witch",
+    "nameRu": "Ведьма",
+    "baseStr": 11,
+    "baseDex": 14,
+    "baseInt": 25,
+    "ascendancies": [
+      "bloodmage",
+      "infernalist"
+    ]
+  },
+  {
+    "id": "mercenary",
+    "name": "Mercenary",
+    "nameRu": "Наёмник",
+    "baseStr": 18,
+    "baseDex": 18,
+    "baseInt": 14,
+    "ascendancies": [
+      "witchhunter",
+      "gemling"
+    ]
+  },
+  {
+    "id": "monk",
+    "name": "Monk",
+    "nameRu": "Монах",
+    "baseStr": 14,
+    "baseDex": 18,
+    "baseInt": 18,
+    "ascendancies": [
+      "invoker",
+      "acolyte"
+    ]
+  },
+  {
+    "id": "sorceress",
+    "name": "Sorceress",
+    "nameRu": "Волшебница",
+    "baseStr": 11,
+    "baseDex": 18,
+    "baseInt": 21,
+    "ascendancies": [
+      "stormweaver",
+      "chronomancer"
+    ]
+  }
+]

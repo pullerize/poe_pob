@@ -1,0 +1,422 @@
+[
+  {
+    "id": "",
+    "name": "Когти",
+    "category": "claws",
+    "properties": {
+      "name": "Когти",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар когтями"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "claws",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Когти",
+      "melee_skills": "Удар когтями"
+    }
+  },
+  {
+    "id": "",
+    "name": "Когти",
+    "category": "claws",
+    "properties": {
+      "name": "Когти",
+      "off_hand": "Когти",
+      "melee_skills": "Удар когтями"
+    }
+  },
+  {
+    "id": "",
+    "name": "Кинжалы",
+    "category": "daggers",
+    "properties": {
+      "name": "Кинжалы",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар кинжалом"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "daggers",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Кинжалы",
+      "melee_skills": "Удар кинжалом"
+    }
+  },
+  {
+    "id": "",
+    "name": "Кинжалы",
+    "category": "daggers",
+    "properties": {
+      "name": "Кинжалы",
+      "off_hand": "Кинжалы",
+      "melee_skills": "Удар кинжалом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные мечи",
+    "category": "one_hand_swords",
+    "properties": {
+      "name": "Одноручные мечи",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "one_hand_swords",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Одноручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные мечи",
+    "category": "one_hand_swords",
+    "properties": {
+      "name": "Одноручные мечи",
+      "off_hand": "Одноручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные мечи",
+    "category": "one_hand_swords",
+    "properties": {
+      "name": "Двуручные мечи",
+      "off_hand": "Одноручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные мечи",
+    "category": "one_hand_swords",
+    "properties": {
+      "name": "Одноручные мечи",
+      "off_hand": "Двуручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные топоры",
+    "category": "one_hand_axes",
+    "properties": {
+      "name": "Одноручные топоры",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "one_hand_axes",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Одноручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные топоры",
+    "category": "one_hand_axes",
+    "properties": {
+      "name": "Одноручные топоры",
+      "off_hand": "Одноручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные топоры",
+    "category": "one_hand_axes",
+    "properties": {
+      "name": "Двуручные топоры",
+      "off_hand": "Одноручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные топоры",
+    "category": "one_hand_axes",
+    "properties": {
+      "name": "Одноручные топоры",
+      "off_hand": "Двуручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные булавы",
+    "category": "one_hand_maces",
+    "properties": {
+      "name": "Одноручные булавы",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "one_hand_maces",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Одноручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные булавы",
+    "category": "one_hand_maces",
+    "properties": {
+      "name": "Одноручные булавы",
+      "off_hand": "Одноручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные булавы",
+    "category": "one_hand_maces",
+    "properties": {
+      "name": "Двуручные булавы",
+      "off_hand": "Одноручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные булавы",
+    "category": "one_hand_maces",
+    "properties": {
+      "name": "Одноручные булавы",
+      "off_hand": "Двуручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "",
+    "name": "Копья",
+    "category": "spears",
+    "properties": {
+      "name": "Копья",
+      "off_hand": "Баклеры",
+      "melee_skills": "Удар копьём, Бросок копья"
+    }
+  },
+  {
+    "id": "",
+    "name": "Копья",
+    "category": "spears",
+    "properties": {
+      "name": "Копья",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар копьём, Бросок копья"
+    }
+  },
+  {
+    "id": "",
+    "name": "Кистени",
+    "category": "flails",
+    "properties": {
+      "name": "Кистени",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар кистенем"
+    }
+  },
+  {
+    "id": "",
+    "name": "Луки",
+    "category": "bows",
+    "properties": {
+      "name": "Луки",
+      "off_hand": "Unarmed",
+      "melee_skills": "Выстрел из лука"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные мечи",
+    "category": "two_hand_swords",
+    "properties": {
+      "name": "Двуручные мечи",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные мечи",
+    "category": "two_hand_swords",
+    "properties": {
+      "name": "Двуручные мечи",
+      "off_hand": "Двуручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные мечи",
+    "category": "two_hand_swords",
+    "properties": {
+      "name": "Двуручные мечи",
+      "off_hand": "Одноручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные мечи",
+    "category": "two_hand_swords",
+    "properties": {
+      "name": "Одноручные мечи",
+      "off_hand": "Двуручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "two_hand_swords",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Двуручные мечи",
+      "melee_skills": "Удар мечом"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные топоры",
+    "category": "two_hand_axes",
+    "properties": {
+      "name": "Двуручные топоры",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные топоры",
+    "category": "two_hand_axes",
+    "properties": {
+      "name": "Двуручные топоры",
+      "off_hand": "Двуручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные топоры",
+    "category": "two_hand_axes",
+    "properties": {
+      "name": "Двуручные топоры",
+      "off_hand": "Одноручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные топоры",
+    "category": "two_hand_axes",
+    "properties": {
+      "name": "Одноручные топоры",
+      "off_hand": "Двуручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "two_hand_axes",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Двуручные топоры",
+      "melee_skills": "Удар топором"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные булавы",
+    "category": "two_hand_maces",
+    "properties": {
+      "name": "Двуручные булавы",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные булавы",
+    "category": "two_hand_maces",
+    "properties": {
+      "name": "Двуручные булавы",
+      "off_hand": "Двуручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Двуручные булавы",
+    "category": "two_hand_maces",
+    "properties": {
+      "name": "Двуручные булавы",
+      "off_hand": "Одноручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Одноручные булавы",
+    "category": "two_hand_maces",
+    "properties": {
+      "name": "Одноручные булавы",
+      "off_hand": "Двуручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "Unarmed",
+    "name": "Unarmed",
+    "category": "two_hand_maces",
+    "properties": {
+      "name": "Unarmed",
+      "off_hand": "Двуручные булавы",
+      "melee_skills": "Удар булавой"
+    }
+  },
+  {
+    "id": "_",
+    "name": "Боевые посохи",
+    "category": "quarterstaves",
+    "properties": {
+      "name": "Боевые посохи",
+      "off_hand": "Unarmed",
+      "melee_skills": "Удар посохом"
+    }
+  },
+  {
+    "id": "",
+    "name": "Самострелы",
+    "category": "crossbows",
+    "properties": {
+      "name": "Самострелы",
+      "off_hand": "Unarmed",
+      "melee_skills": "Выстрел из самострела"
+    }
+  }
+]

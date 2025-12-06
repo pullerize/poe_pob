@@ -1,0 +1,333 @@
+[
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Монстры Бездны даруют увеличенное на (50–100)% количество опытаmap map item drop chance +% [20]map pack size +% [16]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Бездны содержат дополнительных провалов: (2–3)map item drop rarity +% [25]map map item drop chance +% [20]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "(50–100)% увеличение количества монстров, порождаемых Безднамиmap map item drop chance +% [20]map pack size +% [12]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Бездны содержат дополнительных провалов: (14–18)Область захвачена монстрами Бездныmap abyss num additional rare monsters [3]map map item drop chance +% [25]map pack size +% [10]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Бездны ведут к боссу Бездныmap item drop rarity +% [25]map map item drop chance +% [10]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "В области можно встретить дополнительную Царевну инкубатораmap map item drop chance +% [25]map pack size +% [12]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Провалы Бездны с (50–80)% шансом могут породить как минимум волшебных монстровТрещины Бездны с (40–60)% шансом могут породить как минимум волшебных монстровmap map item drop chance +% [25]map number of magic packs +% [40]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Бездны ведут к Глубинам Бездныmap item drop rarity +% [25]map map item drop chance +% [20]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Увеличение сложности монстров Бездны и наград с них за каждый закрытый провал Бездныmap map item drop chance +% [20]map pack size +% [12]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Провалы Бездны в области всегда содержат наградыmap map item drop chance +% [25]map number of magic packs +% [40]map number of rare packs +% [30]"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+    "category": "waystones",
+    "properties": {
+      "name": "{Глубинный}{Глубинная}{Глубинное}{Глубинные}{Глубинные}{Глубинные}",
+      "pre/suf": "Префикс",
+      "description": "Естественные редкие обитатели области обладают 1 дополнительным свойством Бездныmap map item drop chance +% [25]map number of rare packs +% [30]"
+    }
+  },
+  {
+    "id": "",
+    "name": "поглощения",
+    "category": "waystones",
+    "properties": {
+      "name": "поглощения",
+      "pre/suf": "Суффикс",
+      "description": "Естественные редкие обитатели области пожирают души убитых в их присутствии монстровИгроки крадут поглощаемые души убитых редких монстров в областиmap map item drop chance +% [25]map pack size +% [18]"
+    }
+  },
+  {
+    "id": "",
+    "name": "цикличности",
+    "category": "waystones",
+    "properties": {
+      "name": "цикличности",
+      "pre/suf": "Суффикс",
+      "description": "Игроки и их приспешники не наносят урона в течение 3 из каждых 10 секундmap map item drop chance +% [40]map number of rare packs +% [50]"
+    }
+  },
+  {
+    "id": "",
+    "name": "замедления",
+    "category": "waystones",
+    "properties": {
+      "name": "замедления",
+      "pre/suf": "Суффикс",
+      "description": "Игроки имеют на 3% меньше скорости передвижения и скорости умений за каждое недавнее использование ими уменийmap item drop rarity +% [45]map map item drop chance +% [25]"
+    }
+  },
+  {
+    "id": "",
+    "name": "хватки",
+    "category": "waystones",
+    "properties": {
+      "name": "хватки",
+      "pre/suf": "Суффикс",
+      "description": "Монстры накладывают цепких лиан при нанесении удара: 1map map item drop chance +% [30]map pack size +% [22]"
+    }
+  },
+  {
+    "id": "",
+    "name": "возмездия",
+    "category": "waystones",
+    "properties": {
+      "name": "возмездия",
+      "pre/suf": "Суффикс",
+      "description": "Игроки обрекаются на смерть на 10 секунд(-ы)после убийства редкого или уникального монстраmap item drop quantity +% [0]map item drop rarity +% [40]map map item drop chance +% [25]map pack size +% [10]"
+    }
+  },
+  {
+    "id": "",
+    "name": "вытягивания",
+    "category": "waystones",
+    "properties": {
+      "name": "вытягивания",
+      "pre/suf": "Суффикс",
+      "description": "Область содержит участки вытягивающей ману землиmap ground effect patches per 100 tiles [10]map ground effect radius [16]map ground mana siphoning base lightning damage to deal per minute [7200]map ground mana siphoning mana degeneration per minute [1200]map map item drop chance +% [35]map pack size +% [18]"
+    }
+  },
+  {
+    "id": "",
+    "name": "единства",
+    "category": "waystones",
+    "properties": {
+      "name": "единства",
+      "pre/suf": "Суффикс",
+      "description": "Группы естественных обитателей области обладают единением душmap map item drop chance +% [20]map monsters actor scale +% granted to pack members on death [3]map monsters damage +% granted to pack members on death [5]map pack size +% [22]"
+    }
+  },
+  {
+    "id": "",
+    "name": "единства",
+    "category": "waystones",
+    "properties": {
+      "name": "единства",
+      "pre/suf": "Суффикс",
+      "description": "Естественные редкие обитатели области обладают единением душ с боссом картыmap map item drop chance +% [25]map number of rare packs +% [50]"
+    }
+  },
+  {
+    "id": "16",
+    "name": "16",
+    "category": "waystones",
+    "properties": {
+      "name": "16",
+      "resist_penalty": "-10"
+    }
+  },
+  {
+    "id": "33",
+    "name": "33",
+    "category": "waystones",
+    "properties": {
+      "name": "33",
+      "resist_penalty": "-20"
+    }
+  },
+  {
+    "id": "45",
+    "name": "45",
+    "category": "waystones",
+    "properties": {
+      "name": "45",
+      "resist_penalty": "-30"
+    }
+  },
+  {
+    "id": "54",
+    "name": "54",
+    "category": "waystones",
+    "properties": {
+      "name": "54",
+      "resist_penalty": "-40"
+    }
+  },
+  {
+    "id": "60",
+    "name": "60",
+    "category": "waystones",
+    "properties": {
+      "name": "60",
+      "resist_penalty": "-50"
+    }
+  },
+  {
+    "id": "65",
+    "name": "65",
+    "category": "waystones",
+    "properties": {
+      "name": "65",
+      "resist_penalty": "-60"
+    }
+  },
+  {
+    "id": "",
+    "name": "фрагментов",
+    "category": "map_fragments",
+    "properties": {
+      "name": "фрагментов",
+      "уровень": "1",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (6–7)% шанс удвоить содержащиеся в них фрагменты карт",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "частей",
+    "category": "map_fragments",
+    "properties": {
+      "name": "частей",
+      "уровень": "45",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (8–9)% шанс удвоить содержащиеся в них фрагменты карт",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "кусочков",
+    "category": "map_fragments",
+    "properties": {
+      "name": "кусочков",
+      "уровень": "75",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (10–12)% шанс удвоить содержащиеся в них фрагменты карт",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "целости",
+    "category": "map_fragments",
+    "properties": {
+      "name": "целости",
+      "уровень": "83",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (13–15)% шанс удвоить содержащиеся в них фрагменты карт",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "знаков",
+    "category": "map_fragments",
+    "properties": {
+      "name": "знаков",
+      "уровень": "68",
+      "domain": "Sentinel",
+      "pre/suf": "Суффикс",
+      "description": "(2–2.5)% шанс выпадения фрагментов с усиленных враговlocal sentinel drone difficulty + [4]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "знаков",
+    "category": "map_fragments",
+    "properties": {
+      "name": "знаков",
+      "уровень": "75",
+      "domain": "Sentinel",
+      "pre/suf": "Суффикс",
+      "description": "(2.6–3)% шанс выпадения фрагментов с усиленных враговlocal sentinel drone difficulty + [6]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "знаков",
+    "category": "map_fragments",
+    "properties": {
+      "name": "знаков",
+      "уровень": "80",
+      "domain": "Sentinel",
+      "pre/suf": "Суффикс",
+      "description": "(3.1–4)% шанс выпадения фрагментов с усиленных враговlocal sentinel drone difficulty + [8]",
+      "weight": ""
+    }
+  }
+]

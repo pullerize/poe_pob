@@ -1,0 +1,1574 @@
+[
+  {
+    "url": "?s=Data%5CMods%2F{{{Code}}}",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/1db71573834c56517cb6b1d7bb80d72dcf8241efb9d75ce7706affe8269ad6f8",
+    "name": "(10–20)% снижение требований к характеристикам",
+    "Family": "LocalAttributeRequirements",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local attribute requirements +% Min: -20 Max: -10 Область",
+    "Spawn Tags": "armour: 1 onehand: 1 twohand: 1",
+    "rawText": "(10–20)% снижение требований к характеристикам   \nFamilyLocalAttributeRequirements\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal attribute requirements +% Min: -20 Max: -10 Область\nSpawn Tagsarmour: 1 onehand: 1 twohand: 1",
+    "modValues": [
+      "(10–20)"
+    ],
+    "tags": [
+      "Min: -20",
+      "Max: -10",
+      "Область",
+      "armour: 1",
+      "onehand: 1",
+      "twohand: 1"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/f0cd716f43a4017a32812ae3aa2fb404cc52b96d4131a7519936e46322073b0a",
+    "name": "(15–25)% увеличение физического урона",
+    "Family": "LocalPhysicalDamagePercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local physical damage +% Min: 15 Max: 25 Область",
+    "Spawn Tags": "weapon: 1",
+    "Craft Tags": "physical_damage damage physical attack",
+    "rawText": "(15–25)% увеличение физического урона   \nFamilyLocalPhysicalDamagePercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal physical damage +% Min: 15 Max: 25 Область\nSpawn Tagsweapon: 1 \nCraft Tagsphysical_damage damage physical attack",
+    "modValues": [
+      "(15–25)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 25",
+      "Область",
+      "weapon: 1",
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/58bbc24bd0caa5dd9d3345161773437b3f4ee488d3a10feb40493be79558ed81",
+    "name": "Добавляет от (9–14) до (15–22) урона от огня",
+    "Family": "FireDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local maximum added fire damage Min: 15 Max: 22 Областьlocal minimum added fire damage Min: 9 Max: 14 Область",
+    "Craft Tags": "elemental_damage Урон Стихийный Огонь Атака",
+    "rawText": "Добавляет от (9–14) до (15–22) урона от огня   \nFamilyFireDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal maximum added fire damage Min: 15 Max: 22 Областьlocal minimum added fire damage Min: 9 Max: 14 Область\nCraft Tagselemental_damage Урон Стихийный Огонь Атака",
+    "modValues": [
+      "(9–14)",
+      "(15–22)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 22",
+      "Область",
+      "Min: 9",
+      "Max: 14",
+      "Область",
+      "elemental_damage",
+      "Урон",
+      "Стихийный",
+      "Огонь",
+      "Атака"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalAddedColdDamage1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/e05fd5df907e19afaf0f1da6a811d97672c77e12651f8b8e20688c6252f1034a",
+    "name": "Добавляет от (1–2) до (29–43) урона от молнии",
+    "Family": "LightningDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local maximum added lightning damage Min: 29 Max: 43 Областьlocal minimum added lightning damage Min: 1 Max: 2 Область",
+    "Spawn Tags": "bow: 1 one_hand_weapon: 1",
+    "Craft Tags": "elemental_damage Урон Стихийный Молния Атака",
+    "rawText": "Добавляет от (1–2) до (29–43) урона от молнии   \nFamilyLightningDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal maximum added lightning damage Min: 29 Max: 43 Областьlocal minimum added lightning damage Min: 1 Max: 2 Область\nSpawn Tagsbow: 1 one_hand_weapon: 1 \nCraft Tagselemental_damage Урон Стихийный Молния Атака",
+    "modValues": [
+      "(1–2)",
+      "(29–43)"
+    ],
+    "tags": [
+      "Min: 29",
+      "Max: 43",
+      "Область",
+      "Min: 1",
+      "Max: 2",
+      "Область",
+      "bow: 1",
+      "one_hand_weapon: 1",
+      "elemental_damage",
+      "Урон",
+      "Стихийный",
+      "Молния",
+      "Атака"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalAddedChaosDamage1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/564eaa106915771851812fe66e8a531daa9b0191b2d2be9ed4615696f4618ea1",
+    "name": "(6–8)% повышение скорости атаки",
+    "Family": "IncreasedAttackSpeed",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local attack speed +% Min: 6 Max: 8 Область",
+    "Craft Tags": "Атака Скорость",
+    "rawText": "(6–8)% повышение скорости атаки   \nFamilyIncreasedAttackSpeed\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal attack speed +% Min: 6 Max: 8 Область\nCraft TagsАтака Скорость",
+    "modValues": [
+      "(6–8)"
+    ],
+    "tags": [
+      "Min: 6",
+      "Max: 8",
+      "Область",
+      "Атака",
+      "Скорость"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/e323add1fb15a4df2d972ccc7bbaa36e4dea2ca7090238ea44c56b7925920f75",
+    "name": "+(5–10)% к бонусу критического урона",
+    "Family": "CriticalStrikeMultiplier",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local critical strike multiplier + Min: 5 Max: 10 Область",
+    "Spawn Tags": "weapon: 1",
+    "Craft Tags": "damage attack critical",
+    "rawText": "+(5–10)% к бонусу критического урона   \nFamilyCriticalStrikeMultiplier\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal critical strike multiplier + Min: 5 Max: 10 Область\nSpawn Tagsweapon: 1 \nCraft Tagsdamage attack critical",
+    "modValues": [
+      "+(5–10)"
+    ],
+    "tags": [
+      "Min: 5",
+      "Max: 10",
+      "Область",
+      "weapon: 1",
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/915c39a831d357006eb13a1ddb19bc31434537b1da925acf62774afd6694ee00",
+    "name": "(20–30)% увеличение урона от стихий от умений атак",
+    "Family": "IncreasedWeaponElementalDamagePercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "elemental damage with attack skills +% Min: 20 Max: 30 Global",
+    "Craft Tags": "elemental_damage Урон Стихийный Атака",
+    "rawText": "(20–30)% увеличение урона от стихий от умений атак   \nFamilyIncreasedWeaponElementalDamagePercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatselemental damage with attack skills +% Min: 20 Max: 30 Global\nCraft Tagselemental_damage Урон Стихийный Атака",
+    "modValues": [
+      "(20–30)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 30",
+      "Global",
+      "elemental_damage",
+      "Урон",
+      "Стихийный",
+      "Атака"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/9874f3dbae8b53315d905fe5603fc3b4656e51c18b6879f98f7a9b5c80e52bce",
+    "name": "+1 к уровню всех камней умений чар огня",
+    "Family": "IncreaseSocketedGemLevel",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "fire spell skill gem level + Min: 1 Max: 1 Global",
+    "Spawn Tags": "staff: 1 wand: 1",
+    "Adds Tags": "no_cold_spell_mods no_lightning_spell_mods no_chaos_spell_mods no_physical_spell_mods",
+    "Craft Tags": "elemental fire caster gem",
+    "rawText": "+1 к уровню всех камней умений чар огня   \nFamilyIncreaseSocketedGemLevel\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsfire spell skill gem level + Min: 1 Max: 1 Global\nSpawn Tagsstaff: 1 wand: 1 \nAdds Tagsno_cold_spell_mods no_lightning_spell_mods no_chaos_spell_mods no_physical_spell_mods \nCraft Tagselemental fire caster gem",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "staff: 1",
+      "wand: 1",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods",
+      "elemental",
+      "fire",
+      "caster",
+      "gem"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/bb9a4f19100c7a6c7891a272a2d5cfb1dad1fc49aed8e36d3fe31ba61e0b7775",
+    "name": "+1 к уровню всех камней умений чар холода",
+    "Family": "IncreaseSocketedGemLevel",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "cold spell skill gem level + Min: 1 Max: 1 Global",
+    "Spawn Tags": "staff: 1 wand: 1",
+    "Adds Tags": "no_fire_spell_mods no_lightning_spell_mods no_chaos_spell_mods no_physical_spell_mods",
+    "Craft Tags": "elemental cold caster gem",
+    "rawText": "+1 к уровню всех камней умений чар холода   \nFamilyIncreaseSocketedGemLevel\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatscold spell skill gem level + Min: 1 Max: 1 Global\nSpawn Tagsstaff: 1 wand: 1 \nAdds Tagsno_fire_spell_mods no_lightning_spell_mods no_chaos_spell_mods no_physical_spell_mods \nCraft Tagselemental cold caster gem",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "staff: 1",
+      "wand: 1",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods",
+      "elemental",
+      "cold",
+      "caster",
+      "gem"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a1b6702b05ea9b37166d7f12ba17bf856f77d11571e21b47d487dc6f041082e4",
+    "name": "+1 к уровню всех камней умений чар молнии",
+    "Family": "IncreaseSocketedGemLevel",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "lightning spell skill gem level + Min: 1 Max: 1 Global",
+    "Spawn Tags": "staff: 1 wand: 1",
+    "Adds Tags": "no_fire_spell_mods no_cold_spell_mods no_chaos_spell_mods no_physical_spell_mods",
+    "Craft Tags": "elemental lightning caster gem",
+    "rawText": "+1 к уровню всех камней умений чар молнии   \nFamilyIncreaseSocketedGemLevel\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslightning spell skill gem level + Min: 1 Max: 1 Global\nSpawn Tagsstaff: 1 wand: 1 \nAdds Tagsno_fire_spell_mods no_cold_spell_mods no_chaos_spell_mods no_physical_spell_mods \nCraft Tagselemental lightning caster gem",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "staff: 1",
+      "wand: 1",
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods",
+      "elemental",
+      "lightning",
+      "caster",
+      "gem"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/14249068c46d2fe546a9eb9af0558723f29614fba4a43c9ca97252478f806e74",
+    "name": "+1 к уровню всех камней умений чар хаоса",
+    "Family": "IncreaseSocketedGemLevel",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "chaos spell skill gem level + Min: 1 Max: 1 Global",
+    "Spawn Tags": "staff: 1 wand: 1",
+    "Adds Tags": "no_fire_spell_mods no_cold_spell_mods no_lightning_spell_mods no_physical_spell_mods",
+    "Craft Tags": "chaos caster gem",
+    "rawText": "+1 к уровню всех камней умений чар хаоса   \nFamilyIncreaseSocketedGemLevel\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatschaos spell skill gem level + Min: 1 Max: 1 Global\nSpawn Tagsstaff: 1 wand: 1 \nAdds Tagsno_fire_spell_mods no_cold_spell_mods no_lightning_spell_mods no_physical_spell_mods \nCraft Tagschaos caster gem",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "staff: 1",
+      "wand: 1",
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "chaos",
+      "caster",
+      "gem"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/5bb9a9c1032a83a4dbf66ba4f0b77392c800baf2660dc6ad8185e9a6ad57dcc1",
+    "name": "+1 к уровню всех камней умений физических чар",
+    "Family": "IncreaseSocketedGemLevel",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "physical spell skill gem level + Min: 1 Max: 1 Global",
+    "Spawn Tags": "staff: 1 wand: 1",
+    "Adds Tags": "no_fire_spell_mods no_cold_spell_mods no_lightning_spell_mods no_chaos_spell_mods",
+    "Craft Tags": "Физический Чародейский Камень",
+    "rawText": "+1 к уровню всех камней умений физических чар   \nFamilyIncreaseSocketedGemLevel\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsphysical spell skill gem level + Min: 1 Max: 1 Global\nSpawn Tagsstaff: 1 wand: 1 \nAdds Tagsno_fire_spell_mods no_cold_spell_mods no_lightning_spell_mods no_chaos_spell_mods \nCraft TagsФизический Чародейский Камень",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "staff: 1",
+      "wand: 1",
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "Физический",
+      "Чародейский",
+      "Камень"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/9298aabacd50c0ea32ee8e19b139140f0d6cf1a6b12277d992ee8cfc5e018fc2",
+    "name": "(20–30)% увеличение урона от чар",
+    "Family": "WeaponCasterDamagePrefix",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "spell damage +% Min: 20 Max: 30 Global",
+    "Spawn Tags": "focus: 1 wand: 1",
+    "Craft Tags": "caster_damage damage caster",
+    "rawText": "(20–30)% увеличение урона от чар   \nFamilyWeaponCasterDamagePrefix\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsspell damage +% Min: 20 Max: 30 Global\nSpawn Tagsfocus: 1 wand: 1 \nCraft Tagscaster_damage damage caster",
+    "modValues": [
+      "(20–30)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 30",
+      "Global",
+      "focus: 1",
+      "wand: 1",
+      "caster_damage",
+      "damage",
+      "caster"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionIgniteChanceIncrease1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionFreezeDamageIncrease1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionShockChanceIncrease1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionSpellCriticalStrikeChance1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/b32711d01caa6d96b0e8c06af1fb3ae32aa2feb93896e2311430d420e7931c2b",
+    "name": "Дарует (20–25) здоровья за каждого убитого врага",
+    "Family": "LifeGainedFromEnemyDeath",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base life gained on enemy death Min: 20 Max: 25 Global",
+    "Spawn Tags": "quiver: 1 staff: 1 wand: 1",
+    "Craft Tags": "resource Здоровье",
+    "rawText": "Дарует (20–25) здоровья за каждого убитого врага   \nFamilyLifeGainedFromEnemyDeath\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase life gained on enemy death Min: 20 Max: 25 Global\nSpawn Tagsquiver: 1 staff: 1 wand: 1 \nCraft Tagsresource Здоровье",
+    "modValues": [
+      "(20–25)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 25",
+      "Global",
+      "quiver: 1",
+      "staff: 1",
+      "wand: 1",
+      "resource",
+      "Здоровье"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionManaGainedFromEnemyDeath1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/5fcfca080fee3e202447a86c463a58af9b1cba06ac2468f0c930ab16c7a10af5",
+    "name": "(10–15)% повышение скорости сотворения чар",
+    "Family": "IncreasedCastSpeed",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "base cast speed +% Min: 10 Max: 15 Global",
+    "Spawn Tags": "staff: 1 wand: 1",
+    "Craft Tags": "Чародейский Скорость",
+    "rawText": "(10–15)% повышение скорости сотворения чар   \nFamilyIncreasedCastSpeed\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsbase cast speed +% Min: 10 Max: 15 Global\nSpawn Tagsstaff: 1 wand: 1 \nCraft TagsЧародейский Скорость",
+    "modValues": [
+      "(10–15)"
+    ],
+    "tags": [
+      "Min: 10",
+      "Max: 15",
+      "Global",
+      "staff: 1",
+      "wand: 1",
+      "Чародейский",
+      "Скорость"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/ce45a089f62bf3eae686f30a1a215679fe54e21e4f6b3fa44d91ed4abc7993a1",
+    "name": "Вызывает увеличенное на (20–30)% накопление оглушения",
+    "Family": "StunDamageIncrease",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local hit damage stun multiplier +% Min: 20 Max: 30 Область",
+    "rawText": "Вызывает увеличенное на (20–30)% накопление оглушения   \nFamilyStunDamageIncrease\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal hit damage stun multiplier +% Min: 20 Max: 30 Область",
+    "modValues": [
+      "(20–30)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 30",
+      "Область"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalWeaponRangeIncrease1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalChanceToBleed1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a67a1511488c6f47ff9041f6b0ae93619a6b1fc652fc08d87d5efd5b03fed739",
+    "name": "Дарует 1 заряд(-ов) свирепости при нанесении удара",
+    "Family": "RageOnHit",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local gain X rage on hit Min: 1 Max: 1 Область",
+    "rawText": "Дарует 1 заряд(-ов) свирепости при нанесении удара   \nFamilyRageOnHit\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal gain X rage on hit Min: 1 Max: 1 Область",
+    "modValues": [
+      "1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Область"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/5e9e5fd10de6817ffb41da35a9d74c9458f71a0d78e521366a60efa8c9f4e568",
+    "name": "(15–25)% увеличение духа",
+    "Family": "LocalIncreasedSpiritPercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local spirit +% Min: 15 Max: 25 Область",
+    "Spawn Tags": "sceptre: 1",
+    "rawText": "(15–25)% увеличение духа   \nFamilyLocalIncreasedSpiritPercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal spirit +% Min: 15 Max: 25 Область\nSpawn Tagssceptre: 1",
+    "modValues": [
+      "(15–25)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 25",
+      "Область",
+      "sceptre: 1"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionAlliesInPresenceAllDamage1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionAlliesInPresenceIncreasedAttackSpeed1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionAlliesInPresenceIncreasedCastSpeed1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/447a758526d09aa43a4072dbccfe3660300a31d4f5f66aa77630973d1ad6f107",
+    "name": "(10–15)% увеличение дополнительного критического урона союзников в вашем присутствии",
+    "Family": "CriticalStrikeMultiplier",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "allies in presence critical strike multiplier + Min: 10 Max: 15 Global",
+    "Spawn Tags": "sceptre: 1",
+    "Craft Tags": "damage critical",
+    "rawText": "(10–15)% увеличение дополнительного критического урона союзников в вашем присутствии   \nFamilyCriticalStrikeMultiplier\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsallies in presence critical strike multiplier + Min: 10 Max: 15 Global\nSpawn Tagssceptre: 1 \nCraft Tagsdamage critical",
+    "modValues": [
+      "(10–15)"
+    ],
+    "tags": [
+      "Min: 10",
+      "Max: 15",
+      "Global",
+      "sceptre: 1",
+      "damage",
+      "critical"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalChanceToMaim1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/69155285d454fc391731b63e1a25e02bd4f2c3b44b94f5fd36c5367dbccf46b7",
+    "name": "(5–10)% шанс ослепить врагов при нанесении удара",
+    "Family": "BlindingHit",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local chance to blind on hit % Min: 5 Max: 10 Область",
+    "rawText": "(5–10)% шанс ослепить врагов при нанесении удара   \nFamilyBlindingHit\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal chance to blind on hit % Min: 5 Max: 10 Область",
+    "modValues": [
+      "(5–10)"
+    ],
+    "tags": [
+      "Min: 5",
+      "Max: 10",
+      "Область"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/8cf5d0e6657817d05901103368ebfd8defa26fd788602ac32d0b3ce75e73cb44",
+    "name": "Атаки луками выпускают дополнительную стрелу",
+    "Family": "AdditionalArrows",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "number of additional arrows Min: 1 Max: 1 Global",
+    "Spawn Tags": "bow: 1",
+    "Craft Tags": "attack",
+    "rawText": "Атаки луками выпускают дополнительную стрелу   \nFamilyAdditionalArrows\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsnumber of additional arrows Min: 1 Max: 1 Global\nSpawn Tagsbow: 1 \nCraft Tagsattack",
+    "modValues": [],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "bow: 1",
+      "attack"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/bbecf3704a8cd0e6aa850de2743e6e7e8313287cafc0b8bf212b507443003859",
+    "name": "(40–50)% увеличение урона от чар",
+    "Family": "WeaponCasterDamagePrefix",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "spell damage +% Min: 40 Max: 50 Global",
+    "Spawn Tags": "staff: 1",
+    "Craft Tags": "caster_damage Урон Чародейский",
+    "rawText": "(40–50)% увеличение урона от чар   \nFamilyWeaponCasterDamagePrefix\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsspell damage +% Min: 40 Max: 50 Global\nSpawn Tagsstaff: 1 \nCraft Tagscaster_damage Урон Чародейский",
+    "modValues": [
+      "(40–50)"
+    ],
+    "tags": [
+      "Min: 40",
+      "Max: 50",
+      "Global",
+      "staff: 1",
+      "caster_damage",
+      "Урон",
+      "Чародейский"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/d5675d646009f99d8d1923f423f5e58de31a828a3bc1d547943498b98c7b22cb",
+    "name": "Добавляет от (13–20) до (21–31) урона от огня",
+    "Family": "FireDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local maximum added fire damage Min: 21 Max: 31 Областьlocal minimum added fire damage Min: 13 Max: 20 Область",
+    "Spawn Tags": "bow: 0 two_hand_weapon: 1",
+    "Craft Tags": "elemental_damage damage elemental fire attack",
+    "rawText": "Добавляет от (13–20) до (21–31) урона от огня   \nFamilyFireDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal maximum added fire damage Min: 21 Max: 31 Областьlocal minimum added fire damage Min: 13 Max: 20 Область\nSpawn Tagsbow: 0 two_hand_weapon: 1 \nCraft Tagselemental_damage damage elemental fire attack",
+    "modValues": [
+      "(13–20)",
+      "(21–31)"
+    ],
+    "tags": [
+      "Min: 21",
+      "Max: 31",
+      "Область",
+      "Min: 13",
+      "Max: 20",
+      "Область",
+      "bow: 0",
+      "two_hand_weapon: 1",
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/9187c19b607a72275e122f1aa78be704c8ab63c0b098a06eb20656c322263056",
+    "name": "Добавляет от (11–17) до (18–26) урона от холода",
+    "Family": "ColdDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "local maximum added cold damage Min: 18 Max: 26 Областьlocal minimum added cold damage Min: 11 Max: 17 Область",
+    "Spawn Tags": "bow: 0 two_hand_weapon: 1",
+    "Craft Tags": "elemental_damage Урон Стихийный Холод Атака",
+    "rawText": "Добавляет от (11–17) до (18–26) урона от холода   \nFamilyColdDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatslocal maximum added cold damage Min: 18 Max: 26 Областьlocal minimum added cold damage Min: 11 Max: 17 Область\nSpawn Tagsbow: 0 two_hand_weapon: 1 \nCraft Tagselemental_damage Урон Стихийный Холод Атака",
+    "modValues": [
+      "(11–17)",
+      "(18–26)"
+    ],
+    "tags": [
+      "Min: 18",
+      "Max: 26",
+      "Область",
+      "Min: 11",
+      "Max: 17",
+      "Область",
+      "bow: 0",
+      "two_hand_weapon: 1",
+      "elemental_damage",
+      "Урон",
+      "Стихийный",
+      "Холод",
+      "Атака"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a233bee4c00646feae6602f25c65840861a2c778194a274ab57ae8550e663d72",
+    "name": "Добавляет от (1–3) до (41–61) урона от молнии",
+    "Family": "LightningDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "local maximum added lightning damage Min: 41 Max: 61 Областьlocal minimum added lightning damage Min: 1 Max: 3 Область",
+    "Spawn Tags": "bow: 0 two_hand_weapon: 1",
+    "Craft Tags": "elemental_damage Урон Стихийный Молния Атака",
+    "rawText": "Добавляет от (1–3) до (41–61) урона от молнии   \nFamilyLightningDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatslocal maximum added lightning damage Min: 41 Max: 61 Областьlocal minimum added lightning damage Min: 1 Max: 3 Область\nSpawn Tagsbow: 0 two_hand_weapon: 1 \nCraft Tagselemental_damage Урон Стихийный Молния Атака",
+    "modValues": [
+      "(1–3)",
+      "(41–61)"
+    ],
+    "tags": [
+      "Min: 41",
+      "Max: 61",
+      "Область",
+      "Min: 1",
+      "Max: 3",
+      "Область",
+      "bow: 0",
+      "two_hand_weapon: 1",
+      "elemental_damage",
+      "Урон",
+      "Стихийный",
+      "Молния",
+      "Атака"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/cb186e79ff863138ddc9a2c37d723fa2fbba48de7dd9e31a9dbc86e3358b5f26",
+    "name": "Добавляет от (10–16) до (17–25) урона хаосом",
+    "Family": "LocalChaosDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "local maximum added chaos damage Min: 17 Max: 25 Областьlocal minimum added chaos damage Min: 10 Max: 16 Область",
+    "Spawn Tags": "bow: 0 two_hand_weapon: 1",
+    "Craft Tags": "chaos_damage Урон Хаос Атака",
+    "rawText": "Добавляет от (10–16) до (17–25) урона хаосом   \nFamilyLocalChaosDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatslocal maximum added chaos damage Min: 17 Max: 25 Областьlocal minimum added chaos damage Min: 10 Max: 16 Область\nSpawn Tagsbow: 0 two_hand_weapon: 1 \nCraft Tagschaos_damage Урон Хаос Атака",
+    "modValues": [
+      "(10–16)",
+      "(17–25)"
+    ],
+    "tags": [
+      "Min: 17",
+      "Max: 25",
+      "Область",
+      "Min: 10",
+      "Max: 16",
+      "Область",
+      "bow: 0",
+      "two_hand_weapon: 1",
+      "chaos_damage",
+      "Урон",
+      "Хаос",
+      "Атака"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/e65a4c0ea316a023ea95ea46534a14ef6c32ac7fa3320d05fc8b1017f9486177",
+    "name": "(40–50)% увеличение урона от стихий от умений атак",
+    "Family": "IncreasedWeaponElementalDamagePercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "elemental damage with attack skills +% Min: 40 Max: 50 Global",
+    "Spawn Tags": "bow: 0 two_hand_weapon: 1",
+    "Craft Tags": "elemental_damage damage elemental attack",
+    "rawText": "(40–50)% увеличение урона от стихий от умений атак   \nFamilyIncreasedWeaponElementalDamagePercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatselemental damage with attack skills +% Min: 40 Max: 50 Global\nSpawn Tagsbow: 0 two_hand_weapon: 1 \nCraft Tagselemental_damage damage elemental attack",
+    "modValues": [
+      "(40–50)"
+    ],
+    "tags": [
+      "Min: 40",
+      "Max: 50",
+      "Global",
+      "bow: 0",
+      "two_hand_weapon: 1",
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalChanceToPoison1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/ce13722ecad0006c7e8cb686f1bb70e9c8feace759c5cf163d0aa760ab385641",
+    "name": "Заряжает дополнительный болт",
+    "Family": "AdditionalAmmo",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base number of crossbow bolts Min: 1 Max: 1 Global",
+    "Spawn Tags": "crossbow: 1",
+    "Craft Tags": "attack",
+    "rawText": "Заряжает дополнительный болт   \nFamilyAdditionalAmmo\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase number of crossbow bolts Min: 1 Max: 1 Global\nSpawn Tagscrossbow: 1 \nCraft Tagsattack",
+    "modValues": [],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "crossbow: 1",
+      "attack"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLocalIncreasedEvasionRatingPercent1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a912d3052e7f448d665d4d9f498aed91b49814deea7fa9a24ed62ed11c568338",
+    "name": "(40–50)% увеличение урона шипами",
+    "Family": "Thorns",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "thorns damage +% Min: 40 Max: 50 Global",
+    "Spawn Tags": "body_armour: 1 shield: 1",
+    "Craft Tags": "damage",
+    "rawText": "(40–50)% увеличение урона шипами   \nFamilyThorns\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsthorns damage +% Min: 40 Max: 50 Global\nSpawn Tagsbody_armour: 1 shield: 1 \nCraft Tagsdamage",
+    "modValues": [
+      "(40–50)"
+    ],
+    "tags": [
+      "Min: 40",
+      "Max: 50",
+      "Global",
+      "body_armour: 1",
+      "shield: 1",
+      "damage"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/3e9116523cd82b67a5fd641ab2deeb0ffb837d74e7c4f77e0db4bb946ee9a780",
+    "name": "(10–15)% увеличение шанса блока",
+    "Family": "IncreasedShieldBlockPercentage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local block chance +% Min: 10 Max: 15 Область",
+    "Spawn Tags": "shield: 1",
+    "Craft Tags": "block",
+    "rawText": "(10–15)% увеличение шанса блока   \nFamilyIncreasedShieldBlockPercentage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal block chance +% Min: 10 Max: 15 Область\nSpawn Tagsshield: 1 \nCraft Tagsblock",
+    "modValues": [
+      "(10–15)"
+    ],
+    "tags": [
+      "Min: 10",
+      "Max: 15",
+      "Область",
+      "shield: 1",
+      "block"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionMaximumBlockChance1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionGainLifeOnBlock1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionGainManaOnBlock1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/09c038640ed9ccd50670e1889a8b3ad4fec1f629fb7fecf0f6c95035db5df8d7",
+    "name": "(15–25)% увеличение энергетического щита",
+    "Family": "DefencesPercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "local energy shield +% Min: 15 Max: 25 Область",
+    "Craft Tags": "energy_shield Защита",
+    "rawText": "(15–25)% увеличение энергетического щита   \nFamilyDefencesPercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslocal energy shield +% Min: 15 Max: 25 Область\nCraft Tagsenergy_shield Защита",
+    "modValues": [
+      "(15–25)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 25",
+      "Область",
+      "energy_shield",
+      "Защита"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/b2dbeb111873d563ab1cbbc908d64b1a911679e36eb7e8d3d25ac312f0aabbbf",
+    "name": "+(20–25) к максимуму маны",
+    "Family": "IncreasedMana",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base maximum mana Min: 20 Max: 25 Global",
+    "Spawn Tags": "quiver: 1 focus: 1 ring: 1",
+    "Craft Tags": "resource mana",
+    "rawText": "+(20–25) к максимуму маны   \nFamilyIncreasedMana\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase maximum mana Min: 20 Max: 25 Global\nSpawn Tagsquiver: 1 focus: 1 ring: 1 \nCraft Tagsresource mana",
+    "modValues": [
+      "+(20–25)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 25",
+      "Global",
+      "quiver: 1",
+      "focus: 1",
+      "ring: 1",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionEnergyShieldDelay1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/b639983abe817cb65e4f77a3e3eee6b3f2d665493391ad32e0b39246be21f4b4",
+    "name": "3% физического урона от атак похищается в виде здоровья",
+    "Family": "LifeLeech",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "base life leech from physical attack damage permyriad Min: 300 Max: 300 Global",
+    "Spawn Tags": "amulet: 1",
+    "Craft Tags": "resource Здоровье Физический Атака",
+    "rawText": "3% физического урона от атак похищается в виде здоровья   \nFamilyLifeLeech\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsbase life leech from physical attack damage permyriad Min: 300 Max: 300 Global\nSpawn Tagsamulet: 1 \nCraft Tagsresource Здоровье Физический Атака",
+    "modValues": [
+      "3"
+    ],
+    "tags": [
+      "Min: 300",
+      "Max: 300",
+      "Global",
+      "amulet: 1",
+      "resource",
+      "Здоровье",
+      "Физический",
+      "Атака"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/8bbab066e07acdd9baa5509abe10734f5803f1f0a6786607e016cced1c7d5e2e",
+    "name": "2% физического урона от атак похищается в виде маны",
+    "Family": "ManaLeech",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base mana leech from physical attack damage permyriad Min: 200 Max: 200 Global",
+    "Spawn Tags": "amulet: 1",
+    "Craft Tags": "resource mana physical attack",
+    "rawText": "2% физического урона от атак похищается в виде маны   \nFamilyManaLeech\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase mana leech from physical attack damage permyriad Min: 200 Max: 200 Global\nSpawn Tagsamulet: 1 \nCraft Tagsresource mana physical attack",
+    "modValues": [
+      "2"
+    ],
+    "tags": [
+      "Min: 200",
+      "Max: 200",
+      "Global",
+      "amulet: 1",
+      "resource",
+      "mana",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionMaximumElementalResistance1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/339997d2a5f9d6437c160fbb08d9fe5490606368bdbfabbcff61de75037b04aa",
+    "name": "+(5–10)% к сопротивлению всем стихиям",
+    "Family": "AllResistances",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base resist all elements % Min: 5 Max: 10 Global",
+    "Spawn Tags": "amulet: 1 ring: 1",
+    "Craft Tags": "Стихийный Огонь Холод Молния Сопротивление",
+    "rawText": "+(5–10)% к сопротивлению всем стихиям   \nFamilyAllResistances\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase resist all elements % Min: 5 Max: 10 Global\nSpawn Tagsamulet: 1 ring: 1 \nCraft TagsСтихийный Огонь Холод Молния Сопротивление",
+    "modValues": [
+      "+(5–10)"
+    ],
+    "tags": [
+      "Min: 5",
+      "Max: 10",
+      "Global",
+      "amulet: 1",
+      "ring: 1",
+      "Стихийный",
+      "Огонь",
+      "Холод",
+      "Молния",
+      "Сопротивление"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/64681426e694531b29d6ba42ec79d26dd218a947caf5f8183af1c153bd64f0d6",
+    "name": "(10–15)% повышение редкости найденных предметов",
+    "Family": "ItemFoundRarityIncrease",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base item found rarity +% Min: 10 Max: 15 Global",
+    "Spawn Tags": "amulet: 1 ring: 1",
+    "Craft Tags": "drop",
+    "rawText": "(10–15)% повышение редкости найденных предметов   \nFamilyItemFoundRarityIncrease\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase item found rarity +% Min: 10 Max: 15 Global\nSpawn Tagsamulet: 1 ring: 1 \nCraft Tagsdrop",
+    "modValues": [
+      "(10–15)"
+    ],
+    "tags": [
+      "Min: 10",
+      "Max: 15",
+      "Global",
+      "amulet: 1",
+      "ring: 1",
+      "drop"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/eff903b3087f7a3b2302881e112986284517553bd4a969015c41027cc445c572",
+    "name": "+1 к уровню всех камней умений",
+    "Family": "IncreaseSocketedGemLevel",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "all skill gem level + Min: 1 Max: 1 Global",
+    "Spawn Tags": "amulet: 1",
+    "Craft Tags": "gem",
+    "rawText": "+1 к уровню всех камней умений   \nFamilyIncreaseSocketedGemLevel\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsall skill gem level + Min: 1 Max: 1 Global\nSpawn Tagsamulet: 1 \nCraft Tagsgem",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "amulet: 1",
+      "gem"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/31599b4e9639ca57505d5592ec08e71eb53e8bfe45da1410abda2b6f4cab769a",
+    "name": "+(10–15) к силе",
+    "Family": "Strength",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "additional strength Min: 10 Max: 15 Global",
+    "Spawn Tags": "amulet: 1 belt: 1 ring: 1",
+    "Craft Tags": "Характеристика",
+    "rawText": "+(10–15) к силе   \nFamilyStrength\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsadditional strength Min: 10 Max: 15 Global\nSpawn Tagsamulet: 1 belt: 1 ring: 1 \nCraft TagsХарактеристика",
+    "modValues": [
+      "+(10–15)"
+    ],
+    "tags": [
+      "Min: 10",
+      "Max: 15",
+      "Global",
+      "amulet: 1",
+      "belt: 1",
+      "ring: 1",
+      "Характеристика"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a1f4fa3f1449727bee9d57cc536061f9c2498f78a2fe03bdf14189562db57230",
+    "name": "+(10–15) к ловкости",
+    "Family": "Dexterity",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "additional dexterity Min: 10 Max: 15 Global",
+    "Spawn Tags": "amulet: 1 belt: 1 ring: 1",
+    "Craft Tags": "Характеристика",
+    "rawText": "+(10–15) к ловкости   \nFamilyDexterity\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsadditional dexterity Min: 10 Max: 15 Global\nSpawn Tagsamulet: 1 belt: 1 ring: 1 \nCraft TagsХарактеристика",
+    "modValues": [
+      "+(10–15)"
+    ],
+    "tags": [
+      "Min: 10",
+      "Max: 15",
+      "Global",
+      "amulet: 1",
+      "belt: 1",
+      "ring: 1",
+      "Характеристика"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionIntelligence1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLifeFlaskChargeGeneration1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionManaFlaskChargeGeneration1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/cbef5e307dd62511c094803dba5d6003fa4dec67af18d1eac477de2cfd0cac3f",
+    "name": "Обереги получают зарядов в секунду: (0.08–0.17)",
+    "Family": "FlaskChargeGeneration",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "generate x charges for charms per minute Min: 5 Max: 10 Global",
+    "Spawn Tags": "amulet: 1",
+    "rawText": "Обереги получают зарядов в секунду: (0.08–0.17)   \nFamilyFlaskChargeGeneration\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsgenerate x charges for charms per minute Min: 5 Max: 10 Global\nSpawn Tagsamulet: 1",
+    "modValues": [
+      "(0.08–0.17)"
+    ],
+    "tags": [
+      "Min: 5",
+      "Max: 10",
+      "Global",
+      "amulet: 1"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/120a2f4c5d6451819f2b1dbfc37a5d7471881a0dc1b4d075d12409cb465a0248",
+    "name": "+(13–19)% к сопротивлению хаосу",
+    "Family": "ChaosResistance",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base chaos damage resistance % Min: 13 Max: 19 Global",
+    "Craft Tags": "Хаос Сопротивление",
+    "rawText": "+(13–19)% к сопротивлению хаосу   \nFamilyChaosResistance\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase chaos damage resistance % Min: 13 Max: 19 Global\nCraft TagsХаос Сопротивление",
+    "modValues": [
+      "+(13–19)"
+    ],
+    "tags": [
+      "Min: 13",
+      "Max: 19",
+      "Global",
+      "Хаос",
+      "Сопротивление"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/34212fbf87c4bb54616d6585b95ba289c1dd5780541a78af7ec650227233fa43",
+    "name": "Регенерация (1–2)% здоровья в секунду",
+    "Family": "LifeRegenerationRatePercentage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "life regeneration rate per minute % Min: 60 Max: 120 Global",
+    "Spawn Tags": "ring: 1 helmet: 1",
+    "Craft Tags": "resource Здоровье",
+    "rawText": "Регенерация (1–2)% здоровья в секунду   \nFamilyLifeRegenerationRatePercentage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatslife regeneration rate per minute % Min: 60 Max: 120 Global\nSpawn Tagsring: 1 helmet: 1 \nCraft Tagsresource Здоровье",
+    "modValues": [
+      "(1–2)"
+    ],
+    "tags": [
+      "Min: 60",
+      "Max: 120",
+      "Global",
+      "ring: 1",
+      "helmet: 1",
+      "resource",
+      "Здоровье"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionManaRegeneration1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a1f9eab9fbd07cbced3558b5b4260d067731ccb21c109278843612cffaa52c78",
+    "name": "(20–30)% увеличение урона",
+    "Family": "AllDamage",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "damage +% Min: 20 Max: 30 Global",
+    "Spawn Tags": "quiver: 1 ring: 1",
+    "Craft Tags": "damage",
+    "rawText": "(20–30)% увеличение урона   \nFamilyAllDamage\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsdamage +% Min: 20 Max: 30 Global\nSpawn Tagsquiver: 1 ring: 1 \nCraft Tagsdamage",
+    "modValues": [
+      "(20–30)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 30",
+      "Global",
+      "quiver: 1",
+      "ring: 1",
+      "damage"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/f252e4de7652989ac7d42b11b578f5333dfe93baa41e37ef5b4fbec9a354d743",
+    "name": "(4–6)% повышение скорости умений",
+    "Family": "IncreasedSpeed",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "skill speed +% Min: 4 Max: 6 Global",
+    "Spawn Tags": "quiver: 1 ring: 1",
+    "Craft Tags": "speed",
+    "rawText": "(4–6)% повышение скорости умений   \nFamilyIncreasedSpeed\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsskill speed +% Min: 4 Max: 6 Global\nSpawn Tagsquiver: 1 ring: 1 \nCraft Tagsspeed",
+    "modValues": [
+      "(4–6)"
+    ],
+    "tags": [
+      "Min: 4",
+      "Max: 6",
+      "Global",
+      "quiver: 1",
+      "ring: 1",
+      "speed"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/9dbf3c5603f669e214175fc4882990db86f881b7431537b3931a152a6f36df2a",
+    "name": "(15–20)% увеличение бонуса к критическому урону",
+    "Family": "CriticalStrikeMultiplier",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "base critical strike multiplier + Min: 15 Max: 20 Global",
+    "Spawn Tags": "quiver: 1 ring: 1",
+    "Craft Tags": "Урон Критический",
+    "rawText": "(15–20)% увеличение бонуса к критическому урону   \nFamilyCriticalStrikeMultiplier\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsbase critical strike multiplier + Min: 15 Max: 20 Global\nSpawn Tagsquiver: 1 ring: 1 \nCraft TagsУрон Критический",
+    "modValues": [
+      "(15–20)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 20",
+      "Global",
+      "quiver: 1",
+      "ring: 1",
+      "Урон",
+      "Критический"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/a7efd92e2c34dce05a9ea99c03ee3c7c88f41df1cd85fe67e898b8eaa725a16c",
+    "name": "+(30–40) к максимуму здоровья",
+    "Family": "IncreasedLife",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base maximum life Min: 30 Max: 40 Global",
+    "Spawn Tags": "body_armour: 1 belt: 1",
+    "Craft Tags": "resource Здоровье",
+    "rawText": "+(30–40) к максимуму здоровья   \nFamilyIncreasedLife\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase maximum life Min: 30 Max: 40 Global\nSpawn Tagsbody_armour: 1 belt: 1 \nCraft Tagsresource Здоровье",
+    "modValues": [
+      "+(30–40)"
+    ],
+    "tags": [
+      "Min: 30",
+      "Max: 40",
+      "Global",
+      "body_armour: 1",
+      "belt: 1",
+      "resource",
+      "Здоровье"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionIncreasedPhysicalDamageReductionRatingPercent1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/96ba6c9ba31b2e8fb740226a06a2d47d32e6e4607c21329506eeb9458a8635c1",
+    "name": "(15–25)% увеличение уклонения",
+    "Family": "EvasionRatingPercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "evasion rating +% Min: 15 Max: 25 Global",
+    "Spawn Tags": "belt: 1",
+    "Craft Tags": "evasion Защита",
+    "rawText": "(15–25)% увеличение уклонения   \nFamilyEvasionRatingPercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsevasion rating +% Min: 15 Max: 25 Global\nSpawn Tagsbelt: 1 \nCraft Tagsevasion Защита",
+    "modValues": [
+      "(15–25)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 25",
+      "Global",
+      "belt: 1",
+      "evasion",
+      "Защита"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/b6c84c42102923d58458af76ad3e5b28e36d227f55e3448b3f37fd0bf000f8f6",
+    "name": "(15–25)% увеличение максимума энергетического щита",
+    "Family": "EnergyShieldPercent",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "maximum energy shield +% Min: 15 Max: 25 Global",
+    "Spawn Tags": "belt: 1",
+    "Craft Tags": "energy_shield Защита",
+    "rawText": "(15–25)% увеличение максимума энергетического щита   \nFamilyEnergyShieldPercent\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsmaximum energy shield +% Min: 15 Max: 25 Global\nSpawn Tagsbelt: 1 \nCraft Tagsenergy_shield Защита",
+    "modValues": [
+      "(15–25)"
+    ],
+    "tags": [
+      "Min: 15",
+      "Max: 25",
+      "Global",
+      "belt: 1",
+      "energy_shield",
+      "Защита"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/e215aced53feb5315ae8b5dd34771738bcc97e578f68d7e9ebb9a2dee072ba9d",
+    "name": "+(20–25)% к сопротивлению огню",
+    "Family": "FireResistance",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base fire damage resistance % Min: 20 Max: 25 Global",
+    "Spawn Tags": "belt: 1 boots: 1",
+    "Craft Tags": "elemental fire resistance",
+    "rawText": "+(20–25)% к сопротивлению огню   \nFamilyFireResistance\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase fire damage resistance % Min: 20 Max: 25 Global\nSpawn Tagsbelt: 1 boots: 1 \nCraft Tagselemental fire resistance",
+    "modValues": [
+      "+(20–25)"
+    ],
+    "tags": [
+      "Min: 20",
+      "Max: 25",
+      "Global",
+      "belt: 1",
+      "boots: 1",
+      "elemental",
+      "fire",
+      "resistance"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionColdResistance1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionLightningResistance1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/180fae8e8420415925170842461ce65fcbdeb325e79ffb9aae32cf8712df0eaa",
+    "name": "+(1–3)% к максимальному сопротивлению огню",
+    "Family": "MaximumFireResist",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "base maximum fire damage resistance % Min: 1 Max: 3 Global",
+    "Spawn Tags": "belt: 1",
+    "Craft Tags": "elemental fire resistance",
+    "rawText": "+(1–3)% к максимальному сопротивлению огню   \nFamilyMaximumFireResist\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsbase maximum fire damage resistance % Min: 1 Max: 3 Global\nSpawn Tagsbelt: 1 \nCraft Tagselemental fire resistance",
+    "modValues": [
+      "+(1–3)"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 3",
+      "Global",
+      "belt: 1",
+      "elemental",
+      "fire",
+      "resistance"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/9822f27619d76e5877086ae2ed0495b50b004905c2fe8e5b3da90cac83e453ed",
+    "name": "+1 к максимуму зарядов выносливости",
+    "Family": "MaximumEnduranceCharges",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Gold Price": "438",
+    "Stats": "max endurance charges Min: 1 Max: 1 Global",
+    "Spawn Tags": "belt: 1",
+    "Craft Tags": "endurance_charge",
+    "rawText": "+1 к максимуму зарядов выносливости   \nFamilyMaximumEnduranceCharges\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nGold Price438\nStatsmax endurance charges Min: 1 Max: 1 Global\nSpawn Tagsbelt: 1 \nCraft Tagsendurance_charge",
+    "modValues": [
+      "+1"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "belt: 1",
+      "endurance_charge"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/9f49ded53aea87281da2dd50575b028436f33b04db4b69551088d6707b836c4b",
+    "name": "+(50–100) к меткости",
+    "Family": "IncreasedAccuracy",
+    "Domains": "Предмет (1)",
+    "GenerationType": "Осквернено  (5)",
+    "Req. level": "1",
+    "Stats": "accuracy rating Min: 50 Max: 100 Global",
+    "Spawn Tags": "quiver: 1 helmet: 1",
+    "Craft Tags": "attack",
+    "rawText": "+(50–100) к меткости   \nFamilyIncreasedAccuracy\nDomainsПредмет (1)\nGenerationTypeОсквернено  (5)\nReq. level1\nStatsaccuracy rating Min: 50 Max: 100 Global\nSpawn Tagsquiver: 1 helmet: 1 \nCraft Tagsattack",
+    "modValues": [
+      "+(50–100)"
+    ],
+    "tags": [
+      "Min: 50",
+      "Max: 100",
+      "Global",
+      "quiver: 1",
+      "helmet: 1",
+      "attack"
+    ]
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionChanceToPierce1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "?s=Data%5CMods%2FCorruptionChainFromTerrain1",
+    "name": "The Last of the Druids 0.4",
+    "rawText": "Update cookie preferences\n  \n\n\n  if (window[\"nitroAds\"] && window[\"nitroAds\"].loaded) {\n    document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n      ? \"\"\n      : \"none\";\n  } else {\n    document.addEventListener(\n      \"nitroAds.loaded\",\n      () =>\n        (document.getElementById(\"consent-box\").style.display = window[\"__tcfapi\"]\n          ? \"\"\n          : \"none\")\n    );\n  }\n\n\n\n    \n\n\n\n\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-6598Z863E2');\n\n\n\n    \n        \n        \n          \n            PoE2DB\n            \n              \n            \n            \n              \n                \n                  Item \n                  \n                    Item\n                    \n                    \n                    \n                    Gem\n                    Skill Gems\n                    Support Gems\n                    Spirit Gems\n                    Lineage Supports\n                  \n                \n    \n                \n                  Modifiers \n                  \n                    Modifiers\n                    Desecrated Modifiers\n                    Keywords\n                    Crafting\n                    \n                  \n                \n    \n                \n                  Quest \n                  \n                    Quest\n                    Ascendancy Classes\n                    Passive Skill Tree\n                    Act\n                    \n                    Waystones\n                    \n                    \n                  \n                \n    \n                Patreon\n              \n    \n    \n              \n                \n                  PoEDB\n                \n    \n                \n                    \n                  \n                    TW 正體中文\n                    CN 简体中文\n                    US English\n                    KR 한국어\n                    JP Japanese\n                    RU Русский\n                    PO P",
+    "modValues": [],
+    "tags": []
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/44b098c294ac8af328ff4235f2d174ad71036812dc5e4f8804df960227a4d68a",
+    "name": "В областях могут встречаться СущностиВ области можно встретить дополнительных Сущностей: 3map extra content weighting [1]",
+    "Family": "MapEssenceLeague",
+    "Domains": "Area (6)",
+    "GenerationType": "уник (3)",
+    "Req. level": "0",
+    "Stats": "map has monoliths Min: 1 Max: 1 Globalmap extra monoliths Min: 3 Max: 3 Globalmap extra content weighting Min: 1 Max: 1 Global",
+    "ItemClasses": "Путевые камни",
+    "rawText": "В областях могут встречаться СущностиВ области можно встретить дополнительных Сущностей: 3map extra content weighting [1]   \nFamilyMapEssenceLeague\nDomainsArea (6)\nGenerationTypeуник (3)\nReq. level0\nStatsmap has monoliths Min: 1 Max: 1 Globalmap extra monoliths Min: 3 Max: 3 Globalmap extra content weighting Min: 1 Max: 1 Global\nItemClassesПутевые камниGemCraftingWindowCraftТребуется: 3x Сфера хаосаРазблокировать: Уровень 4",
+    "modValues": [
+      "3"
+    ],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Global",
+      "Min: 3",
+      "Max: 3",
+      "Global",
+      "Min: 1",
+      "Max: 1",
+      "Global"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/5ceaaea4550183177445a0deaf770cff8c8277342039a5e3e8a898f4eb67f021",
+    "name": "Может иметь до 3 ремесленных свойств",
+    "Name": "ремесла",
+    "Family": "ItemGenerationCanHaveMultipleCraftedMods",
+    "Domains": "Crafted (10)",
+    "GenerationType": "Суффикс (2)",
+    "Req. level": "1",
+    "Stats": "item generation can have multiple crafted mods Min: 1 Max: 1 Область",
+    "ItemClasses": "Кинжалы · Одноручные топоры · Одноручные булавы · Одноручные мечи · Когти · Скипетры · Двуручные топоры · Двуручные булавы · Двуручные мечи · Посохи · Боевые посохи · Жезлы · Луки · Нательные доспехи · Перчатки · Обувь · Шлемы · Щиты · Кольца · Амулеты · Пояса · Колчаны",
+    "rawText": "Может иметь до 3 ремесленных свойств   \nNameремесла\nFamilyItemGenerationCanHaveMultipleCraftedMods\nDomainsCrafted (10)\nGenerationTypeСуффикс (2)\nReq. level1\nStatsitem generation can have multiple crafted mods Min: 1 Max: 1 Область\nItemClassesКинжалы · Одноручные топоры · Одноручные булавы · Одноручные мечи · Когти · Скипетры · Двуручные топоры · Двуручные булавы · Двуручные мечи · Посохи · Боевые посохи · Жезлы · Луки · Нательные доспехи · Перчатки · Обувь · Шлемы · Щиты · Кольца · Амулеты · Пояса · КолчаныGemCraftingWindowCraftТребуется: 2x Божественная сфераРазблокировать:",
+    "modValues": [],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Область"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/b0a333e7d075749a2e98233acd3ac66d9d0884c793d292964c0e398ea5778f71",
+    "name": "Не может иметь свойства атак",
+    "Name": "волшебства",
+    "Family": "ItemGenerationCannotRollAttackAffixes",
+    "Domains": "Crafted (10)",
+    "GenerationType": "Суффикс (2)",
+    "Req. level": "1",
+    "Stats": "item generation cannot roll attack affixes Min: 1 Max: 1 Область",
+    "ItemClasses": "Кинжалы · Одноручные топоры · Одноручные булавы · Одноручные мечи · Когти · Скипетры · Двуручные топоры · Двуручные булавы · Двуручные мечи · Посохи · Боевые посохи · Жезлы · Луки · Нательные доспехи · Перчатки · Обувь · Шлемы · Щиты · Кольца · Амулеты · Пояса · Колчаны",
+    "rawText": "Не может иметь свойства атак   \nNameволшебства\nFamilyItemGenerationCannotRollAttackAffixes\nDomainsCrafted (10)\nGenerationTypeСуффикс (2)\nReq. level1\nStatsitem generation cannot roll attack affixes Min: 1 Max: 1 Область\nItemClassesКинжалы · Одноручные топоры · Одноручные булавы · Одноручные мечи · Когти · Скипетры · Двуручные топоры · Двуручные булавы · Двуручные мечи · Посохи · Боевые посохи · Жезлы · Луки · Нательные доспехи · Перчатки · Обувь · Шлемы · Щиты · Кольца · Амулеты · Пояса · КолчаныGemCraftingWindowCraftТребуется: 1x Божественная сфераРазблокировать:",
+    "modValues": [],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Область"
+    ]
+  },
+  {
+    "url": "/cache2/ru/Poe_Data_Mods_hover/779e5f5c4771697486304fb19554aeeedc68eefea621515eeb09a6ebdc305132",
+    "name": "Не может иметь свойства чар",
+    "Name": "арсенала",
+    "Family": "ItemGenerationCannotRollCasterAffixes",
+    "Domains": "Crafted (10)",
+    "GenerationType": "Суффикс (2)",
+    "Req. level": "1",
+    "Stats": "item generation cannot roll caster affixes Min: 1 Max: 1 Область",
+    "ItemClasses": "Кинжалы · Одноручные топоры · Одноручные булавы · Одноручные мечи · Когти · Скипетры · Двуручные топоры · Двуручные булавы · Двуручные мечи · Посохи · Боевые посохи · Жезлы · Луки · Нательные доспехи · Перчатки · Обувь · Шлемы · Щиты · Кольца · Амулеты · Пояса · Колчаны",
+    "rawText": "Не может иметь свойства чар   \nNameарсенала\nFamilyItemGenerationCannotRollCasterAffixes\nDomainsCrafted (10)\nGenerationTypeСуффикс (2)\nReq. level1\nStatsitem generation cannot roll caster affixes Min: 1 Max: 1 Область\nItemClassesКинжалы · Одноручные топоры · Одноручные булавы · Одноручные мечи · Когти · Скипетры · Двуручные топоры · Двуручные булавы · Двуручные мечи · Посохи · Боевые посохи · Жезлы · Луки · Нательные доспехи · Перчатки · Обувь · Шлемы · Щиты · Кольца · Амулеты · Пояса · КолчаныGemCraftingWindowCraftТребуется: 1x Божественная сфераРазблокировать:",
+    "modValues": [],
+    "tags": [
+      "Min: 1",
+      "Max: 1",
+      "Область"
+    ]
+  }
+]

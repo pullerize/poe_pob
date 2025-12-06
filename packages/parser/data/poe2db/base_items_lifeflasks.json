@@ -1,0 +1,74 @@
+{
+  "category": "LifeFlasks",
+  "baseItems": [],
+  "modifiers": {
+    "prefixes": [
+      {
+        "tier": "ID",
+        "effect": "life_flasks2"
+      },
+      {
+        "tier": "Icon",
+        "effect": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+      },
+      {
+        "tier": "PassiveSkillsHash",
+        "effect": "53464"
+      },
+      {
+        "tier": "Tags",
+        "effect": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: false isRoyale: false"
+      },
+      {
+        "tier": "ID",
+        "effect": "life_flasks4"
+      },
+      {
+        "tier": "Icon",
+        "effect": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+      },
+      {
+        "tier": "PassiveSkillsHash",
+        "effect": "58388"
+      },
+      {
+        "tier": "Tags",
+        "effect": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+      },
+      {
+        "tier": "ID",
+        "effect": "life_flasks13"
+      },
+      {
+        "tier": "Icon",
+        "effect": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+      },
+      {
+        "tier": "PassiveSkillsHash",
+        "effect": "49466"
+      },
+      {
+        "tier": "Tags",
+        "effect": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+      },
+      {
+        "tier": "ID",
+        "effect": "life_flasks14"
+      },
+      {
+        "tier": "Icon",
+        "effect": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+      },
+      {
+        "tier": "PassiveSkillsHash",
+        "effect": "9411"
+      },
+      {
+        "tier": "Tags",
+        "effect": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+      }
+    ],
+    "suffixes": [],
+    "implicits": []
+  }
+}

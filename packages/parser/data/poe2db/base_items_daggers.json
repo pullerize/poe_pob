@@ -1,0 +1,22 @@
+{
+  "category": "Daggers",
+  "baseItems": [],
+  "modifiers": {
+    "prefixes": [
+      {
+        "tier": "Кинжалы",
+        "effect": "Unarmed"
+      },
+      {
+        "tier": "Unarmed",
+        "effect": "Кинжалы"
+      },
+      {
+        "tier": "Кинжалы",
+        "effect": "Кинжалы"
+      }
+    ],
+    "suffixes": [],
+    "implicits": []
+  }
+}

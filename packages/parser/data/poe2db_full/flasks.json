@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "life_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks1"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "life_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "life_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "31855"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "life_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+    }
+  },
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "life_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks2"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "life_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "life_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "53464"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "life_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: false isRoyale: false"
+    }
+  },
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "life_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks4"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "life_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "life_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "58388"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "life_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+    }
+  },
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "life_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks13"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "life_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "life_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "49466"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "life_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+    }
+  },
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "life_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks14"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "life_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskstr.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "life_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "9411"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "life_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+    }
+  },
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "mana_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks40"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "mana_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskint.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "mana_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "28214"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "mana_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+    }
+  },
+  {
+    "id": "ID",
+    "name": "ID",
+    "category": "mana_flask",
+    "properties": {
+      "name": "ID",
+      "показывать_полное_описание": "life_flasks41"
+    }
+  },
+  {
+    "id": "Icon",
+    "name": "Icon",
+    "category": "mana_flask",
+    "properties": {
+      "name": "Icon",
+      "показывать_полное_описание": "Art/2DArt/SkillIcons/passives/flaskint.png"
+    }
+  },
+  {
+    "id": "PassiveSkillsHash",
+    "name": "PassiveSkillsHash",
+    "category": "mana_flask",
+    "properties": {
+      "name": "PassiveSkillsHash",
+      "показывать_полное_описание": "1973"
+    }
+  },
+  {
+    "id": "Tags",
+    "name": "Tags",
+    "category": "mana_flask",
+    "properties": {
+      "name": "Tags",
+      "показывать_полное_описание": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+    }
+  }
+]

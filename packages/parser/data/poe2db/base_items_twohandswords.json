@@ -1,0 +1,30 @@
+{
+  "category": "TwoHandSwords",
+  "baseItems": [],
+  "modifiers": {
+    "prefixes": [
+      {
+        "tier": "Двуручные мечи",
+        "effect": "Unarmed"
+      },
+      {
+        "tier": "Двуручные мечи",
+        "effect": "Двуручные мечи"
+      },
+      {
+        "tier": "Двуручные мечи",
+        "effect": "Одноручные мечи"
+      },
+      {
+        "tier": "Одноручные мечи",
+        "effect": "Двуручные мечи"
+      },
+      {
+        "tier": "Unarmed",
+        "effect": "Двуручные мечи"
+      }
+    ],
+    "suffixes": [],
+    "implicits": []
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "titan",
+    "name": "Titan",
+    "nameRu": "Титан",
+    "classId": "warrior",
+    "description": "Master of raw strength and devastating slams"
+  },
+  {
+    "id": "warbringer",
+    "name": "Warbringer",
+    "nameRu": "Разжигатель войны",
+    "classId": "warrior",
+    "description": "Commander of warcries and battle formations"
+  },
+  {
+    "id": "deadeye",
+    "name": "Deadeye",
+    "nameRu": "Меткий глаз",
+    "classId": "ranger",
+    "description": "Precision archer with devastating projectiles"
+  },
+  {
+    "id": "pathfinder",
+    "name": "Pathfinder",
+    "nameRu": "Следопыт",
+    "classId": "ranger",
+    "description": "Master of flasks and nature's poisons"
+  },
+  {
+    "id": "bloodmage",
+    "name": "Blood Mage",
+    "nameRu": "Маг крови",
+    "classId": "witch",
+    "description": "Sacrifices life for devastating dark magic"
+  },
+  {
+    "id": "infernalist",
+    "name": "Infernalist",
+    "nameRu": "Инферналист",
+    "classId": "witch",
+    "description": "Commands demonic minions and hellfire"
+  },
+  {
+    "id": "witchhunter",
+    "name": "Witchhunter",
+    "nameRu": "Охотник на ведьм",
+    "classId": "mercenary",
+    "description": "Expert crossbow wielder and trap specialist"
+  },
+  {
+    "id": "gemling",
+    "name": "Gemling Legionnaire",
+    "nameRu": "Легионер-гемлинг",
+    "classId": "mercenary",
+    "description": "Enhanced warrior with embedded gems"
+  },
+  {
+    "id": "invoker",
+    "name": "Invoker",
+    "nameRu": "Призыватель",
+    "classId": "monk",
+    "description": "Channels elemental spirits through martial arts"
+  },
+  {
+    "id": "acolyte",
+    "name": "Acolyte of Chayula",
+    "nameRu": "Последователь Чаюлы",
+    "classId": "monk",
+    "description": "Master of darkness and defensive techniques"
+  },
+  {
+    "id": "stormweaver",
+    "name": "Stormweaver",
+    "nameRu": "Повелитель бури",
+    "classId": "sorceress",
+    "description": "Commands lightning and elemental storms"
+  },
+  {
+    "id": "chronomancer",
+    "name": "Chronomancer",
+    "nameRu": "Хрономант",
+    "classId": "sorceress",
+    "description": "Manipulates time and frozen elements"
+  }
+]

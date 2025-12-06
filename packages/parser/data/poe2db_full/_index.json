@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2025-12-06T16:22:43.024Z",
+  "source": "poe2db.tw",
+  "language": "ru",
+  "counts": {
+    "skill_gems": 68,
+    "support_gems": 5,
+    "spirit_gems": 40,
+    "meta_gems": 0,
+    "weapons": 42,
+    "armour": 1,
+    "accessories": 0,
+    "flasks": 28,
+    "charms": 0,
+    "jewels": 209,
+    "currency": 18,
+    "uniques": 450,
+    "modifiers": 3,
+    "maps": 32
+  },
+  "totalItems": 896
+}

@@ -1,0 +1,3195 @@
+[
+  {
+    "id": "",
+    "name": "PoE2DB",
+    "nameEn": "",
+    "url": "https://poe2db.tw/ru/",
+    "category": "unique"
+  },
+  {
+    "id": "Gem",
+    "name": "Камень",
+    "nameEn": "Gem",
+    "url": "https://poe2db.tw/ru/Gem",
+    "category": "unique"
+  },
+  {
+    "id": "Skill_Gems",
+    "name": "Камни умений",
+    "nameEn": "Skill Gems",
+    "url": "https://poe2db.tw/ru/Skill_Gems",
+    "category": "unique"
+  },
+  {
+    "id": "Support_Gems",
+    "name": "Камни поддержки",
+    "nameEn": "Support Gems",
+    "url": "https://poe2db.tw/ru/Support_Gems",
+    "category": "unique"
+  },
+  {
+    "id": "Spirit_Gems",
+    "name": "Spirit Gems",
+    "nameEn": "Spirit Gems",
+    "url": "https://poe2db.tw/ru/Spirit_Gems",
+    "category": "unique"
+  },
+  {
+    "id": "Lineage_Supports",
+    "name": "Lineage Supports",
+    "nameEn": "Lineage Supports",
+    "url": "https://poe2db.tw/ru/Lineage_Supports",
+    "category": "unique"
+  },
+  {
+    "id": "Modifiers",
+    "name": "Свойства",
+    "nameEn": "Modifiers",
+    "url": "https://poe2db.tw/ru/Modifiers",
+    "category": "unique"
+  },
+  {
+    "id": "Desecrated_Modifiers",
+    "name": "Очернённые свойства",
+    "nameEn": "Desecrated Modifiers",
+    "url": "https://poe2db.tw/ru/Desecrated_Modifiers",
+    "category": "unique"
+  },
+  {
+    "id": "Keywords",
+    "name": "Keywords",
+    "nameEn": "Keywords",
+    "url": "https://poe2db.tw/ru/Keywords",
+    "category": "unique"
+  },
+  {
+    "id": "Crafting",
+    "name": "Ремесло",
+    "nameEn": "Crafting",
+    "url": "https://poe2db.tw/ru/Crafting",
+    "category": "unique"
+  },
+  {
+    "id": "Quest",
+    "name": "Задание",
+    "nameEn": "Quest",
+    "url": "https://poe2db.tw/ru/Quest",
+    "category": "unique"
+  },
+  {
+    "id": "Ascendancy_class",
+    "name": "Классы Восхождения",
+    "nameEn": "Ascendancy class",
+    "url": "https://poe2db.tw/ru/Ascendancy_class",
+    "category": "unique"
+  },
+  {
+    "id": "passive-skill-tree_",
+    "name": "Древо пассивных умений",
+    "nameEn": "",
+    "url": "https://poe2db.tw/ru/passive-skill-tree/",
+    "category": "unique"
+  },
+  {
+    "id": "Act",
+    "name": "Act",
+    "nameEn": "Act",
+    "url": "https://poe2db.tw/ru/Act",
+    "category": "unique"
+  },
+  {
+    "id": "Waystones",
+    "name": "Путевые камни",
+    "nameEn": "Waystones",
+    "url": "https://poe2db.tw/ru/Waystones",
+    "category": "unique"
+  },
+  {
+    "id": "patreon",
+    "name": "Patreon",
+    "nameEn": "patreon",
+    "url": "https://poe2db.tw/ru/patreon",
+    "category": "unique"
+  },
+  {
+    "id": "Brynhands_Mark",
+    "name": "Знак Бринханда Деревянная дубинка",
+    "nameEn": "Brynhands Mark",
+    "url": "https://poe2db.tw/ru/Brynhands_Mark",
+    "category": "unique"
+  },
+  {
+    "id": "Frostbreath",
+    "name": "Ледяное дыхание Шестопёр",
+    "nameEn": "Frostbreath",
+    "url": "https://poe2db.tw/ru/Frostbreath",
+    "category": "unique"
+  },
+  {
+    "id": "Trenchtimbre",
+    "name": "Траншейный звон Шипастая дубинка",
+    "nameEn": "Trenchtimbre",
+    "url": "https://poe2db.tw/ru/Trenchtimbre",
+    "category": "unique"
+  },
+  {
+    "id": "Sculpted_Suffering",
+    "name": "Точёное страдание Клевец",
+    "nameEn": "Sculpted Suffering",
+    "url": "https://poe2db.tw/ru/Sculpted_Suffering",
+    "category": "unique"
+  },
+  {
+    "id": "Seeing_Stars",
+    "name": "Звездочёт Кованая булава",
+    "nameEn": "Seeing Stars",
+    "url": "https://poe2db.tw/ru/Seeing_Stars",
+    "category": "unique"
+  },
+  {
+    "id": "Nebuloch",
+    "name": "Туманность Проклятый молот",
+    "nameEn": "Nebuloch",
+    "url": "https://poe2db.tw/ru/Nebuloch",
+    "category": "unique"
+  },
+  {
+    "id": "Mj%C3%B6lner",
+    "name": "Мьёльнир Булава мучений",
+    "nameEn": "Mj%C3%B6lner",
+    "url": "https://poe2db.tw/ru/Mj%C3%B6lner",
+    "category": "unique"
+  },
+  {
+    "id": "Thundergods_Wrath",
+    "name": "Гнев бога грома",
+    "nameEn": "Thundergods Wrath",
+    "url": "https://poe2db.tw/ru/Thundergods_Wrath",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastLightningSpellOnHitSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Olrovasara",
+    "name": "Олровасара Булава мучений",
+    "nameEn": "Olrovasara",
+    "url": "https://poe2db.tw/ru/Olrovasara",
+    "category": "unique"
+  },
+  {
+    "id": "Hoghunt",
+    "name": "Кабаний промысел Дубина из пня",
+    "nameEn": "Hoghunt",
+    "url": "https://poe2db.tw/ru/Hoghunt",
+    "category": "unique"
+  },
+  {
+    "id": "Hrimnors_Hymn",
+    "name": "Гимн Гримнора Дубовая кувалда",
+    "nameEn": "Hrimnors Hymn",
+    "url": "https://poe2db.tw/ru/Hrimnors_Hymn",
+    "category": "unique"
+  },
+  {
+    "id": "Trephina",
+    "name": "Трефина Кузнечный молот",
+    "nameEn": "Trephina",
+    "url": "https://poe2db.tw/ru/Trephina",
+    "category": "unique"
+  },
+  {
+    "id": "Brain_Rattler",
+    "name": "Мозготряс Шипастая палица",
+    "nameEn": "Brain Rattler",
+    "url": "https://poe2db.tw/ru/Brain_Rattler",
+    "category": "unique"
+  },
+  {
+    "id": "The_Empty_Roar",
+    "name": "Полый рык Культовый молот",
+    "nameEn": "The Empty Roar",
+    "url": "https://poe2db.tw/ru/The_Empty_Roar",
+    "category": "unique"
+  },
+  {
+    "id": "Shyaba",
+    "name": "Шиба Храмовая дубина",
+    "nameEn": "Shyaba",
+    "url": "https://poe2db.tw/ru/Shyaba",
+    "category": "unique"
+  },
+  {
+    "id": "Chober_Chaber",
+    "name": "Стук-Постук Освинцованный молот",
+    "nameEn": "Chober Chaber",
+    "url": "https://poe2db.tw/ru/Chober_Chaber",
+    "category": "unique"
+  },
+  {
+    "id": "Quecholli",
+    "name": "Кечолли Крошащий молот",
+    "nameEn": "Quecholli",
+    "url": "https://poe2db.tw/ru/Quecholli",
+    "category": "unique"
+  },
+  {
+    "id": "Tidebreaker",
+    "name": "Волнолом Остроконечная дубина",
+    "nameEn": "Tidebreaker",
+    "url": "https://poe2db.tw/ru/Tidebreaker",
+    "category": "unique"
+  },
+  {
+    "id": "Marohi_Erqi",
+    "name": "Марохи Эрки Тотемная палица",
+    "nameEn": "Marohi Erqi",
+    "url": "https://poe2db.tw/ru/Marohi_Erqi",
+    "category": "unique"
+  },
+  {
+    "id": "The_Hammer_of_Faith",
+    "name": "Молот веры Огромный молот",
+    "nameEn": "The Hammer of Faith",
+    "url": "https://poe2db.tw/ru/The_Hammer_of_Faith",
+    "category": "unique"
+  },
+  {
+    "id": "Splinter_of_Lorrata",
+    "name": "Осколок Лоратты Копьё из твёрдой древесины",
+    "nameEn": "Splinter of Lorrata",
+    "url": "https://poe2db.tw/ru/Splinter_of_Lorrata",
+    "category": "unique"
+  },
+  {
+    "id": "Spear_Throw",
+    "name": "Бросок копья",
+    "nameEn": "Spear Throw",
+    "url": "https://poe2db.tw/ru/Spear_Throw",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressIceSpear.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Tyrannys_Grip",
+    "name": "Хватка тирании Копьё с железным наконечником",
+    "nameEn": "Tyrannys Grip",
+    "url": "https://poe2db.tw/ru/Tyrannys_Grip",
+    "category": "unique"
+  },
+  {
+    "id": "Chainsting",
+    "name": "Цепное жало Охотничье копьё",
+    "nameEn": "Chainsting",
+    "url": "https://poe2db.tw/ru/Chainsting",
+    "category": "unique"
+  },
+  {
+    "id": "Skysliver",
+    "name": "Небесный осколок Крылатое копьё",
+    "nameEn": "Skysliver",
+    "url": "https://poe2db.tw/ru/Skysliver",
+    "category": "unique"
+  },
+  {
+    "id": "Daevatas_Wind",
+    "name": "Ветер Дэваты Воинское копьё",
+    "nameEn": "Daevatas Wind",
+    "url": "https://poe2db.tw/ru/Daevatas_Wind",
+    "category": "unique"
+  },
+  {
+    "id": "Tangletongue",
+    "name": "Плетёный язык Раздвоенное копьё",
+    "nameEn": "Tangletongue",
+    "url": "https://poe2db.tw/ru/Tangletongue",
+    "category": "unique"
+  },
+  {
+    "id": "Saithas_Spear",
+    "name": "Копьё Саитхи Копьё с зазубринами",
+    "nameEn": "Saithas Spear",
+    "url": "https://poe2db.tw/ru/Saithas_Spear",
+    "category": "unique"
+  },
+  {
+    "id": "Spire_of_Ire",
+    "name": "Виток гнева Спиралевидное копьё",
+    "nameEn": "Spire of Ire",
+    "url": "https://poe2db.tw/ru/Spire_of_Ire",
+    "category": "unique"
+  },
+  {
+    "id": "Chaotic_Surge",
+    "name": "Выброс хаоса",
+    "nameEn": "Chaotic Surge",
+    "url": "https://poe2db.tw/ru/Chaotic_Surge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpireofIreSkillIcon.webp",
+    "category": "unique"
+  },
+  {
+    "id": "The_Blood_Thorn",
+    "name": "Кровавый шип Обмотанный боевой посох",
+    "nameEn": "The Blood Thorn",
+    "url": "https://poe2db.tw/ru/The_Blood_Thorn",
+    "category": "unique"
+  },
+  {
+    "id": "Pillar_of_the_Caged_God",
+    "name": "Опора пленённого бога Длинный боевой посох",
+    "nameEn": "Pillar of the Caged God",
+    "url": "https://poe2db.tw/ru/Pillar_of_the_Caged_God",
+    "category": "unique"
+  },
+  {
+    "id": "The_Sentry",
+    "name": "Часовой Готический боевой посох",
+    "nameEn": "The Sentry",
+    "url": "https://poe2db.tw/ru/The_Sentry",
+    "category": "unique"
+  },
+  {
+    "id": "Matsya",
+    "name": "Матсья Боевой посох с полумесяцем",
+    "nameEn": "Matsya",
+    "url": "https://poe2db.tw/ru/Matsya",
+    "category": "unique"
+  },
+  {
+    "id": "Nazirs_Judgement",
+    "name": "Правосудие Назира Боевой посох со стальным наконечником",
+    "nameEn": "Nazirs Judgement",
+    "url": "https://poe2db.tw/ru/Nazirs_Judgement",
+    "category": "unique"
+  },
+  {
+    "id": "Collapsing_Horizon",
+    "name": "Рухнувший горизонт Боевой посох змия",
+    "nameEn": "Collapsing Horizon",
+    "url": "https://poe2db.tw/ru/Collapsing_Horizon",
+    "category": "unique"
+  },
+  {
+    "id": "The_Wicked_Quill",
+    "name": "Жестокое перо Увядший жезл",
+    "nameEn": "The Wicked Quill",
+    "url": "https://poe2db.tw/ru/The_Wicked_Quill",
+    "category": "unique"
+  },
+  {
+    "id": "Chaos_Bolt",
+    "name": "Снаряд хаоса",
+    "nameEn": "Chaos Bolt",
+    "url": "https://poe2db.tw/ru/Chaos_Bolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChaosBoltWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Sanguine_Diviner",
+    "name": "Алый прорицатель Костяной жезл",
+    "nameEn": "Sanguine Diviner",
+    "url": "https://poe2db.tw/ru/Sanguine_Diviner",
+    "category": "unique"
+  },
+  {
+    "id": "Bone_Blast",
+    "name": "Костяной взрыв",
+    "nameEn": "Bone Blast",
+    "url": "https://poe2db.tw/ru/Bone_Blast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BoneBlastWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Lifesprig",
+    "name": "Живой побег Вытягивающий жезл",
+    "nameEn": "Lifesprig",
+    "url": "https://poe2db.tw/ru/Lifesprig",
+    "category": "unique"
+  },
+  {
+    "id": "Mana_Drain",
+    "name": "Вытягивание маны",
+    "nameEn": "Mana Drain",
+    "url": "https://poe2db.tw/ru/Mana_Drain",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Adonias_Ego",
+    "name": "Эго Адонии Переливающий жезл",
+    "nameEn": "Adonias Ego",
+    "url": "https://poe2db.tw/ru/Adonias_Ego",
+    "category": "unique"
+  },
+  {
+    "id": "Power_Siphon",
+    "name": "Перелив энергии",
+    "nameEn": "Power Siphon",
+    "url": "https://poe2db.tw/ru/Power_Siphon",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerSiphonWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Pinnacle_of_Power",
+    "name": "Вершина мощи",
+    "nameEn": "Pinnacle of Power",
+    "url": "https://poe2db.tw/ru/Pinnacle_of_Power",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalPowerSkillWand.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Enezuns_Charge",
+    "name": "Марш Инедзуна Нестабильный жезл",
+    "nameEn": "Enezuns Charge",
+    "url": "https://poe2db.tw/ru/Enezuns_Charge",
+    "category": "unique"
+  },
+  {
+    "id": "Volatile_Dead",
+    "name": "Нестабильный труп",
+    "nameEn": "Volatile Dead",
+    "url": "https://poe2db.tw/ru/Volatile_Dead",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolatileDeadWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Cursecarver",
+    "name": "Резчик проклятий Едкий жезл",
+    "nameEn": "Cursecarver",
+    "url": "https://poe2db.tw/ru/Cursecarver",
+    "category": "unique"
+  },
+  {
+    "id": "Decompose",
+    "name": "Разложение",
+    "nameEn": "Decompose",
+    "url": "https://poe2db.tw/ru/Decompose",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DecomposeSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Dusk_Vigil",
+    "name": "Сумеречный дозор Пепельный посох",
+    "nameEn": "Dusk Vigil",
+    "url": "https://poe2db.tw/ru/Dusk_Vigil",
+    "category": "unique"
+  },
+  {
+    "id": "Firebolt",
+    "name": "Огненный снаряд",
+    "nameEn": "Firebolt",
+    "url": "https://poe2db.tw/ru/Firebolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FireballSkillStaff.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Ember_Fusillade",
+    "name": "Янтарный шквал",
+    "nameEn": "Ember Fusillade",
+    "url": "https://poe2db.tw/ru/Ember_Fusillade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Taryns_Shiver",
+    "name": "Дрожь Тарина Студёный посох",
+    "nameEn": "Taryns Shiver",
+    "url": "https://poe2db.tw/ru/Taryns_Shiver",
+    "category": "unique"
+  },
+  {
+    "id": "Freezing_Shards",
+    "name": "Морозные осколки",
+    "nameEn": "Freezing Shards",
+    "url": "https://poe2db.tw/ru/Freezing_Shards",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FreezingShardsStaff.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Earthbound",
+    "name": "Грозоотвод Гальванический посох",
+    "nameEn": "Earthbound",
+    "url": "https://poe2db.tw/ru/Earthbound",
+    "category": "unique"
+  },
+  {
+    "id": "Lightning_Bolt",
+    "name": "Удар грома",
+    "nameEn": "Lightning Bolt",
+    "url": "https://poe2db.tw/ru/Lightning_Bolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningBoltSkillStaff.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Spark",
+    "name": "Искра",
+    "nameEn": "Spark",
+    "url": "https://poe2db.tw/ru/Spark",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSpark.webp",
+    "category": "unique"
+  },
+  {
+    "id": "The_Searing_Touch",
+    "name": "Опаляющее касание Пирофитовый посох",
+    "nameEn": "The Searing Touch",
+    "url": "https://poe2db.tw/ru/The_Searing_Touch",
+    "category": "unique"
+  },
+  {
+    "id": "Solar_Orb",
+    "name": "Сфера солнца",
+    "nameEn": "Solar Orb",
+    "url": "https://poe2db.tw/ru/Solar_Orb",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSolarOrb.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Sire_of_Shards",
+    "name": "Повелитель осколков Звенящий посох",
+    "nameEn": "Sire of Shards",
+    "url": "https://poe2db.tw/ru/Sire_of_Shards",
+    "category": "unique"
+  },
+  {
+    "id": "Sigil_of_Power",
+    "name": "Печать силы",
+    "nameEn": "Sigil of Power",
+    "url": "https://poe2db.tw/ru/Sigil_of_Power",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SigilofPowerWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "The_Burden_of_Shadows",
+    "name": "Гнёт теней Звенящий посох",
+    "nameEn": "The Burden of Shadows",
+    "url": "https://poe2db.tw/ru/The_Burden_of_Shadows",
+    "category": "unique"
+  },
+  {
+    "id": "The_Unborn_Lich",
+    "name": "Нерождённый лич Прожорливый посох",
+    "nameEn": "The Unborn Lich",
+    "url": "https://poe2db.tw/ru/The_Unborn_Lich",
+    "category": "unique"
+  },
+  {
+    "id": "Feast_of_Flesh",
+    "name": "Пир плоти",
+    "nameEn": "Feast of Flesh",
+    "url": "https://poe2db.tw/ru/Feast_of_Flesh",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WeaponFeastofFlesh.webp",
+    "category": "unique"
+  },
+  {
+    "id": "The_Whispering_Ice",
+    "name": "Шепчущий лёд Посох вечной мерзлоты",
+    "nameEn": "The Whispering Ice",
+    "url": "https://poe2db.tw/ru/The_Whispering_Ice",
+    "category": "unique"
+  },
+  {
+    "id": "Heart_of_Ice",
+    "name": "Ледяное сердце",
+    "nameEn": "Heart of Ice",
+    "url": "https://poe2db.tw/ru/Heart_of_Ice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChillingAuraSkillStaff.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Icestorm",
+    "name": "Ледяной шторм",
+    "nameEn": "Icestorm",
+    "url": "https://poe2db.tw/ru/Icestorm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/IceStormSkillStaff.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Widowhail",
+    "name": "Вдовья доля Грубый лук",
+    "nameEn": "Widowhail",
+    "url": "https://poe2db.tw/ru/Widowhail",
+    "category": "unique"
+  },
+  {
+    "id": "Quill_Rain",
+    "name": "Ливень перьев Короткий лук",
+    "nameEn": "Quill Rain",
+    "url": "https://poe2db.tw/ru/Quill_Rain",
+    "category": "unique"
+  },
+  {
+    "id": "Splinterheart",
+    "name": "Заноза в сердце Загнутый лук",
+    "nameEn": "Splinterheart",
+    "url": "https://poe2db.tw/ru/Splinterheart",
+    "category": "unique"
+  },
+  {
+    "id": "Doomfletch",
+    "name": "Стрелы рока Составной лук",
+    "nameEn": "Doomfletch",
+    "url": "https://poe2db.tw/ru/Doomfletch",
+    "category": "unique"
+  },
+  {
+    "id": "Deaths_Harp",
+    "name": "Арфа смерти Спаренный лук",
+    "nameEn": "Deaths Harp",
+    "url": "https://poe2db.tw/ru/Deaths_Harp",
+    "category": "unique"
+  },
+  {
+    "id": "Slivertongue",
+    "name": "Змеиный язык Лук подвижника",
+    "nameEn": "Slivertongue",
+    "url": "https://poe2db.tw/ru/Slivertongue",
+    "category": "unique"
+  },
+  {
+    "id": "Fairgraves_Curse",
+    "name": "Проклятие Фейргрейвса Артиллерийский лук",
+    "nameEn": "Fairgraves Curse",
+    "url": "https://poe2db.tw/ru/Fairgraves_Curse",
+    "category": "unique"
+  },
+  {
+    "id": "Phantasmal_Arrow",
+    "name": "Фантомная стрела",
+    "nameEn": "Phantasmal Arrow",
+    "url": "https://poe2db.tw/ru/Phantasmal_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GhostfuseArrow.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Lioneyes_Glare",
+    "name": "Взор Львиного глаза Тяжёлый лук",
+    "nameEn": "Lioneyes Glare",
+    "url": "https://poe2db.tw/ru/Lioneyes_Glare",
+    "category": "unique"
+  },
+  {
+    "id": "Mist_Whisper",
+    "name": "Шёпот в тумане Самодельный самострел",
+    "nameEn": "Mist Whisper",
+    "url": "https://poe2db.tw/ru/Mist_Whisper",
+    "category": "unique"
+  },
+  {
+    "id": "Rampart_Raptor",
+    "name": "Хищник бастиона Тугой самострел",
+    "nameEn": "Rampart Raptor",
+    "url": "https://poe2db.tw/ru/Rampart_Raptor",
+    "category": "unique"
+  },
+  {
+    "id": "Double_Vision",
+    "name": "Двойное видение Парный самострел",
+    "nameEn": "Double Vision",
+    "url": "https://poe2db.tw/ru/Double_Vision",
+    "category": "unique"
+  },
+  {
+    "id": "Gemini_Surge",
+    "name": "Выброс Близнецов",
+    "nameEn": "Gemini Surge",
+    "url": "https://poe2db.tw/ru/Gemini_Surge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp",
+    "category": "unique"
+  },
+  {
+    "id": "The_Dark_Defiler",
+    "name": "Тёмный осквернитель Гремящий скипетр",
+    "nameEn": "The Dark Defiler",
+    "url": "https://poe2db.tw/ru/The_Dark_Defiler",
+    "category": "unique"
+  },
+  {
+    "id": "Skeletal_Warrior",
+    "name": "Приспешник скелет-воин",
+    "nameEn": "Skeletal Warrior",
+    "url": "https://poe2db.tw/ru/Skeletal_Warrior",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Font_of_Power",
+    "name": "Купель силы Скипетр предвестия",
+    "nameEn": "Font of Power",
+    "url": "https://poe2db.tw/ru/Font_of_Power",
+    "category": "unique"
+  },
+  {
+    "id": "Malice",
+    "name": "Злость",
+    "nameEn": "Malice",
+    "url": "https://poe2db.tw/ru/Malice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MaliceWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Sacred_Flame",
+    "name": "Священное пламя Храмовый скипетр",
+    "nameEn": "Sacred Flame",
+    "url": "https://poe2db.tw/ru/Sacred_Flame",
+    "category": "unique"
+  },
+  {
+    "id": "Purity_of_Fire",
+    "name": "Спасение от огня",
+    "nameEn": "Purity of Fire",
+    "url": "https://poe2db.tw/ru/Purity_of_Fire",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofFireWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Guiding_Palm_of_the_Heart",
+    "name": "Направляющая длань сердца Храмовый скипетр",
+    "nameEn": "Guiding Palm of the Heart",
+    "url": "https://poe2db.tw/ru/Guiding_Palm_of_the_Heart",
+    "category": "unique"
+  },
+  {
+    "id": "Guiding_Palm_of_the_Eye",
+    "name": "Направляющая длань ока Храмовый скипетр",
+    "nameEn": "Guiding Palm of the Eye",
+    "url": "https://poe2db.tw/ru/Guiding_Palm_of_the_Eye",
+    "category": "unique"
+  },
+  {
+    "id": "Purity_of_Ice",
+    "name": "Спасение от холода",
+    "nameEn": "Purity of Ice",
+    "url": "https://poe2db.tw/ru/Purity_of_Ice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofColdWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Guiding_Palm_of_the_Mind",
+    "name": "Направляющая длань разума Храмовый скипетр",
+    "nameEn": "Guiding Palm of the Mind",
+    "url": "https://poe2db.tw/ru/Guiding_Palm_of_the_Mind",
+    "category": "unique"
+  },
+  {
+    "id": "Purity_of_Lightning",
+    "name": "Спасение от молний",
+    "nameEn": "Purity of Lightning",
+    "url": "https://poe2db.tw/ru/Purity_of_Lightning",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofLightningWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Palm_of_the_Dreamer",
+    "name": "Длань Спящего Скипетр святыни",
+    "nameEn": "Palm of the Dreamer",
+    "url": "https://poe2db.tw/ru/Palm_of_the_Dreamer",
+    "category": "unique"
+  },
+  {
+    "id": "Impurity",
+    "name": "Спасение от хаоса",
+    "nameEn": "Impurity",
+    "url": "https://poe2db.tw/ru/Impurity",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofChaosWeaponSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Voltaxic_Rift",
+    "name": "Раскаты хаоса Лук фанатика",
+    "nameEn": "Voltaxic Rift",
+    "url": "https://poe2db.tw/ru/Voltaxic_Rift",
+    "category": "unique"
+  },
+  {
+    "id": "The_Last_Lament",
+    "name": "Последняя песнь Самострел опустошения",
+    "nameEn": "The Last Lament",
+    "url": "https://poe2db.tw/ru/The_Last_Lament",
+    "category": "unique"
+  },
+  {
+    "id": "Requiem",
+    "name": "Реквием",
+    "nameEn": "Requiem",
+    "url": "https://poe2db.tw/ru/Requiem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RequiemChargeSkillCrossbow.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Bramblejack",
+    "name": "Колючий панцирь Ржавая кираса",
+    "nameEn": "Bramblejack",
+    "url": "https://poe2db.tw/ru/Bramblejack",
+    "category": "unique"
+  },
+  {
+    "id": "Blackbraid",
+    "name": "Чёрное плетение Меховой доспех",
+    "nameEn": "Blackbraid",
+    "url": "https://poe2db.tw/ru/Blackbraid",
+    "category": "unique"
+  },
+  {
+    "id": "Edyrns_Tusks",
+    "name": "Бивни Эдирна Железная кираса",
+    "nameEn": "Edyrns Tusks",
+    "url": "https://poe2db.tw/ru/Edyrns_Tusks",
+    "category": "unique"
+  },
+  {
+    "id": "The_Road_Warrior",
+    "name": "Воин дорог Рейдерский нагрудник",
+    "nameEn": "The Road Warrior",
+    "url": "https://poe2db.tw/ru/The_Road_Warrior",
+    "category": "unique"
+  },
+  {
+    "id": "Titanrot_Cataphract",
+    "name": "Ржавый катафракт Маракетская кираса",
+    "nameEn": "Titanrot Cataphract",
+    "url": "https://poe2db.tw/ru/Titanrot_Cataphract",
+    "category": "unique"
+  },
+  {
+    "id": "Wandering_Reliquary",
+    "name": "Блуждающий реликварий Стальной доспех",
+    "nameEn": "Wandering Reliquary",
+    "url": "https://poe2db.tw/ru/Wandering_Reliquary",
+    "category": "unique"
+  },
+  {
+    "id": "Kingsguard",
+    "name": "Хранитель царей Полные латы",
+    "nameEn": "Kingsguard",
+    "url": "https://poe2db.tw/ru/Kingsguard",
+    "category": "unique"
+  },
+  {
+    "id": "Greeds_Embrace",
+    "name": "Объятия жадности Нагрудник ваал",
+    "nameEn": "Greeds Embrace",
+    "url": "https://poe2db.tw/ru/Greeds_Embrace",
+    "category": "unique"
+  },
+  {
+    "id": "The_Brass_Dome",
+    "name": "Латунный свод Доспех чемпиона",
+    "nameEn": "The Brass Dome",
+    "url": "https://poe2db.tw/ru/The_Brass_Dome",
+    "category": "unique"
+  },
+  {
+    "id": "Kaoms_Heart",
+    "name": "Сердце Каома Доспех завоевателя",
+    "nameEn": "Kaoms Heart",
+    "url": "https://poe2db.tw/ru/Kaoms_Heart",
+    "category": "unique"
+  },
+  {
+    "id": "Bristleboar",
+    "name": "Ощетинившийся вепрь Кожаный жилет",
+    "nameEn": "Bristleboar",
+    "url": "https://poe2db.tw/ru/Bristleboar",
+    "category": "unique"
+  },
+  {
+    "id": "Foxshade",
+    "name": "Лисья тень Стёганый жилет",
+    "nameEn": "Foxshade",
+    "url": "https://poe2db.tw/ru/Foxshade",
+    "category": "unique"
+  },
+  {
+    "id": "Ashrend",
+    "name": "Пепел Куртка следопыта",
+    "nameEn": "Ashrend",
+    "url": "https://poe2db.tw/ru/Ashrend",
+    "category": "unique"
+  },
+  {
+    "id": "Sands_of_Silk",
+    "name": "Шёлковые пески Плотная кожанка",
+    "nameEn": "Sands of Silk",
+    "url": "https://poe2db.tw/ru/Sands_of_Silk",
+    "category": "unique"
+  },
+  {
+    "id": "Blink",
+    "name": "Скачок",
+    "nameEn": "Blink",
+    "url": "https://poe2db.tw/ru/Blink",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlinkReservation.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Briskwrap",
+    "name": "Ремни проворства Доспех из шкур роа",
+    "nameEn": "Briskwrap",
+    "url": "https://poe2db.tw/ru/Briskwrap",
+    "category": "unique"
+  },
+  {
+    "id": "Dustbloom",
+    "name": "Хрупкое цветение Клёпаный нагрудник",
+    "nameEn": "Dustbloom",
+    "url": "https://poe2db.tw/ru/Dustbloom",
+    "category": "unique"
+  },
+  {
+    "id": "The_Rat_Cage",
+    "name": "Крысиная клетка Безрукавка разведчика",
+    "nameEn": "The Rat Cage",
+    "url": "https://poe2db.tw/ru/The_Rat_Cage",
+    "category": "unique"
+  },
+  {
+    "id": "Quatls_Molt",
+    "name": "Шкура Коатля Доспех из змеиной чешуи",
+    "nameEn": "Quatls Molt",
+    "url": "https://poe2db.tw/ru/Quatls_Molt",
+    "category": "unique"
+  },
+  {
+    "id": "Queen_of_the_Forest",
+    "name": "Царица леса Куртка контрабандиста",
+    "nameEn": "Queen of the Forest",
+    "url": "https://poe2db.tw/ru/Queen_of_the_Forest",
+    "category": "unique"
+  },
+  {
+    "id": "Yriels_Fostering",
+    "name": "Воспитание Ириэла Жилет наездника",
+    "nameEn": "Yriels Fostering",
+    "url": "https://poe2db.tw/ru/Yriels_Fostering",
+    "category": "unique"
+  },
+  {
+    "id": "Hyrris_Ire",
+    "name": "Ярость Хайрри Бригантный доспех",
+    "nameEn": "Hyrris Ire",
+    "url": "https://poe2db.tw/ru/Hyrris_Ire",
+    "category": "unique"
+  },
+  {
+    "id": "Ghostwrithe",
+    "name": "Призрачные изгибы Рваное платье",
+    "nameEn": "Ghostwrithe",
+    "url": "https://poe2db.tw/ru/Ghostwrithe",
+    "category": "unique"
+  },
+  {
+    "id": "Bitterbloom",
+    "name": "Жестокое цветение Наряд из перьев",
+    "nameEn": "Bitterbloom",
+    "url": "https://poe2db.tw/ru/Bitterbloom",
+    "category": "unique"
+  },
+  {
+    "id": "The_Black_Doubt",
+    "name": "Мрачные сомнения Ведьмино облачение",
+    "nameEn": "The Black Doubt",
+    "url": "https://poe2db.tw/ru/The_Black_Doubt",
+    "category": "unique"
+  },
+  {
+    "id": "Necromantle",
+    "name": "Некромантия Костяное облачение",
+    "nameEn": "Necromantle",
+    "url": "https://poe2db.tw/ru/Necromantle",
+    "category": "unique"
+  },
+  {
+    "id": "Cloak_of_Flame",
+    "name": "Накидка пламени Шёлковое платье",
+    "nameEn": "Cloak of Flame",
+    "url": "https://poe2db.tw/ru/Cloak_of_Flame",
+    "category": "unique"
+  },
+  {
+    "id": "Temporalis",
+    "name": "Темпоралис Шёлковое платье",
+    "nameEn": "Temporalis",
+    "url": "https://poe2db.tw/ru/Temporalis",
+    "category": "unique"
+  },
+  {
+    "id": "Prayers_for_Rain",
+    "name": "Мольбы о дожде Кетское одеяние",
+    "nameEn": "Prayers for Rain",
+    "url": "https://poe2db.tw/ru/Prayers_for_Rain",
+    "category": "unique"
+  },
+  {
+    "id": "Tetzlapokals_Desire",
+    "name": "Желание Тецлапокаля Обетное одеяние",
+    "nameEn": "Tetzlapokals Desire",
+    "url": "https://poe2db.tw/ru/Tetzlapokals_Desire",
+    "category": "unique"
+  },
+  {
+    "id": "The_Covenant",
+    "name": "Договор Алтарное одеяние",
+    "nameEn": "The Covenant",
+    "url": "https://poe2db.tw/ru/The_Covenant",
+    "category": "unique"
+  },
+  {
+    "id": "Gloamgown",
+    "name": "Сумрачный кафтан Камзол мага стихий",
+    "nameEn": "Gloamgown",
+    "url": "https://poe2db.tw/ru/Gloamgown",
+    "category": "unique"
+  },
+  {
+    "id": "Vis_Mortis",
+    "name": "Сила смерти Окованное одеяние",
+    "nameEn": "Vis Mortis",
+    "url": "https://poe2db.tw/ru/Vis_Mortis",
+    "category": "unique"
+  },
+  {
+    "id": "Cloak_of_Defiance",
+    "name": "Накидка непокорности Одежды хаоса",
+    "nameEn": "Cloak of Defiance",
+    "url": "https://poe2db.tw/ru/Cloak_of_Defiance",
+    "category": "unique"
+  },
+  {
+    "id": "Silks_of_Veneration",
+    "name": "Шелка преклонения Наряд просвещённого",
+    "nameEn": "Silks of Veneration",
+    "url": "https://poe2db.tw/ru/Silks_of_Veneration",
+    "category": "unique"
+  },
+  {
+    "id": "Coat_of_Red",
+    "name": "Алый покров Кольчуга",
+    "nameEn": "Coat of Red",
+    "url": "https://poe2db.tw/ru/Coat_of_Red",
+    "category": "unique"
+  },
+  {
+    "id": "The_Barrow_Dweller",
+    "name": "Страж кургана Доспех изгоя",
+    "nameEn": "The Barrow Dweller",
+    "url": "https://poe2db.tw/ru/The_Barrow_Dweller",
+    "category": "unique"
+  },
+  {
+    "id": "Irongrasp",
+    "name": "Железная хватка Доспех бродяги",
+    "nameEn": "Irongrasp",
+    "url": "https://poe2db.tw/ru/Irongrasp",
+    "category": "unique"
+  },
+  {
+    "id": "Pariahs_Embrace",
+    "name": "Объятья парии Доспех с кольцами",
+    "nameEn": "Pariahs Embrace",
+    "url": "https://poe2db.tw/ru/Pariahs_Embrace",
+    "category": "unique"
+  },
+  {
+    "id": "Belly_of_the_Beast",
+    "name": "Брюхо Зверя Броня исследователя",
+    "nameEn": "Belly of the Beast",
+    "url": "https://poe2db.tw/ru/Belly_of_the_Beast",
+    "category": "unique"
+  },
+  {
+    "id": "Pragmatism",
+    "name": "Прагматизм Броня исследователя",
+    "nameEn": "Pragmatism",
+    "url": "https://poe2db.tw/ru/Pragmatism",
+    "category": "unique"
+  },
+  {
+    "id": "Doryanis_Prototype",
+    "name": "Прототип Дориани Чешуйчатый доспех",
+    "nameEn": "Doryanis Prototype",
+    "url": "https://poe2db.tw/ru/Doryanis_Prototype",
+    "category": "unique"
+  },
+  {
+    "id": "Widows_Reign",
+    "name": "Правление вдовы Рыцарский доспех",
+    "nameEn": "Widows Reign",
+    "url": "https://poe2db.tw/ru/Widows_Reign",
+    "category": "unique"
+  },
+  {
+    "id": "Perfidy",
+    "name": "Вероломство Рыцарский доспех",
+    "nameEn": "Perfidy",
+    "url": "https://poe2db.tw/ru/Perfidy",
+    "category": "unique"
+  },
+  {
+    "id": "Lightning_Coil",
+    "name": "Электрошок Фамильный доспех",
+    "nameEn": "Lightning Coil",
+    "url": "https://poe2db.tw/ru/Lightning_Coil",
+    "category": "unique"
+  },
+  {
+    "id": "Valakos_Charge",
+    "name": "Натиск Валако",
+    "nameEn": "Valakos Charge",
+    "url": "https://poe2db.tw/ru/Valakos_Charge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ValakosLuckLightningCoilSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "The_Coming_Calamity",
+    "name": "Грядущее бедствие Доспех героя",
+    "nameEn": "The Coming Calamity",
+    "url": "https://poe2db.tw/ru/The_Coming_Calamity",
+    "category": "unique"
+  },
+  {
+    "id": "Herald_of_Ash",
+    "name": "Вестник пепла",
+    "nameEn": "Herald of Ash",
+    "url": "https://poe2db.tw/ru/Herald_of_Ash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Herald_of_Ice",
+    "name": "Вестник льда",
+    "nameEn": "Herald of Ice",
+    "url": "https://poe2db.tw/ru/Herald_of_Ice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfIceSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Herald_of_Thunder",
+    "name": "Вестник грома",
+    "nameEn": "Herald of Thunder",
+    "url": "https://poe2db.tw/ru/Herald_of_Thunder",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfThunderSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Enfolding_Dawn",
+    "name": "Окутывающий рассвет Облачение пилигрима",
+    "nameEn": "Enfolding Dawn",
+    "url": "https://poe2db.tw/ru/Enfolding_Dawn",
+    "category": "unique"
+  },
+  {
+    "id": "Icetomb",
+    "name": "Ледяной склеп Кольчатое одеяние",
+    "nameEn": "Icetomb",
+    "url": "https://poe2db.tw/ru/Icetomb",
+    "category": "unique"
+  },
+  {
+    "id": "Husk_of_Dreams",
+    "name": "Оболочка мечты Наряд шамана",
+    "nameEn": "Husk of Dreams",
+    "url": "https://poe2db.tw/ru/Husk_of_Dreams",
+    "category": "unique"
+  },
+  {
+    "id": "Volls_Protector",
+    "name": "Защитник Волла Ратное облачение",
+    "nameEn": "Volls Protector",
+    "url": "https://poe2db.tw/ru/Volls_Protector",
+    "category": "unique"
+  },
+  {
+    "id": "Soul_Mantle",
+    "name": "Покров духа Жертвенная мантия",
+    "nameEn": "Soul Mantle",
+    "url": "https://poe2db.tw/ru/Soul_Mantle",
+    "category": "unique"
+  },
+  {
+    "id": "The_Mutable_Star",
+    "name": "Изменчивая звезда Одеяние клирика",
+    "nameEn": "The Mutable Star",
+    "url": "https://poe2db.tw/ru/The_Mutable_Star",
+    "category": "unique"
+  },
+  {
+    "id": "Waveshaper",
+    "name": "Ваятель волн Наряд провидца волн",
+    "nameEn": "Waveshaper",
+    "url": "https://poe2db.tw/ru/Waveshaper",
+    "category": "unique"
+  },
+  {
+    "id": "Couture_of_Crimson",
+    "name": "Алое облачение Золочёное облачение",
+    "nameEn": "Couture of Crimson",
+    "url": "https://poe2db.tw/ru/Couture_of_Crimson",
+    "category": "unique"
+  },
+  {
+    "id": "Sacrosanctum",
+    "name": "Святейший Собор Вороново облачение",
+    "nameEn": "Sacrosanctum",
+    "url": "https://poe2db.tw/ru/Sacrosanctum",
+    "category": "unique"
+  },
+  {
+    "id": "Apron_of_Emiran",
+    "name": "Передник Эмирана Наряд отшельника",
+    "nameEn": "Apron of Emiran",
+    "url": "https://poe2db.tw/ru/Apron_of_Emiran",
+    "category": "unique"
+  },
+  {
+    "id": "Gloomform",
+    "name": "Мрачная форма Вощёный плащ",
+    "nameEn": "Gloomform",
+    "url": "https://poe2db.tw/ru/Gloomform",
+    "category": "unique"
+  },
+  {
+    "id": "Sierran_Inheritance",
+    "name": "Наследие Сиерры Костюм марабута",
+    "nameEn": "Sierran Inheritance",
+    "url": "https://poe2db.tw/ru/Sierran_Inheritance",
+    "category": "unique"
+  },
+  {
+    "id": "The_Dancing_Mirage",
+    "name": "Танцующий мираж Плащ путника",
+    "nameEn": "The Dancing Mirage",
+    "url": "https://poe2db.tw/ru/The_Dancing_Mirage",
+    "category": "unique"
+  },
+  {
+    "id": "Redflare_Conduit",
+    "name": "Проводник красного пламени Одеяние анахорета",
+    "nameEn": "Redflare Conduit",
+    "url": "https://poe2db.tw/ru/Redflare_Conduit",
+    "category": "unique"
+  },
+  {
+    "id": "Zerphis_Serape",
+    "name": "Сарапе Зерфи Накидка спекулянта",
+    "nameEn": "Zerphis Serape",
+    "url": "https://poe2db.tw/ru/Zerphis_Serape",
+    "category": "unique"
+  },
+  {
+    "id": "Cospris_Will",
+    "name": "Воля Коспри Облачение убийцы",
+    "nameEn": "Cospris Will",
+    "url": "https://poe2db.tw/ru/Cospris_Will",
+    "category": "unique"
+  },
+  {
+    "id": "Withering_Presence",
+    "name": "Истощающее присутствие",
+    "nameEn": "Withering Presence",
+    "url": "https://poe2db.tw/ru/Withering_Presence",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWitheringPresence.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Wings_of_Caelyn",
+    "name": "Крылья Кейлин Ржавый большой шлем",
+    "nameEn": "Wings of Caelyn",
+    "url": "https://poe2db.tw/ru/Wings_of_Caelyn",
+    "category": "unique"
+  },
+  {
+    "id": "Horns_of_Bynden",
+    "name": "Рога Биндена Ржавый большой шлем",
+    "nameEn": "Horns of Bynden",
+    "url": "https://poe2db.tw/ru/Horns_of_Bynden",
+    "category": "unique"
+  },
+  {
+    "id": "Ezomyte_Peak",
+    "name": "Триумф эзомита Большой шлем солдата",
+    "nameEn": "Ezomyte Peak",
+    "url": "https://poe2db.tw/ru/Ezomyte_Peak",
+    "category": "unique"
+  },
+  {
+    "id": "Black_Sun_Crest",
+    "name": "Гребень чёрного солнца Обмотанный большой шлем",
+    "nameEn": "Black Sun Crest",
+    "url": "https://poe2db.tw/ru/Black_Sun_Crest",
+    "category": "unique"
+  },
+  {
+    "id": "Thrillsteel",
+    "name": "Стальной раж Остроконечный большой шлем",
+    "nameEn": "Thrillsteel",
+    "url": "https://poe2db.tw/ru/Thrillsteel",
+    "category": "unique"
+  },
+  {
+    "id": "Deidbell",
+    "name": "Колокол мёртвых Большой шлем элиты",
+    "nameEn": "Deidbell",
+    "url": "https://poe2db.tw/ru/Deidbell",
+    "category": "unique"
+  },
+  {
+    "id": "Corona_of_the_Red_Sun",
+    "name": "Корона красного солнца Большой шлем воина",
+    "nameEn": "Corona of the Red Sun",
+    "url": "https://poe2db.tw/ru/Corona_of_the_Red_Sun",
+    "category": "unique"
+  },
+  {
+    "id": "Blood_Price",
+    "name": "Кровавая цена Свирепый большой шлем",
+    "nameEn": "Blood Price",
+    "url": "https://poe2db.tw/ru/Blood_Price",
+    "category": "unique"
+  },
+  {
+    "id": "Innsmouth",
+    "name": "Иннсмут Потрёпанный капюшон",
+    "nameEn": "Innsmouth",
+    "url": "https://poe2db.tw/ru/Innsmouth",
+    "category": "unique"
+  },
+  {
+    "id": "Goldrim",
+    "name": "Золотой колпак Войлочная шляпа",
+    "nameEn": "Goldrim",
+    "url": "https://poe2db.tw/ru/Goldrim",
+    "category": "unique"
+  },
+  {
+    "id": "Radiant_Grief",
+    "name": "Светлая скорбь Вышитый капюшон",
+    "nameEn": "Radiant Grief",
+    "url": "https://poe2db.tw/ru/Radiant_Grief",
+    "category": "unique"
+  },
+  {
+    "id": "Elevore",
+    "name": "Поедатель стихий Капюшон охотника",
+    "nameEn": "Elevore",
+    "url": "https://poe2db.tw/ru/Elevore",
+    "category": "unique"
+  },
+  {
+    "id": "Constricting_Command",
+    "name": "Удушающее веление Голова гадюки",
+    "nameEn": "Constricting Command",
+    "url": "https://poe2db.tw/ru/Constricting_Command",
+    "category": "unique"
+  },
+  {
+    "id": "The_Black_Insignia",
+    "name": "Чёрный герб Треуголка корсара",
+    "nameEn": "The Black Insignia",
+    "url": "https://poe2db.tw/ru/The_Black_Insignia",
+    "category": "unique"
+  },
+  {
+    "id": "Starkonjas_Head",
+    "name": "Голова Старконжи Кожаный капюшон",
+    "nameEn": "Starkonjas Head",
+    "url": "https://poe2db.tw/ru/Starkonjas_Head",
+    "category": "unique"
+  },
+  {
+    "id": "Heatshiver",
+    "name": "Лёд и пламень Бархатная шляпа",
+    "nameEn": "Heatshiver",
+    "url": "https://poe2db.tw/ru/Heatshiver",
+    "category": "unique"
+  },
+  {
+    "id": "Myris_Uxor",
+    "name": "Мирис Уксор Капюшон агента",
+    "nameEn": "Myris Uxor",
+    "url": "https://poe2db.tw/ru/Myris_Uxor",
+    "category": "unique"
+  },
+  {
+    "id": "Alphas_Howl",
+    "name": "Вой Альфы Защитный капюшон",
+    "nameEn": "Alphas Howl",
+    "url": "https://poe2db.tw/ru/Alphas_Howl",
+    "category": "unique"
+  },
+  {
+    "id": "Crown_of_Thorns",
+    "name": "Терновый венец Венок из ветвей",
+    "nameEn": "Crown of Thorns",
+    "url": "https://poe2db.tw/ru/Crown_of_Thorns",
+    "category": "unique"
+  },
+  {
+    "id": "The_Devouring_Diadem",
+    "name": "Пожирающая диадема Тиара из прутьев",
+    "nameEn": "The Devouring Diadem",
+    "url": "https://poe2db.tw/ru/The_Devouring_Diadem",
+    "category": "unique"
+  },
+  {
+    "id": "Visage_of_Ayah",
+    "name": "Лик Айи Обруч с чётками",
+    "nameEn": "Visage of Ayah",
+    "url": "https://poe2db.tw/ru/Visage_of_Ayah",
+    "category": "unique"
+  },
+  {
+    "id": "Sandstorm_Visage",
+    "name": "Образ песчаной бури Цепная тиара",
+    "nameEn": "Sandstorm Visage",
+    "url": "https://poe2db.tw/ru/Sandstorm_Visage",
+    "category": "unique"
+  },
+  {
+    "id": "Mask_of_the_Stitched_Demon",
+    "name": "Маска Сшитого Демона Тиара с перьями",
+    "nameEn": "Mask of the Stitched Demon",
+    "url": "https://poe2db.tw/ru/Mask_of_the_Stitched_Demon",
+    "category": "unique"
+  },
+  {
+    "id": "Atziris_Disdain",
+    "name": "Презрение Атзири Венец из золота",
+    "nameEn": "Atziris Disdain",
+    "url": "https://poe2db.tw/ru/Atziris_Disdain",
+    "category": "unique"
+  },
+  {
+    "id": "Crown_of_Eyes",
+    "name": "Корона глаз Вермелевый обруч",
+    "nameEn": "Crown of Eyes",
+    "url": "https://poe2db.tw/ru/Crown_of_Eyes",
+    "category": "unique"
+  },
+  {
+    "id": "Scolds_Bridle",
+    "name": "Уздечка ворчуньи Нефритовая тиара",
+    "nameEn": "Scolds Bridle",
+    "url": "https://poe2db.tw/ru/Scolds_Bridle",
+    "category": "unique"
+  },
+  {
+    "id": "Indigon",
+    "name": "Индигон Тиара волшебника",
+    "nameEn": "Indigon",
+    "url": "https://poe2db.tw/ru/Indigon",
+    "category": "unique"
+  },
+  {
+    "id": "Greymake",
+    "name": "Серый мрак Шлем с полями",
+    "nameEn": "Greymake",
+    "url": "https://poe2db.tw/ru/Greymake",
+    "category": "unique"
+  },
+  {
+    "id": "Erians_Cobble",
+    "name": "Шишак Эриана Шлем с забралом",
+    "nameEn": "Erians Cobble",
+    "url": "https://poe2db.tw/ru/Erians_Cobble",
+    "category": "unique"
+  },
+  {
+    "id": "Ironride",
+    "name": "Железный наездник Шлем с козырьком",
+    "nameEn": "Ironride",
+    "url": "https://poe2db.tw/ru/Ironride",
+    "category": "unique"
+  },
+  {
+    "id": "The_Smiling_Knight",
+    "name": "Улыбающийся рыцарь Шлем с капюшоном",
+    "nameEn": "The Smiling Knight",
+    "url": "https://poe2db.tw/ru/The_Smiling_Knight",
+    "category": "unique"
+  },
+  {
+    "id": "The_Vile_Knight",
+    "name": "Подлый рыцарь Шлем с горжетом",
+    "nameEn": "The Vile Knight",
+    "url": "https://poe2db.tw/ru/The_Vile_Knight",
+    "category": "unique"
+  },
+  {
+    "id": "Assailum",
+    "name": "Приют агрессора Закрытый шлем",
+    "nameEn": "Assailum",
+    "url": "https://poe2db.tw/ru/Assailum",
+    "category": "unique"
+  },
+  {
+    "id": "The_Bringer_of_Rain",
+    "name": "Несущий дождь Украшенный шлем",
+    "nameEn": "The Bringer of Rain",
+    "url": "https://poe2db.tw/ru/The_Bringer_of_Rain",
+    "category": "unique"
+  },
+  {
+    "id": "Crown_of_the_Victor",
+    "name": "Корона победителя Железная корона",
+    "nameEn": "Crown of the Victor",
+    "url": "https://poe2db.tw/ru/Crown_of_the_Victor",
+    "category": "unique"
+  },
+  {
+    "id": "Bronzebeard",
+    "name": "Бронзовая борода Корона с рогами",
+    "nameEn": "Bronzebeard",
+    "url": "https://poe2db.tw/ru/Bronzebeard",
+    "category": "unique"
+  },
+  {
+    "id": "Crown_of_the_Pale_King",
+    "name": "Корона Бледного царя Корона культиста",
+    "nameEn": "Crown of the Pale King",
+    "url": "https://poe2db.tw/ru/Crown_of_the_Pale_King",
+    "category": "unique"
+  },
+  {
+    "id": "Veil_of_the_Night",
+    "name": "Покров ночи Корона мученика",
+    "nameEn": "Veil of the Night",
+    "url": "https://poe2db.tw/ru/Veil_of_the_Night",
+    "category": "unique"
+  },
+  {
+    "id": "Cornathaum",
+    "name": "Рогатый колпак Тяжёлая корона",
+    "nameEn": "Cornathaum",
+    "url": "https://poe2db.tw/ru/Cornathaum",
+    "category": "unique"
+  },
+  {
+    "id": "Keeper_of_the_Arc",
+    "name": "Хранитель свода Корона из костей духа",
+    "nameEn": "Keeper of the Arc",
+    "url": "https://poe2db.tw/ru/Keeper_of_the_Arc",
+    "category": "unique"
+  },
+  {
+    "id": "The_Hollow_Mask",
+    "name": "Полая маска Обтёсанная маска",
+    "nameEn": "The Hollow Mask",
+    "url": "https://poe2db.tw/ru/The_Hollow_Mask",
+    "category": "unique"
+  },
+  {
+    "id": "Mask_of_the_Sanguimancer",
+    "name": "Маска кровоманта Лицевая маска",
+    "nameEn": "Mask of the Sanguimancer",
+    "url": "https://poe2db.tw/ru/Mask_of_the_Sanguimancer",
+    "category": "unique"
+  },
+  {
+    "id": "Leer_Cast",
+    "name": "Маска труппы хитрецов Маска с капюшоном",
+    "nameEn": "Leer Cast",
+    "url": "https://poe2db.tw/ru/Leer_Cast",
+    "category": "unique"
+  },
+  {
+    "id": "Atsaks_Sight",
+    "name": "Взор Ацака Маска с вуалью",
+    "nameEn": "Atsaks Sight",
+    "url": "https://poe2db.tw/ru/Atsaks_Sight",
+    "category": "unique"
+  },
+  {
+    "id": "The_Vertex",
+    "name": "Вертекс Племенная маска",
+    "nameEn": "The Vertex",
+    "url": "https://poe2db.tw/ru/The_Vertex",
+    "category": "unique"
+  },
+  {
+    "id": "Glimpse_of_Chaos",
+    "name": "Взгляд хаоса Племенная маска",
+    "nameEn": "Glimpse of Chaos",
+    "url": "https://poe2db.tw/ru/Glimpse_of_Chaos",
+    "category": "unique"
+  },
+  {
+    "id": "The_Three_Dragons",
+    "name": "Три дракона Цельная маска",
+    "nameEn": "The Three Dragons",
+    "url": "https://poe2db.tw/ru/The_Three_Dragons",
+    "category": "unique"
+  },
+  {
+    "id": "Mind_of_the_Council",
+    "name": "Разум Совета Маска смерти",
+    "nameEn": "Mind of the Council",
+    "url": "https://poe2db.tw/ru/Mind_of_the_Council",
+    "category": "unique"
+  },
+  {
+    "id": "Treefingers",
+    "name": "Древохваты Клёпаные рукавицы",
+    "nameEn": "Treefingers",
+    "url": "https://poe2db.tw/ru/Treefingers",
+    "category": "unique"
+  },
+  {
+    "id": "Lochtonial_Caress",
+    "name": "Ласка Локтона Закалённые рукавицы",
+    "nameEn": "Lochtonial Caress",
+    "url": "https://poe2db.tw/ru/Lochtonial_Caress",
+    "category": "unique"
+  },
+  {
+    "id": "Dreadfist",
+    "name": "Охваты ужаса Укреплённые рукавицы",
+    "nameEn": "Dreadfist",
+    "url": "https://poe2db.tw/ru/Dreadfist",
+    "category": "unique"
+  },
+  {
+    "id": "Atziris_Acuity",
+    "name": "Проницательность Атзири Литые рукавицы",
+    "nameEn": "Atziris Acuity",
+    "url": "https://poe2db.tw/ru/Atziris_Acuity",
+    "category": "unique"
+  },
+  {
+    "id": "Hateforge",
+    "name": "Кузня ненависти Литые рукавицы",
+    "nameEn": "Hateforge",
+    "url": "https://poe2db.tw/ru/Hateforge",
+    "category": "unique"
+  },
+  {
+    "id": "Empires_Grasp",
+    "name": "Имперская хватка Рукавицы титана",
+    "nameEn": "Empires Grasp",
+    "url": "https://poe2db.tw/ru/Empires_Grasp",
+    "category": "unique"
+  },
+  {
+    "id": "Northpaw",
+    "name": "Северные лапы Замшевые наручи",
+    "nameEn": "Northpaw",
+    "url": "https://poe2db.tw/ru/Northpaw",
+    "category": "unique"
+  },
+  {
+    "id": "Grip_of_Winter",
+    "name": "Хватка зимы Плотные наручи",
+    "nameEn": "Grip of Winter",
+    "url": "https://poe2db.tw/ru/Grip_of_Winter",
+    "category": "unique"
+  },
+  {
+    "id": "Idle_Hands",
+    "name": "Праздные руки Сегментные наручи",
+    "nameEn": "Idle Hands",
+    "url": "https://poe2db.tw/ru/Idle_Hands",
+    "category": "unique"
+  },
+  {
+    "id": "Snakebite",
+    "name": "Укус змеи Щетинистые наручи",
+    "nameEn": "Snakebite",
+    "url": "https://poe2db.tw/ru/Snakebite",
+    "category": "unique"
+  },
+  {
+    "id": "Maligaros_Virtuosity",
+    "name": "Виртуозность Малигаро Искусные наручи",
+    "nameEn": "Maligaros Virtuosity",
+    "url": "https://poe2db.tw/ru/Maligaros_Virtuosity",
+    "category": "unique"
+  },
+  {
+    "id": "Painters_Servant",
+    "name": "Подручный творца Рваные перчатки",
+    "nameEn": "Painters Servant",
+    "url": "https://poe2db.tw/ru/Painters_Servant",
+    "category": "unique"
+  },
+  {
+    "id": "Candlemaker",
+    "name": "Свечеделы Тёмные перчатки",
+    "nameEn": "Candlemaker",
+    "url": "https://poe2db.tw/ru/Candlemaker",
+    "category": "unique"
+  },
+  {
+    "id": "Doedres_Tenure",
+    "name": "Власть Доэдре Сшитые перчатки",
+    "nameEn": "Doedres Tenure",
+    "url": "https://poe2db.tw/ru/Doedres_Tenure",
+    "category": "unique"
+  },
+  {
+    "id": "Kitokos_Current",
+    "name": "Поток Китоко Инкрустированные перчатки",
+    "nameEn": "Kitokos Current",
+    "url": "https://poe2db.tw/ru/Kitokos_Current",
+    "category": "unique"
+  },
+  {
+    "id": "Demon_Stitcher",
+    "name": "Сшиватель демонов Затейливые перчатки",
+    "nameEn": "Demon Stitcher",
+    "url": "https://poe2db.tw/ru/Demon_Stitcher",
+    "category": "unique"
+  },
+  {
+    "id": "Nightscale",
+    "name": "Хваты ночи Перчатки с перламутром",
+    "nameEn": "Nightscale",
+    "url": "https://poe2db.tw/ru/Nightscale",
+    "category": "unique"
+  },
+  {
+    "id": "Leopolds_Applause",
+    "name": "Рукоплескание Леопольда Расшитые перчатки",
+    "nameEn": "Leopolds Applause",
+    "url": "https://poe2db.tw/ru/Leopolds_Applause",
+    "category": "unique"
+  },
+  {
+    "id": "Jarngreipr",
+    "name": "Ярнгрейпр Кольчужные перчатки",
+    "nameEn": "Jarngreipr",
+    "url": "https://poe2db.tw/ru/Jarngreipr",
+    "category": "unique"
+  },
+  {
+    "id": "Aurseize",
+    "name": "Златохваты Пластинчатые перчатки",
+    "nameEn": "Aurseize",
+    "url": "https://poe2db.tw/ru/Aurseize",
+    "category": "unique"
+  },
+  {
+    "id": "Deathblow",
+    "name": "Смертельный удар Двухслойные перчатки",
+    "nameEn": "Deathblow",
+    "url": "https://poe2db.tw/ru/Deathblow",
+    "category": "unique"
+  },
+  {
+    "id": "Valakos_Vice",
+    "name": "Порок Валако Латные перчатки",
+    "nameEn": "Valakos Vice",
+    "url": "https://poe2db.tw/ru/Valakos_Vice",
+    "category": "unique"
+  },
+  {
+    "id": "Aerisvanes_Wings",
+    "name": "Крылья Эрисвейна Полированные перчатки",
+    "nameEn": "Aerisvanes Wings",
+    "url": "https://poe2db.tw/ru/Aerisvanes_Wings",
+    "category": "unique"
+  },
+  {
+    "id": "Death_Articulated",
+    "name": "Суставчатая смерть Изысканные перчатки",
+    "nameEn": "Death Articulated",
+    "url": "https://poe2db.tw/ru/Death_Articulated",
+    "category": "unique"
+  },
+  {
+    "id": "Gravebind",
+    "name": "Могильные узы Верёвочные манжеты",
+    "nameEn": "Gravebind",
+    "url": "https://poe2db.tw/ru/Gravebind",
+    "category": "unique"
+  },
+  {
+    "id": "Shackles_of_the_Wretched",
+    "name": "Оковы убогих Старинные манжеты",
+    "nameEn": "Shackles of the Wretched",
+    "url": "https://poe2db.tw/ru/Shackles_of_the_Wretched",
+    "category": "unique"
+  },
+  {
+    "id": "Blueflame_Bracers",
+    "name": "Браслеты синего пламени Золотые манжеты",
+    "nameEn": "Blueflame Bracers",
+    "url": "https://poe2db.tw/ru/Blueflame_Bracers",
+    "category": "unique"
+  },
+  {
+    "id": "The_Prisoners_Manacles",
+    "name": "Кандалы узника Манжеты из веризия",
+    "nameEn": "The Prisoners Manacles",
+    "url": "https://poe2db.tw/ru/The_Prisoners_Manacles",
+    "category": "unique"
+  },
+  {
+    "id": "Plaguefinger",
+    "name": "Чумной перст Обмотки из муслина",
+    "nameEn": "Plaguefinger",
+    "url": "https://poe2db.tw/ru/Plaguefinger",
+    "category": "unique"
+  },
+  {
+    "id": "Killjoy",
+    "name": "Брюзга Льняные обмотки",
+    "nameEn": "Killjoy",
+    "url": "https://poe2db.tw/ru/Killjoy",
+    "category": "unique"
+  },
+  {
+    "id": "Blessed_Bonds",
+    "name": "Благословенные узы Льняные обмотки",
+    "nameEn": "Blessed Bonds",
+    "url": "https://poe2db.tw/ru/Blessed_Bonds",
+    "category": "unique"
+  },
+  {
+    "id": "Hand_of_Wisdom_and_Action",
+    "name": "Длань мудрости и деяния Витые обмотки",
+    "nameEn": "Hand of Wisdom and Action",
+    "url": "https://poe2db.tw/ru/Hand_of_Wisdom_and_Action",
+    "category": "unique"
+  },
+  {
+    "id": "Essentia_Sanguis",
+    "name": "Эссентия Сангиус Скрытые обмотки",
+    "nameEn": "Essentia Sanguis",
+    "url": "https://poe2db.tw/ru/Essentia_Sanguis",
+    "category": "unique"
+  },
+  {
+    "id": "Thunderfist",
+    "name": "Кулаки грома Практичные обмотки",
+    "nameEn": "Thunderfist",
+    "url": "https://poe2db.tw/ru/Thunderfist",
+    "category": "unique"
+  },
+  {
+    "id": "Crackling_Palm",
+    "name": "Искрящаяся ладонь",
+    "nameEn": "Crackling Palm",
+    "url": "https://poe2db.tw/ru/Crackling_Palm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderfistUniqueSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Legionstride",
+    "name": "Поступь легиона Грубые поножи",
+    "nameEn": "Legionstride",
+    "url": "https://poe2db.tw/ru/Legionstride",
+    "category": "unique"
+  },
+  {
+    "id": "Corpsewade",
+    "name": "Ядоброды Железные поножи",
+    "nameEn": "Corpsewade",
+    "url": "https://poe2db.tw/ru/Corpsewade",
+    "category": "unique"
+  },
+  {
+    "id": "The_Infinite_Pursuit",
+    "name": "Бесконечная погоня Бронзовые поножи",
+    "nameEn": "The Infinite Pursuit",
+    "url": "https://poe2db.tw/ru/The_Infinite_Pursuit",
+    "category": "unique"
+  },
+  {
+    "id": "Trampletoe",
+    "name": "Плоскостопы Подогнанные поножи",
+    "nameEn": "Trampletoe",
+    "url": "https://poe2db.tw/ru/Trampletoe",
+    "category": "unique"
+  },
+  {
+    "id": "Birth_of_Fury",
+    "name": "Рождение ярости Каменные поножи",
+    "nameEn": "Birth of Fury",
+    "url": "https://poe2db.tw/ru/Birth_of_Fury",
+    "category": "unique"
+  },
+  {
+    "id": "Briarpatch",
+    "name": "Терновники Сапоги с тесьмой",
+    "nameEn": "Briarpatch",
+    "url": "https://poe2db.tw/ru/Briarpatch",
+    "category": "unique"
+  },
+  {
+    "id": "Gamblesprint",
+    "name": "Дух азарта Тиснёные сапоги",
+    "nameEn": "Gamblesprint",
+    "url": "https://poe2db.tw/ru/Gamblesprint",
+    "category": "unique"
+  },
+  {
+    "id": "Bushwhack",
+    "name": "Кустоломы Сапоги из кожи ящера",
+    "nameEn": "Bushwhack",
+    "url": "https://poe2db.tw/ru/Bushwhack",
+    "category": "unique"
+  },
+  {
+    "id": "Luminous_Pace",
+    "name": "Поступь света Соломенные сандалии",
+    "nameEn": "Luminous Pace",
+    "url": "https://poe2db.tw/ru/Luminous_Pace",
+    "category": "unique"
+  },
+  {
+    "id": "Wanderlust",
+    "name": "Странники Плетёные сандалии",
+    "nameEn": "Wanderlust",
+    "url": "https://poe2db.tw/ru/Wanderlust",
+    "category": "unique"
+  },
+  {
+    "id": "Bones_of_Ullr",
+    "name": "Кости Уллра Сетчатые сандалии",
+    "nameEn": "Bones of Ullr",
+    "url": "https://poe2db.tw/ru/Bones_of_Ullr",
+    "category": "unique"
+  },
+  {
+    "id": "Wondertrap",
+    "name": "Ведущие к чудесам Шёлковые тапочки",
+    "nameEn": "Wondertrap",
+    "url": "https://poe2db.tw/ru/Wondertrap",
+    "category": "unique"
+  },
+  {
+    "id": "Windscream",
+    "name": "Вопли ветра Пернатые сандалии",
+    "nameEn": "Windscream",
+    "url": "https://poe2db.tw/ru/Windscream",
+    "category": "unique"
+  },
+  {
+    "id": "The_Knight-errant",
+    "name": "Странствующий рыцарь Кольчужные сабатоны",
+    "nameEn": "The Knight-errant",
+    "url": "https://poe2db.tw/ru/The_Knight-errant",
+    "category": "unique"
+  },
+  {
+    "id": "Darkray_Vectors",
+    "name": "Несущие тьму Сабатоны с ремнями",
+    "nameEn": "Darkray Vectors",
+    "url": "https://poe2db.tw/ru/Darkray_Vectors",
+    "category": "unique"
+  },
+  {
+    "id": "Oberns_Bastion",
+    "name": "Бастион Оберна Пластинчатые сабатоны",
+    "nameEn": "Oberns Bastion",
+    "url": "https://poe2db.tw/ru/Oberns_Bastion",
+    "category": "unique"
+  },
+  {
+    "id": "Shankgonne",
+    "name": "Shankgonne Сплошные сабатоны",
+    "nameEn": "Shankgonne",
+    "url": "https://poe2db.tw/ru/Shankgonne",
+    "category": "unique"
+  },
+  {
+    "id": "Black_Powder_Blitz",
+    "name": "Взрыв чёрного пороха",
+    "nameEn": "Black Powder Blitz",
+    "url": "https://poe2db.tw/ru/Black_Powder_Blitz",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShankgonneSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Wake_of_Destruction",
+    "name": "Зачинщики разрушений Меховые сапоги",
+    "nameEn": "Wake of Destruction",
+    "url": "https://poe2db.tw/ru/Wake_of_Destruction",
+    "category": "unique"
+  },
+  {
+    "id": "Ghostmarch",
+    "name": "Марш призраков Прошитые ботинки",
+    "nameEn": "Ghostmarch",
+    "url": "https://poe2db.tw/ru/Ghostmarch",
+    "category": "unique"
+  },
+  {
+    "id": "Powertread",
+    "name": "Энергоступы Охотничьи ботинки",
+    "nameEn": "Powertread",
+    "url": "https://poe2db.tw/ru/Powertread",
+    "category": "unique"
+  },
+  {
+    "id": "Beetlebite",
+    "name": "Жучиный укус Бархатные ботинки",
+    "nameEn": "Beetlebite",
+    "url": "https://poe2db.tw/ru/Beetlebite",
+    "category": "unique"
+  },
+  {
+    "id": "Dionadair",
+    "name": "Защитник Обшарпанный ростовой щит",
+    "nameEn": "Dionadair",
+    "url": "https://poe2db.tw/ru/Dionadair",
+    "category": "unique"
+  },
+  {
+    "id": "Raise_Shield",
+    "name": "Поднять щит",
+    "nameEn": "Raise Shield",
+    "url": "https://poe2db.tw/ru/Raise_Shield",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldBlock.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Wulfsbane",
+    "name": "Погибель Вульфа Расписной ростовой щит",
+    "nameEn": "Wulfsbane",
+    "url": "https://poe2db.tw/ru/Wulfsbane",
+    "category": "unique"
+  },
+  {
+    "id": "Doomgate",
+    "name": "Врата Рока Окованный ростовой щит",
+    "nameEn": "Doomgate",
+    "url": "https://poe2db.tw/ru/Doomgate",
+    "category": "unique"
+  },
+  {
+    "id": "Window_to_Paradise",
+    "name": "Окно в рай Баррикадный ростовой щит",
+    "nameEn": "Window to Paradise",
+    "url": "https://poe2db.tw/ru/Window_to_Paradise",
+    "category": "unique"
+  },
+  {
+    "id": "Lycosidae",
+    "name": "Паук-волк Бастионный ростовой щит",
+    "nameEn": "Lycosidae",
+    "url": "https://poe2db.tw/ru/Lycosidae",
+    "category": "unique"
+  },
+  {
+    "id": "Redblade_Banner",
+    "name": "Знамя Красных сабель Геральдический ростовой щит",
+    "nameEn": "Redblade Banner",
+    "url": "https://poe2db.tw/ru/Redblade_Banner",
+    "category": "unique"
+  },
+  {
+    "id": "The_Surrender",
+    "name": "Отречение Каменный ростовой щит",
+    "nameEn": "The Surrender",
+    "url": "https://poe2db.tw/ru/The_Surrender",
+    "category": "unique"
+  },
+  {
+    "id": "Svalinn",
+    "name": "Свалинн Закалённый ростовой щит",
+    "nameEn": "Svalinn",
+    "url": "https://poe2db.tw/ru/Svalinn",
+    "category": "unique"
+  },
+  {
+    "id": "Cast_on_Block",
+    "name": "Сотворение чар при блоке",
+    "nameEn": "Cast on Block",
+    "url": "https://poe2db.tw/ru/Cast_on_Block",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnMeleeBlockSkill.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Chernobogs_Pillar",
+    "name": "Столп Чернобога Ростовой щит из чёрной стали",
+    "nameEn": "Chernobogs Pillar",
+    "url": "https://poe2db.tw/ru/Chernobogs_Pillar",
+    "category": "unique"
+  },
+  {
+    "id": "Arvils_Wheel",
+    "name": "Колесо Арвила Тарджет из твёрдой древесины",
+    "nameEn": "Arvils Wheel",
+    "url": "https://poe2db.tw/ru/Arvils_Wheel",
+    "category": "unique"
+  },
+  {
+    "id": "Merit_of_Service",
+    "name": "Доблесть служения Отделанный мехом тарджет",
+    "nameEn": "Merit of Service",
+    "url": "https://poe2db.tw/ru/Merit_of_Service",
+    "category": "unique"
+  },
+  {
+    "id": "Feathered_Fortress",
+    "name": "Пернатая крепость Тарджет с полумесяцем",
+    "nameEn": "Feathered Fortress",
+    "url": "https://poe2db.tw/ru/Feathered_Fortress",
+    "category": "unique"
+  },
+  {
+    "id": "Alkem_Eira",
+    "name": "Альким Эира Гербовый щит",
+    "nameEn": "Alkem Eira",
+    "url": "https://poe2db.tw/ru/Alkem_Eira",
+    "category": "unique"
+  },
+  {
+    "id": "Oaksworn",
+    "name": "Старый дуб Гербовый щит с символикой",
+    "nameEn": "Oaksworn",
+    "url": "https://poe2db.tw/ru/Oaksworn",
+    "category": "unique"
+  },
+  {
+    "id": "Saffells_Frame",
+    "name": "Самоделка Саффелла Гербовый щит с эмблемой",
+    "nameEn": "Saffells Frame",
+    "url": "https://poe2db.tw/ru/Saffells_Frame",
+    "category": "unique"
+  },
+  {
+    "id": "Crest_of_Ardura",
+    "name": "Герб Ардура Звенящий гербовый щит",
+    "nameEn": "Crest of Ardura",
+    "url": "https://poe2db.tw/ru/Crest_of_Ardura",
+    "category": "unique"
+  },
+  {
+    "id": "Mahuxotls_Machination",
+    "name": "Махинации Махушотля Гербовый щит знамения",
+    "nameEn": "Mahuxotls Machination",
+    "url": "https://poe2db.tw/ru/Mahuxotls_Machination",
+    "category": "unique"
+  },
+  {
+    "id": "Rise_of_the_Phoenix",
+    "name": "Возрождение Феникса Гербовый щит знамения",
+    "nameEn": "Rise of the Phoenix",
+    "url": "https://poe2db.tw/ru/Rise_of_the_Phoenix",
+    "category": "unique"
+  },
+  {
+    "id": "Dunkelhalt",
+    "name": "Тёмная хватка Кожаный баклер",
+    "nameEn": "Dunkelhalt",
+    "url": "https://poe2db.tw/ru/Dunkelhalt",
+    "category": "unique"
+  },
+  {
+    "id": "Parry",
+    "name": "Парирование",
+    "nameEn": "Parry",
+    "url": "https://poe2db.tw/ru/Parry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBucklerParry.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Nocturne",
+    "name": "Ноктюрн Деревянный баклер",
+    "nameEn": "Nocturne",
+    "url": "https://poe2db.tw/ru/Nocturne",
+    "category": "unique"
+  },
+  {
+    "id": "Rondel_de_Ezo",
+    "name": "Рондель де Эзо Облицованный баклер",
+    "nameEn": "Rondel de Ezo",
+    "url": "https://poe2db.tw/ru/Rondel_de_Ezo",
+    "category": "unique"
+  },
+  {
+    "id": "Bloodbarrier",
+    "name": "Кровавый заслон Железный баклер",
+    "nameEn": "Bloodbarrier",
+    "url": "https://poe2db.tw/ru/Bloodbarrier",
+    "category": "unique"
+  },
+  {
+    "id": "Kaltenhalt",
+    "name": "Кальтенхалт Ребристый баклер",
+    "nameEn": "Kaltenhalt",
+    "url": "https://poe2db.tw/ru/Kaltenhalt",
+    "category": "unique"
+  },
+  {
+    "id": "Silverthorne",
+    "name": "Серебряный шип Баклер с шипом",
+    "nameEn": "Silverthorne",
+    "url": "https://poe2db.tw/ru/Silverthorne",
+    "category": "unique"
+  },
+  {
+    "id": "Calgyras_Arc",
+    "name": "Дуга Кальгиры Украшенный баклер",
+    "nameEn": "Calgyras Arc",
+    "url": "https://poe2db.tw/ru/Calgyras_Arc",
+    "category": "unique"
+  },
+  {
+    "id": "Sunsplinter",
+    "name": "Осколок солнца Колющий баклер",
+    "nameEn": "Sunsplinter",
+    "url": "https://poe2db.tw/ru/Sunsplinter",
+    "category": "unique"
+  },
+  {
+    "id": "Deathrattle",
+    "name": "Предсмертный хрип Фокус из веток",
+    "nameEn": "Deathrattle",
+    "url": "https://poe2db.tw/ru/Deathrattle",
+    "category": "unique"
+  },
+  {
+    "id": "Threaded_Light",
+    "name": "Нить света Плетёный фокус",
+    "nameEn": "Threaded Light",
+    "url": "https://poe2db.tw/ru/Threaded_Light",
+    "category": "unique"
+  },
+  {
+    "id": "Effigy_of_Cruelty",
+    "name": "Жестокое чучело Фокус из рогов",
+    "nameEn": "Effigy of Cruelty",
+    "url": "https://poe2db.tw/ru/Effigy_of_Cruelty",
+    "category": "unique"
+  },
+  {
+    "id": "Carrion_Call",
+    "name": "Трупный зов Резной фокус",
+    "nameEn": "Carrion Call",
+    "url": "https://poe2db.tw/ru/Carrion_Call",
+    "category": "unique"
+  },
+  {
+    "id": "Serpents_Lesson",
+    "name": "Урок змеи Мелодичный фокус",
+    "nameEn": "Serpents Lesson",
+    "url": "https://poe2db.tw/ru/Serpents_Lesson",
+    "category": "unique"
+  },
+  {
+    "id": "The_Eternal_Spark",
+    "name": "Вечная искра Кристальный фокус",
+    "nameEn": "The Eternal Spark",
+    "url": "https://poe2db.tw/ru/The_Eternal_Spark",
+    "category": "unique"
+  },
+  {
+    "id": "Apeps_Supremacy",
+    "name": "Главенство Апепа Фокус вуду",
+    "nameEn": "Apeps Supremacy",
+    "url": "https://poe2db.tw/ru/Apeps_Supremacy",
+    "category": "unique"
+  },
+  {
+    "id": "Tabula_Rasa",
+    "name": "Табула раса Одеяние",
+    "nameEn": "Tabula Rasa",
+    "url": "https://poe2db.tw/ru/Tabula_Rasa",
+    "category": "unique"
+  },
+  {
+    "id": "Skin_of_the_Loyal",
+    "name": "Кожа верных Одеяние",
+    "nameEn": "Skin of the Loyal",
+    "url": "https://poe2db.tw/ru/Skin_of_the_Loyal",
+    "category": "unique"
+  },
+  {
+    "id": "Morior_Invictus",
+    "name": "Мориор Инвиктус Великолепное облачение",
+    "nameEn": "Morior Invictus",
+    "url": "https://poe2db.tw/ru/Morior_Invictus",
+    "category": "unique"
+  },
+  {
+    "id": "Solus_Ipse",
+    "name": "Солипсист Великолепный лик",
+    "nameEn": "Solus Ipse",
+    "url": "https://poe2db.tw/ru/Solus_Ipse",
+    "category": "unique"
+  },
+  {
+    "id": "Sine_Aequo",
+    "name": "Непревзойдённость Великолепные манжеты",
+    "nameEn": "Sine Aequo",
+    "url": "https://poe2db.tw/ru/Sine_Aequo",
+    "category": "unique"
+  },
+  {
+    "id": "Ab_Aeterno",
+    "name": "Извечные Великолепные набедренники",
+    "nameEn": "Ab Aeterno",
+    "url": "https://poe2db.tw/ru/Ab_Aeterno",
+    "category": "unique"
+  },
+  {
+    "id": "Demigods_Virtue",
+    "name": "Добродетель полубога Золотой лик",
+    "nameEn": "Demigods Virtue",
+    "url": "https://poe2db.tw/ru/Demigods_Virtue",
+    "category": "unique"
+  },
+  {
+    "id": "Prism_Guardian",
+    "name": "Призматический страж Затейливый гербовый щит",
+    "nameEn": "Prism Guardian",
+    "url": "https://poe2db.tw/ru/Prism_Guardian",
+    "category": "unique"
+  },
+  {
+    "id": "Rathpith_Globe",
+    "name": "Сфера мёртвых Священный фокус",
+    "nameEn": "Rathpith Globe",
+    "url": "https://poe2db.tw/ru/Rathpith_Globe",
+    "category": "unique"
+  },
+  {
+    "id": "Heroic_Tragedy",
+    "name": "Трагедия героев Вневременной самоцвет",
+    "nameEn": "Heroic Tragedy",
+    "url": "https://poe2db.tw/ru/Heroic_Tragedy",
+    "category": "unique"
+  },
+  {
+    "id": "Grand_Spectrum",
+    "name": "Великий образ Рубин",
+    "nameEn": "Grand Spectrum",
+    "url": "https://poe2db.tw/ru/Grand_Spectrum",
+    "category": "unique"
+  },
+  {
+    "id": "Megalomaniac",
+    "name": "Мания величия Алмаз",
+    "nameEn": "Megalomaniac",
+    "url": "https://poe2db.tw/ru/Megalomaniac",
+    "category": "unique"
+  },
+  {
+    "id": "From_Nothing",
+    "name": "Из ничего Алмаз",
+    "nameEn": "From Nothing",
+    "url": "https://poe2db.tw/ru/From_Nothing",
+    "category": "unique"
+  },
+  {
+    "id": "Controlled_Metamorphosis",
+    "name": "Управляемый метаморфоз Алмаз",
+    "nameEn": "Controlled Metamorphosis",
+    "url": "https://poe2db.tw/ru/Controlled_Metamorphosis",
+    "category": "unique"
+  },
+  {
+    "id": "Prism_of_Belief",
+    "name": "Призма убеждений Алмаз",
+    "nameEn": "Prism of Belief",
+    "url": "https://poe2db.tw/ru/Prism_of_Belief",
+    "category": "unique"
+  },
+  {
+    "id": "The_Adorned",
+    "name": "Былой блеск Алмаз",
+    "nameEn": "The Adorned",
+    "url": "https://poe2db.tw/ru/The_Adorned",
+    "category": "unique"
+  },
+  {
+    "id": "Heart_of_the_Well",
+    "name": "Сердце Колодца Алмаз",
+    "nameEn": "Heart of the Well",
+    "url": "https://poe2db.tw/ru/Heart_of_the_Well",
+    "category": "unique"
+  },
+  {
+    "id": "Against_the_Darkness",
+    "name": "Противление тьме Утерянный алмаз",
+    "nameEn": "Against the Darkness",
+    "url": "https://poe2db.tw/ru/Against_the_Darkness",
+    "category": "unique"
+  },
+  {
+    "id": "The_Peacemakers_Draught",
+    "name": "Вытяжка миротворца Амфора",
+    "nameEn": "The Peacemakers Draught",
+    "url": "https://poe2db.tw/ru/The_Peacemakers_Draught",
+    "category": "unique"
+  },
+  {
+    "id": "The_Desperate_Alliance",
+    "name": "Отчаянный союз Ваза",
+    "nameEn": "The Desperate Alliance",
+    "url": "https://poe2db.tw/ru/The_Desperate_Alliance",
+    "category": "unique"
+  },
+  {
+    "id": "The_Changing_Seasons",
+    "name": "Сменяющиеся сезоны Печать",
+    "nameEn": "The Changing Seasons",
+    "url": "https://poe2db.tw/ru/The_Changing_Seasons",
+    "category": "unique"
+  },
+  {
+    "id": "The_Burden_of_Leadership",
+    "name": "Бремя лидерства Гобелен",
+    "nameEn": "The Burden of Leadership",
+    "url": "https://poe2db.tw/ru/The_Burden_of_Leadership",
+    "category": "unique"
+  },
+  {
+    "id": "The_Last_Flame",
+    "name": "Последнее пламя Курительница",
+    "nameEn": "The Last Flame",
+    "url": "https://poe2db.tw/ru/The_Last_Flame",
+    "category": "unique"
+  },
+  {
+    "id": "Asphyxias_Wrath",
+    "name": "Гнев Асфиксии Колчан охотничьих стрел",
+    "nameEn": "Asphyxias Wrath",
+    "url": "https://poe2db.tw/ru/Asphyxias_Wrath",
+    "category": "unique"
+  },
+  {
+    "id": "Blackgleam",
+    "name": "Отсвет мрака Колчан огненных стрел",
+    "nameEn": "Blackgleam",
+    "url": "https://poe2db.tw/ru/Blackgleam",
+    "category": "unique"
+  },
+  {
+    "id": "The_Lethal_Draw",
+    "name": "Смертельный натяг Колчан освящённых стрел",
+    "nameEn": "The Lethal Draw",
+    "url": "https://poe2db.tw/ru/The_Lethal_Draw",
+    "category": "unique"
+  },
+  {
+    "id": "Rearguard",
+    "name": "Закрытая спина Колчан затупленных стрел",
+    "nameEn": "Rearguard",
+    "url": "https://poe2db.tw/ru/Rearguard",
+    "category": "unique"
+  },
+  {
+    "id": "Murkshaft",
+    "name": "Болотный черенок Колчан отравленных стрел",
+    "nameEn": "Murkshaft",
+    "url": "https://poe2db.tw/ru/Murkshaft",
+    "category": "unique"
+  },
+  {
+    "id": "Bursting_Fen_Toad",
+    "name": "Взрывная болотная жаба",
+    "nameEn": "Bursting Fen Toad",
+    "url": "https://poe2db.tw/ru/Bursting_Fen_Toad",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MurkshaftToads.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Cadiros_Gambit",
+    "name": "Гамбит Кадиро Колчан боевых стрел",
+    "nameEn": "Cadiros Gambit",
+    "url": "https://poe2db.tw/ru/Cadiros_Gambit",
+    "category": "unique"
+  },
+  {
+    "id": "Beyond_Reach",
+    "name": "За гранью Колчан жестоких стрел",
+    "nameEn": "Beyond Reach",
+    "url": "https://poe2db.tw/ru/Beyond_Reach",
+    "category": "unique"
+  },
+  {
+    "id": "Igniferis",
+    "name": "Игниферис Алый амулет",
+    "nameEn": "Igniferis",
+    "url": "https://poe2db.tw/ru/Igniferis",
+    "category": "unique"
+  },
+  {
+    "id": "Idol_of_Uldurn",
+    "name": "Идол Улдурна Алый амулет",
+    "nameEn": "Idol of Uldurn",
+    "url": "https://poe2db.tw/ru/Idol_of_Uldurn",
+    "category": "unique"
+  },
+  {
+    "id": "The_Everlasting_Gaze",
+    "name": "Вечный взор Лазурный амулет",
+    "nameEn": "The Everlasting Gaze",
+    "url": "https://poe2db.tw/ru/The_Everlasting_Gaze",
+    "category": "unique"
+  },
+  {
+    "id": "Ungils_Harmony",
+    "name": "Гармония Ангила Лазурный амулет",
+    "nameEn": "Ungils Harmony",
+    "url": "https://poe2db.tw/ru/Ungils_Harmony",
+    "category": "unique"
+  },
+  {
+    "id": "Revered_Resin",
+    "name": "Почтенная смола Амулет с янтарём",
+    "nameEn": "Revered Resin",
+    "url": "https://poe2db.tw/ru/Revered_Resin",
+    "category": "unique"
+  },
+  {
+    "id": "Carnage_Heart",
+    "name": "Сердце бойни Амулет с янтарём",
+    "nameEn": "Carnage Heart",
+    "url": "https://poe2db.tw/ru/Carnage_Heart",
+    "category": "unique"
+  },
+  {
+    "id": "Xophs_Blood",
+    "name": "Кровь Ксофа Амулет с янтарём",
+    "nameEn": "Xophs Blood",
+    "url": "https://poe2db.tw/ru/Xophs_Blood",
+    "category": "unique"
+  },
+  {
+    "id": "Surefooted_Sigil",
+    "name": "Медальон твёрдого шага Амулет с нефритом",
+    "nameEn": "Surefooted Sigil",
+    "url": "https://poe2db.tw/ru/Surefooted_Sigil",
+    "category": "unique"
+  },
+  {
+    "id": "Choir_of_the_Storm",
+    "name": "Хор бури Амулет с нефритом",
+    "nameEn": "Choir of the Storm",
+    "url": "https://poe2db.tw/ru/Choir_of_the_Storm",
+    "category": "unique"
+  },
+  {
+    "id": "Defiance_of_Destiny",
+    "name": "Непокорность судьбе Амулет с нефритом",
+    "nameEn": "Defiance of Destiny",
+    "url": "https://poe2db.tw/ru/Defiance_of_Destiny",
+    "category": "unique"
+  },
+  {
+    "id": "Ligurium_Talisman",
+    "name": "Лигурский талисман Амулет с лазуритом",
+    "nameEn": "Ligurium Talisman",
+    "url": "https://poe2db.tw/ru/Ligurium_Talisman",
+    "category": "unique"
+  },
+  {
+    "id": "The_Pandemonius",
+    "name": "Обитель демонов Амулет с лазуритом",
+    "nameEn": "The Pandemonius",
+    "url": "https://poe2db.tw/ru/The_Pandemonius",
+    "category": "unique"
+  },
+  {
+    "id": "Stone_of_Lazhwar",
+    "name": "Камень Лазвара Амулет с лазуритом",
+    "nameEn": "Stone of Lazhwar",
+    "url": "https://poe2db.tw/ru/Stone_of_Lazhwar",
+    "category": "unique"
+  },
+  {
+    "id": "Rondel_of_Fragility",
+    "name": "Круг уязвимости Лунный амулет",
+    "nameEn": "Rondel of Fragility",
+    "url": "https://poe2db.tw/ru/Rondel_of_Fragility",
+    "category": "unique"
+  },
+  {
+    "id": "The_Anvil",
+    "name": "Наковальня Амулет с кровавым камнем",
+    "nameEn": "The Anvil",
+    "url": "https://poe2db.tw/ru/The_Anvil",
+    "category": "unique"
+  },
+  {
+    "id": "Yoke_of_Suffering",
+    "name": "Бремя страданий Амулет с кровавым камнем",
+    "nameEn": "Yoke of Suffering",
+    "url": "https://poe2db.tw/ru/Yoke_of_Suffering",
+    "category": "unique"
+  },
+  {
+    "id": "Astramentis",
+    "name": "Астраментис Звёздный амулет",
+    "nameEn": "Astramentis",
+    "url": "https://poe2db.tw/ru/Astramentis",
+    "category": "unique"
+  },
+  {
+    "id": "Fixation_of_Yix",
+    "name": "Одержимость Ийи Звёздный амулет",
+    "nameEn": "Fixation of Yix",
+    "url": "https://poe2db.tw/ru/Fixation_of_Yix",
+    "category": "unique"
+  },
+  {
+    "id": "Strugglescream",
+    "name": "Крик борьбы Звёздный амулет",
+    "nameEn": "Strugglescream",
+    "url": "https://poe2db.tw/ru/Strugglescream",
+    "category": "unique"
+  },
+  {
+    "id": "Hinekoras_Sight",
+    "name": "Взгляд Хинекоры Звёздный амулет",
+    "nameEn": "Hinekoras Sight",
+    "url": "https://poe2db.tw/ru/Hinekoras_Sight",
+    "category": "unique"
+  },
+  {
+    "id": "Future-Past",
+    "name": "Прошлое и будущее",
+    "nameEn": "Future-Past",
+    "url": "https://poe2db.tw/ru/Future-Past",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HinekorasSightUnique.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Beacon_of_Azis",
+    "name": "Сигнал Азиса Солнечный амулет",
+    "nameEn": "Beacon of Azis",
+    "url": "https://poe2db.tw/ru/Beacon_of_Azis",
+    "category": "unique"
+  },
+  {
+    "id": "Fireflower",
+    "name": "Пламенный цветок Солнечный амулет",
+    "nameEn": "Fireflower",
+    "url": "https://poe2db.tw/ru/Fireflower",
+    "category": "unique"
+  },
+  {
+    "id": "Eye_of_Chayula",
+    "name": "Глаз Чаюлы Золотой амулет",
+    "nameEn": "Eye of Chayula",
+    "url": "https://poe2db.tw/ru/Eye_of_Chayula",
+    "category": "unique"
+  },
+  {
+    "id": "Serpents_Egg",
+    "name": "Змеиное яйцо Золотой амулет",
+    "nameEn": "Serpents Egg",
+    "url": "https://poe2db.tw/ru/Serpents_Egg",
+    "category": "unique"
+  },
+  {
+    "id": "Blackheart",
+    "name": "Чёрное сердце Железное кольцо",
+    "nameEn": "Blackheart",
+    "url": "https://poe2db.tw/ru/Blackheart",
+    "category": "unique"
+  },
+  {
+    "id": "Icefang_Orbit",
+    "name": "Перстень ледяного клыка Железное кольцо",
+    "nameEn": "Icefang Orbit",
+    "url": "https://poe2db.tw/ru/Icefang_Orbit",
+    "category": "unique"
+  },
+  {
+    "id": "Prized_Pain",
+    "name": "Заветная боль Железное кольцо",
+    "nameEn": "Prized Pain",
+    "url": "https://poe2db.tw/ru/Prized_Pain",
+    "category": "unique"
+  },
+  {
+    "id": "Venopuncture",
+    "name": "Ядовитый надрез Железное кольцо",
+    "nameEn": "Venopuncture",
+    "url": "https://poe2db.tw/ru/Venopuncture",
+    "category": "unique"
+  },
+  {
+    "id": "Doedres_Damning",
+    "name": "Проклятие Доэдре Кольцо с лазуритом",
+    "nameEn": "Doedres Damning",
+    "url": "https://poe2db.tw/ru/Doedres_Damning",
+    "category": "unique"
+  },
+  {
+    "id": "Glowswarm",
+    "name": "Светлячок Кольцо с лазуритом",
+    "nameEn": "Glowswarm",
+    "url": "https://poe2db.tw/ru/Glowswarm",
+    "category": "unique"
+  },
+  {
+    "id": "Seed_of_Cataclysm",
+    "name": "Семя Катаклизма Кольцо с лазуритом",
+    "nameEn": "Seed of Cataclysm",
+    "url": "https://poe2db.tw/ru/Seed_of_Cataclysm",
+    "category": "unique"
+  },
+  {
+    "id": "Cracklecreep",
+    "name": "Трескучий пожар Кольцо с рубином",
+    "nameEn": "Cracklecreep",
+    "url": "https://poe2db.tw/ru/Cracklecreep",
+    "category": "unique"
+  },
+  {
+    "id": "Blistering_Bond",
+    "name": "Жгучий перстень Кольцо с рубином",
+    "nameEn": "Blistering Bond",
+    "url": "https://poe2db.tw/ru/Blistering_Bond",
+    "category": "unique"
+  },
+  {
+    "id": "Polcirkeln",
+    "name": "Полярный круг Кольцо с сапфиром",
+    "nameEn": "Polcirkeln",
+    "url": "https://poe2db.tw/ru/Polcirkeln",
+    "category": "unique"
+  },
+  {
+    "id": "Dream_Fragments",
+    "name": "Осколки снов Кольцо с сапфиром",
+    "nameEn": "Dream Fragments",
+    "url": "https://poe2db.tw/ru/Dream_Fragments",
+    "category": "unique"
+  },
+  {
+    "id": "Whisper_of_the_Brotherhood",
+    "name": "Шёпот братства Кольцо с сапфиром",
+    "nameEn": "Whisper of the Brotherhood",
+    "url": "https://poe2db.tw/ru/Whisper_of_the_Brotherhood",
+    "category": "unique"
+  },
+  {
+    "id": "The_Burrower",
+    "name": "Землекоп Кольцо с топазом",
+    "nameEn": "The Burrower",
+    "url": "https://poe2db.tw/ru/The_Burrower",
+    "category": "unique"
+  },
+  {
+    "id": "Call_of_the_Brotherhood",
+    "name": "Зов братьев Кольцо с топазом",
+    "nameEn": "Call of the Brotherhood",
+    "url": "https://poe2db.tw/ru/Call_of_the_Brotherhood",
+    "category": "unique"
+  },
+  {
+    "id": "Levinstone",
+    "name": "Молнекамень Кольцо с топазом",
+    "nameEn": "Levinstone",
+    "url": "https://poe2db.tw/ru/Levinstone",
+    "category": "unique"
+  },
+  {
+    "id": "Mings_Heart",
+    "name": "Сердце Мина Кольцо с аметистом",
+    "nameEn": "Mings Heart",
+    "url": "https://poe2db.tw/ru/Mings_Heart",
+    "category": "unique"
+  },
+  {
+    "id": "Original_Sin",
+    "name": "Первородный грех Кольцо с аметистом",
+    "nameEn": "Original Sin",
+    "url": "https://poe2db.tw/ru/Original_Sin",
+    "category": "unique"
+  },
+  {
+    "id": "Blackflame",
+    "name": "Чёрное пламя Кольцо с аметистом",
+    "nameEn": "Blackflame",
+    "url": "https://poe2db.tw/ru/Blackflame",
+    "category": "unique"
+  },
+  {
+    "id": "Vigilant_View",
+    "name": "Бдительный взор Кольцо с изумрудом",
+    "nameEn": "Vigilant View",
+    "url": "https://poe2db.tw/ru/Vigilant_View",
+    "category": "unique"
+  },
+  {
+    "id": "Death_Rush",
+    "name": "Смертельная спешка Кольцо с изумрудом",
+    "nameEn": "Death Rush",
+    "url": "https://poe2db.tw/ru/Death_Rush",
+    "category": "unique"
+  },
+  {
+    "id": "Thiefs_Torment",
+    "name": "Воровская мука Кольцо с изумрудом",
+    "nameEn": "Thiefs Torment",
+    "url": "https://poe2db.tw/ru/Thiefs_Torment",
+    "category": "unique"
+  },
+  {
+    "id": "Evergrasping_Ring",
+    "name": "Вечноцепкий перстень Жемчужное кольцо",
+    "nameEn": "Evergrasping Ring",
+    "url": "https://poe2db.tw/ru/Evergrasping_Ring",
+    "category": "unique"
+  },
+  {
+    "id": "Snakepit",
+    "name": "Серпентарий Жемчужное кольцо",
+    "nameEn": "Snakepit",
+    "url": "https://poe2db.tw/ru/Snakepit",
+    "category": "unique"
+  },
+  {
+    "id": "Heartbound_Loop",
+    "name": "Сердечная связь Жемчужное кольцо",
+    "nameEn": "Heartbound Loop",
+    "url": "https://poe2db.tw/ru/Heartbound_Loop",
+    "category": "unique"
+  },
+  {
+    "id": "Gifts_from_Above",
+    "name": "Дары небес Радужное кольцо",
+    "nameEn": "Gifts from Above",
+    "url": "https://poe2db.tw/ru/Gifts_from_Above",
+    "category": "unique"
+  },
+  {
+    "id": "Perandus_Seal",
+    "name": "Печатка Перандусов Золотое кольцо",
+    "nameEn": "Perandus Seal",
+    "url": "https://poe2db.tw/ru/Perandus_Seal",
+    "category": "unique"
+  },
+  {
+    "id": "Andvarius",
+    "name": "Андвариус Золотое кольцо",
+    "nameEn": "Andvarius",
+    "url": "https://poe2db.tw/ru/Andvarius",
+    "category": "unique"
+  },
+  {
+    "id": "Ventors_Gamble",
+    "name": "Игра Вентора Золотое кольцо",
+    "nameEn": "Ventors Gamble",
+    "url": "https://poe2db.tw/ru/Ventors_Gamble",
+    "category": "unique"
+  },
+  {
+    "id": "Bursting_Decay",
+    "name": "Взрывное разложение Кольцо без камня",
+    "nameEn": "Bursting Decay",
+    "url": "https://poe2db.tw/ru/Bursting_Decay",
+    "category": "unique"
+  },
+  {
+    "id": "Grip_of_Kulemak",
+    "name": "Хватка Кулемака Печатка Бездны",
+    "nameEn": "Grip of Kulemak",
+    "url": "https://poe2db.tw/ru/Grip_of_Kulemak",
+    "category": "unique"
+  },
+  {
+    "id": "Meginords_Girdle",
+    "name": "Ремень Мегинорда Ремень из сыромятной кожи",
+    "nameEn": "Meginords Girdle",
+    "url": "https://poe2db.tw/ru/Meginords_Girdle",
+    "category": "unique"
+  },
+  {
+    "id": "Midnight_Braid",
+    "name": "Полуночная тесьма Ремень из сыромятной кожи",
+    "nameEn": "Midnight Braid",
+    "url": "https://poe2db.tw/ru/Midnight_Braid",
+    "category": "unique"
+  },
+  {
+    "id": "Keelhaul",
+    "name": "Килевание Матерчатый пояс",
+    "nameEn": "Keelhaul",
+    "url": "https://poe2db.tw/ru/Keelhaul",
+    "category": "unique"
+  },
+  {
+    "id": "Umbilicus_Immortalis",
+    "name": "Умбиликус Имморталис Матерчатый пояс",
+    "nameEn": "Umbilicus Immortalis",
+    "url": "https://poe2db.tw/ru/Umbilicus_Immortalis",
+    "category": "unique"
+  },
+  {
+    "id": "Birthright_Buckle",
+    "name": "Пряжка первородства Широкий ремень",
+    "nameEn": "Birthright Buckle",
+    "url": "https://poe2db.tw/ru/Birthright_Buckle",
+    "category": "unique"
+  },
+  {
+    "id": "Byrnabas",
+    "name": "Барнабас Широкий ремень",
+    "nameEn": "Byrnabas",
+    "url": "https://poe2db.tw/ru/Byrnabas",
+    "category": "unique"
+  },
+  {
+    "id": "The_Gnashing_Sash",
+    "name": "Зубастый кушак Широкий ремень",
+    "nameEn": "The Gnashing Sash",
+    "url": "https://poe2db.tw/ru/The_Gnashing_Sash",
+    "category": "unique"
+  },
+  {
+    "id": "Soul_Tether",
+    "name": "Оковы души Длинный ремень",
+    "nameEn": "Soul Tether",
+    "url": "https://poe2db.tw/ru/Soul_Tether",
+    "category": "unique"
+  },
+  {
+    "id": "Goregirdle",
+    "name": "Кровавый кушак Ремень из пластин",
+    "nameEn": "Goregirdle",
+    "url": "https://poe2db.tw/ru/Goregirdle",
+    "category": "unique"
+  },
+  {
+    "id": "Ryslathas_Coil",
+    "name": "Моток Рюслаты Декорированный ремень",
+    "nameEn": "Ryslathas Coil",
+    "url": "https://poe2db.tw/ru/Ryslathas_Coil",
+    "category": "unique"
+  },
+  {
+    "id": "Cowards_Legacy",
+    "name": "Наследие труса Кольчужный ремень",
+    "nameEn": "Cowards Legacy",
+    "url": "https://poe2db.tw/ru/Cowards_Legacy",
+    "category": "unique"
+  },
+  {
+    "id": "Bijouborne",
+    "name": "Цацконосец Двойной ремень",
+    "nameEn": "Bijouborne",
+    "url": "https://poe2db.tw/ru/Bijouborne",
+    "category": "unique"
+  },
+  {
+    "id": "Cast_on_Charm_Use",
+    "name": "Сотворение чар при использовании оберега",
+    "nameEn": "Cast on Charm Use",
+    "url": "https://poe2db.tw/ru/Cast_on_Charm_Use",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCharm.webp",
+    "category": "unique"
+  },
+  {
+    "id": "Waistgate",
+    "name": "Врата на талии Тяжёлый ремень",
+    "nameEn": "Waistgate",
+    "url": "https://poe2db.tw/ru/Waistgate",
+    "category": "unique"
+  },
+  {
+    "id": "Headhunter",
+    "name": "Охотник за головами Тяжёлый ремень",
+    "nameEn": "Headhunter",
+    "url": "https://poe2db.tw/ru/Headhunter",
+    "category": "unique"
+  },
+  {
+    "id": "Zerphis_Genesis",
+    "name": "Зарождение Зерфи Тяжёлый ремень",
+    "nameEn": "Zerphis Genesis",
+    "url": "https://poe2db.tw/ru/Zerphis_Genesis",
+    "category": "unique"
+  },
+  {
+    "id": "Ingenuity",
+    "name": "Находчивость Практичный ремень",
+    "nameEn": "Ingenuity",
+    "url": "https://poe2db.tw/ru/Ingenuity",
+    "category": "unique"
+  },
+  {
+    "id": "Shavronnes_Satchel",
+    "name": "Пояс Шавронн Тонкий ремень",
+    "nameEn": "Shavronnes Satchel",
+    "url": "https://poe2db.tw/ru/Shavronnes_Satchel",
+    "category": "unique"
+  },
+  {
+    "id": "Darkness_Enthroned",
+    "name": "Воцарившаяся тьма Тонкий ремень",
+    "nameEn": "Darkness Enthroned",
+    "url": "https://poe2db.tw/ru/Darkness_Enthroned",
+    "category": "unique"
+  },
+  {
+    "id": "Blood_of_the_Warrior",
+    "name": "Кровь каруи Громадный флакон жизни",
+    "nameEn": "Blood of the Warrior",
+    "url": "https://poe2db.tw/ru/Blood_of_the_Warrior",
+    "category": "unique"
+  },
+  {
+    "id": "Olroths_Resolve",
+    "name": "Решительность Олрота Совершенный флакон жизни",
+    "nameEn": "Olroths Resolve",
+    "url": "https://poe2db.tw/ru/Olroths_Resolve",
+    "category": "unique"
+  },
+  {
+    "id": "Melting_Maelstrom",
+    "name": "Тающая круговерть Совершенный флакон маны",
+    "nameEn": "Melting Maelstrom",
+    "url": "https://poe2db.tw/ru/Melting_Maelstrom",
+    "category": "unique"
+  },
+  {
+    "id": "Nascent_Hope",
+    "name": "Зарождающаяся надежда Тающий оберег",
+    "nameEn": "Nascent Hope",
+    "url": "https://poe2db.tw/ru/Nascent_Hope",
+    "category": "unique"
+  },
+  {
+    "id": "Sanguis_Heroum",
+    "name": "Кровавый героизм Рубцующий оберег",
+    "nameEn": "Sanguis Heroum",
+    "url": "https://poe2db.tw/ru/Sanguis_Heroum",
+    "category": "unique"
+  },
+  {
+    "id": "Arakaalis_Gift",
+    "name": "Дар Аракаали Оберег противоядия",
+    "nameEn": "Arakaalis Gift",
+    "url": "https://poe2db.tw/ru/Arakaalis_Gift",
+    "category": "unique"
+  },
+  {
+    "id": "Beiras_Anguish",
+    "name": "Боль Бейры Охлаждающий оберег",
+    "nameEn": "Beiras Anguish",
+    "url": "https://poe2db.tw/ru/Beiras_Anguish",
+    "category": "unique"
+  },
+  {
+    "id": "The_Black_Cat",
+    "name": "Чёрная кошка Заземляющий оберег",
+    "nameEn": "The Black Cat",
+    "url": "https://poe2db.tw/ru/The_Black_Cat",
+    "category": "unique"
+  },
+  {
+    "id": "For_Utopia",
+    "name": "За Утопию Каменный оберег",
+    "nameEn": "For Utopia",
+    "url": "https://poe2db.tw/ru/For_Utopia",
+    "category": "unique"
+  },
+  {
+    "id": "The_Fall_of_the_Axe",
+    "name": "Падение топора Серебряный оберег",
+    "nameEn": "The Fall of the Axe",
+    "url": "https://poe2db.tw/ru/The_Fall_of_the_Axe",
+    "category": "unique"
+  },
+  {
+    "id": "Ngamahus_Chosen",
+    "name": "Избранник Нгамаху Оберег с рубином",
+    "nameEn": "Ngamahus Chosen",
+    "url": "https://poe2db.tw/ru/Ngamahus_Chosen",
+    "category": "unique"
+  },
+  {
+    "id": "Breath_of_the_Mountains",
+    "name": "Дыханье гор Оберег с сапфиром",
+    "nameEn": "Breath of the Mountains",
+    "url": "https://poe2db.tw/ru/Breath_of_the_Mountains",
+    "category": "unique"
+  },
+  {
+    "id": "Valakos_Roar",
+    "name": "Рёв Валако Оберег с топазом",
+    "nameEn": "Valakos Roar",
+    "url": "https://poe2db.tw/ru/Valakos_Roar",
+    "category": "unique"
+  },
+  {
+    "id": "Forsaken_Bangle",
+    "name": "Браслет отречения Оберег с аметистом",
+    "nameEn": "Forsaken Bangle",
+    "url": "https://poe2db.tw/ru/Forsaken_Bangle",
+    "category": "unique"
+  },
+  {
+    "id": "Rite_of_Passage",
+    "name": "Обряд инициации Золотой оберег",
+    "nameEn": "Rite of Passage",
+    "url": "https://poe2db.tw/ru/Rite_of_Passage",
+    "category": "unique"
+  },
+  {
+    "id": "Kalandras_Touch",
+    "name": "Касание Каландры Кольцо",
+    "nameEn": "Kalandras Touch",
+    "url": "https://poe2db.tw/ru/Kalandras_Touch",
+    "category": "unique"
+  },
+  {
+    "id": "Sekhemas_Resolve",
+    "name": "Решимость Сехемы Кольцо",
+    "nameEn": "Sekhemas Resolve",
+    "url": "https://poe2db.tw/ru/Sekhemas_Resolve",
+    "category": "unique"
+  },
+  {
+    "id": "Wraeclast_Besieged",
+    "name": "Рэкласт под осадой Плитка Предтеч Разлома",
+    "nameEn": "Wraeclast Besieged",
+    "url": "https://poe2db.tw/ru/Wraeclast_Besieged",
+    "category": "unique"
+  },
+  {
+    "id": "Forgotten_By_Time",
+    "name": "Забытые временем Плитка Предтеч Экспедиции",
+    "nameEn": "Forgotten By Time",
+    "url": "https://poe2db.tw/ru/Forgotten_By_Time",
+    "category": "unique"
+  },
+  {
+    "id": "Clear_Skies",
+    "name": "Ясное небо Плитка Предтеч Делириума",
+    "nameEn": "Clear Skies",
+    "url": "https://poe2db.tw/ru/Clear_Skies",
+    "category": "unique"
+  },
+  {
+    "id": "Freedom_of_Faith",
+    "name": "Свобода веры Плитка Предтеч Ритуала",
+    "nameEn": "Freedom of Faith",
+    "url": "https://poe2db.tw/ru/Freedom_of_Faith",
+    "category": "unique"
+  },
+  {
+    "id": "The_Grand_Project",
+    "name": "Великий план Плитка Предтеч",
+    "nameEn": "The Grand Project",
+    "url": "https://poe2db.tw/ru/The_Grand_Project",
+    "category": "unique"
+  },
+  {
+    "id": "Visions_of_Paradise",
+    "name": "Видения Рая Плитка Предтеч",
+    "nameEn": "Visions of Paradise",
+    "url": "https://poe2db.tw/ru/Visions_of_Paradise",
+    "category": "unique"
+  },
+  {
+    "id": "Season_of_the_Hunt",
+    "name": "Сезон охоты Плитка Предтеч Смотрителя",
+    "nameEn": "Season of the Hunt",
+    "url": "https://poe2db.tw/ru/Season_of_the_Hunt",
+    "category": "unique"
+  },
+  {
+    "id": "Cruel_Hegemony",
+    "name": "Жестокая гегемония Плитка Предтеч Смотрителя",
+    "nameEn": "Cruel Hegemony",
+    "url": "https://poe2db.tw/ru/Cruel_Hegemony",
+    "category": "unique"
+  }
+]

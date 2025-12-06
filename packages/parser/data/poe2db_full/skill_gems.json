@@ -1,0 +1,527 @@
+[
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Эксгумация Инфекция Скелет-снайпер"
+  },
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Слабость Костяная клетка Похищение сущности Скелет-поджигатель"
+  },
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Поднятие зомби Буря костей Подношение боли Скелет-маг льда"
+  },
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Беззащитность Поимка призрака Подрыв трупа Нечестивый ритуал"
+  },
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Скелет-разоритель Отчаяние Тёмное чучело"
+  },
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Скелет-маг молний Взрыв порчи Подношение костей"
+  },
+  {
+    "id": "Оккультный",
+    "name": "Оккультный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconOccult.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Скелет-громила Скелет-клерик Подношение души"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Стрела молнии Выстрел с отскоком Громоотвод Ядовитая взрывная стрела"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Прицельный выстрел Льдистые стрелы Стрела лиан Стрела призыва бури"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Ядовитое цветение Стрела-проводник Очередь Замораживающий залп"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Метка снайпера Газовая стрела Громовая метка"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Взрывная стрела Ледяной выстрел Ливень стрел"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Стрела цепной молнии Вихрь стрел"
+  },
+  {
+    "id": "Лук",
+    "name": "Лук",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconBow.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Спиральный залп Магнетический залп Отравляющее поле"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Крутящий удар Дробление костей Землетрясение"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Удар щитом Сотрясающий тотем Разрушитель брони Клич преисподней"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Магмовый взрыв Совершенный удар Резонирующий щит"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Стена щитов Разлом земли Вулканический разлом Наскок"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Укрепляющий клич Молот кузни Раскол"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Сверхмощный удар Сейсмический клич Натиск"
+  },
+  {
+    "id": "Булава",
+    "name": "Булава",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconMace.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Клич предков Молот богов Тотем-воин предков"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Искра Кольцо льда Стена пламени Морозная бомба"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Морозные иглы Живая бомба Огненный шар Сфера бурь"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Цепь молний Морозный шар Подрыв Янтарный шквал"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Уязвимость к стихиям Буря маны Путы времени"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Испепеление Грозовой переход Стена льда"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Шаровая молния Огненный шторм Комета"
+  },
+  {
+    "id": "Стихийный",
+    "name": "Стихийный",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconElemental.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Пламенный взрыв Око зимы Проводник молнии"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Отступление Вихревой удар Смерч Взрывное копьё"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Выпад Ледяные клыки Копьё молнии Добивание слабых"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Стремительное нападение Штормовое копьё Очередь Поле копий"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Первобытные удары Леденящее копьё Кровавая охота"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Грозовой скачок Метка кровавой гончей Приручение зверя"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Стихийный раскол Вихревое копьё"
+  },
+  {
+    "id": "Копьё",
+    "name": "Копьё",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconSpear.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Копьё Солярис Ярость воздушного змея"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Взрывная граната Болты вечной мерзлоты Осколочные снаряды Бронебойные снаряды"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Ослепляющая граната Высокоскоростные снаряды Поджигающий выстрел"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Электризующие осколки Ледяные осколки Газовая граната Быстрый выстрел"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Артиллерийская баллиста Леденящий болт Взрывной выстрел Электрическая граната"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Масляная граната Осадная баллиста Штормовой болт"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Град снарядов Электровспышечные снаряды Экстренная перезарядка Мортира"
+  },
+  {
+    "id": "Самострел",
+    "name": "Самострел",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconCrossbow.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Осадный залп Плазменный заряд Кластерная граната"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "1",
+    "камни": "Раскаты грома Направленная заморозка Смертельная длань Ледяной каскад"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "3",
+    "камни": "Оглушающая длань Удар в прыжке Колокол бури"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "5",
+    "камни": "Ледяной удар Шквал бури Порыв ветра"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "7",
+    "камни": "Вытягивающий удар Волна мороза Штормовая волна Морозная метка"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "9",
+    "камни": "Заряженный посох Мантра разрушения Длань Чаюлы"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "11",
+    "камни": "Раскалывающая длань Вихревой налёт"
+  },
+  {
+    "id": "Боевой_посох",
+    "name": "Боевой посох",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/GemcuttingNew/GemcuttingIconQuarterstaff.webp",
+    "category": "skill_gem",
+    "ранг": "13",
+    "камни": "Внезапный удар Грядущая буря"
+  },
+  {
+    "id": "3",
+    "name": "3",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "2"
+  },
+  {
+    "id": "6",
+    "name": "6",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "3"
+  },
+  {
+    "id": "10",
+    "name": "10",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "4"
+  },
+  {
+    "id": "14",
+    "name": "14",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "5"
+  },
+  {
+    "id": "18",
+    "name": "18",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "6"
+  },
+  {
+    "id": "22",
+    "name": "22",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "7"
+  },
+  {
+    "id": "26",
+    "name": "26",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "8"
+  },
+  {
+    "id": "31",
+    "name": "31",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "9"
+  },
+  {
+    "id": "36",
+    "name": "36",
+    "category": "skill_gem",
+    "socket_number": "3",
+    "skill_level": "10"
+  },
+  {
+    "id": "41",
+    "name": "41",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "11"
+  },
+  {
+    "id": "46",
+    "name": "46",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "12"
+  },
+  {
+    "id": "52",
+    "name": "52",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "13"
+  },
+  {
+    "id": "58",
+    "name": "58",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "14"
+  },
+  {
+    "id": "64",
+    "name": "64",
+    "category": "skill_gem",
+    "socket_number": "4",
+    "skill_level": "15"
+  },
+  {
+    "id": "66",
+    "name": "66",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "16"
+  },
+  {
+    "id": "72",
+    "name": "72",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "17"
+  },
+  {
+    "id": "78",
+    "name": "78",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "18"
+  },
+  {
+    "id": "84",
+    "name": "84",
+    "category": "skill_gem",
+    "socket_number": "",
+    "skill_level": "19"
+  },
+  {
+    "id": "90",
+    "name": "90",
+    "category": "skill_gem",
+    "socket_number": "5",
+    "skill_level": "20"
+  }
+]

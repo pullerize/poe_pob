@@ -1,0 +1,31 @@
+{
+  "name": "@pob-web/parser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "parse": "tsx src/index.ts",
+    "parse:gems": "tsx src/parsers/gems.ts",
+    "parse:items": "tsx src/parsers/items.ts",
+    "parse:passives": "tsx src/parsers/passives.ts",
+    "parse:all": "tsx src/parse-all.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "fs-extra": "^11.2.0",
+    "node-fetch": "^2.7.0",
+    "p-queue": "^8.0.1",
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "@prisma/client": "^5.22.0",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.10.0",
+    "prisma": "^5.22.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  }
+}

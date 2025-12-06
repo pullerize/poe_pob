@@ -1,0 +1,227 @@
+[
+  {
+    "id": "",
+    "name": "шёпота",
+    "category": "essences",
+    "properties": {
+      "name": "шёпота",
+      "уровень": "1",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (6–7)% шанс удвоить содержащиеся в них Сущности",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "плача",
+    "category": "essences",
+    "properties": {
+      "name": "плача",
+      "уровень": "45",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (8–9)% шанс удвоить содержащиеся в них Сущности",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "крика",
+    "category": "essences",
+    "properties": {
+      "name": "крика",
+      "уровень": "75",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (10–12)% шанс удвоить содержащиеся в них Сущности",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "оглушения",
+    "category": "essences",
+    "properties": {
+      "name": "оглушения",
+      "уровень": "83",
+      "pre/suf": "Суффикс",
+      "description": "Сундуки Кражи имеют (13–15)% шанс удвоить содержащиеся в них Сущности",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "суеверия",
+    "category": "essences",
+    "properties": {
+      "name": "суеверия",
+      "уровень": "1",
+      "pre/suf": "Суффикс",
+      "description": "3% шанс получить дополнительные Сущности при открытии сундука с наградой в Краже",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "суеверия",
+    "category": "essences",
+    "properties": {
+      "name": "суеверия",
+      "уровень": "50",
+      "pre/suf": "Суффикс",
+      "description": "4% шанс получить дополнительные Сущности при открытии сундука с наградой в Краже",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "суеверия",
+    "category": "essences",
+    "properties": {
+      "name": "суеверия",
+      "уровень": "70",
+      "pre/suf": "Суффикс",
+      "description": "(5–6)% шанс получить дополнительные Сущности при открытии сундука с наградой в Краже",
+      "weight": ""
+    }
+  },
+  {
+    "id": "______3____map_extra_content_weighting_1",
+    "name": "В области можно встретить дополнительных Сущностей: 3В областях могут встречаться Сущностиmap extra content weighting [1]",
+    "category": "essences",
+    "properties": {
+      "name": "В области можно встретить дополнительных Сущностей: 3В областях могут встречаться Сущностиmap extra content weighting [1]",
+      "require": "3x Сфера хаоса",
+      "itemclasses": "Карта",
+      "разблокировать": "Уровень 4"
+    }
+  },
+  {
+    "id": "",
+    "name": "{Завуалированный}{Завуалированная}{Завуалированное}{Завуалированные}{Завуалированные}{Завуалированные}",
+    "category": "essences",
+    "properties": {
+      "name": "{Завуалированный}{Завуалированная}{Завуалированное}{Завуалированные}{Завуалированные}{Завуалированные}",
+      "уровень": "1",
+      "domain": "MasterVeiled",
+      "pre/suf": "Префикс",
+      "description": "have veiled mod choices ever been revealed [0]unveiled mod level range percent override from essence [0]veiled mod X remaining rerolls [0]veiled mod seed [0,32767]veiled mod type [0]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "вуали",
+    "category": "essences",
+    "properties": {
+      "name": "вуали",
+      "уровень": "1",
+      "domain": "MasterVeiled",
+      "pre/suf": "Суффикс",
+      "description": "have veiled mod choices ever been revealed [0]unveiled mod level range percent override from essence [0]veiled mod X remaining rerolls [0]veiled mod seed [0,32767]veiled mod type [0]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "оглушения",
+    "category": "essences",
+    "properties": {
+      "name": "оглушения",
+      "уровень": "5",
+      "domain": "Sentinel",
+      "pre/suf": "Суффикс",
+      "description": "(2.6–3)% шанс выпадения Сущностей с усиленных враговlocal sentinel drone difficulty + [2]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "оглушения",
+    "category": "essences",
+    "properties": {
+      "name": "оглушения",
+      "уровень": "45",
+      "domain": "Sentinel",
+      "pre/suf": "Суффикс",
+      "description": "(3.1–3.5)% шанс выпадения Сущностей с усиленных враговlocal sentinel drone difficulty + [4]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "оглушения",
+    "category": "essences",
+    "properties": {
+      "name": "оглушения",
+      "уровень": "60",
+      "domain": "Sentinel",
+      "pre/suf": "Суффикс",
+      "description": "(3.6–5)% шанс выпадения Сущностей с усиленных враговlocal sentinel drone difficulty + [6]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "__",
+    "name": "о коллективном заточении",
+    "category": "essences",
+    "properties": {
+      "name": "о коллективном заточении",
+      "уровень": "1",
+      "domain": "MemoryLines",
+      "pre/suf": "Суффикс",
+      "description": "В области можно встретить дополнительные сущностиСущности содержат несколько редких монстров с сущностямиmemory line type hash [-11718]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "__",
+    "name": "о кристальных тюрьмах",
+    "category": "essences",
+    "properties": {
+      "name": "о кристальных тюрьмах",
+      "уровень": "1",
+      "domain": "MemoryLines",
+      "pre/suf": "Суффикс",
+      "description": "В областях можно найти дополнительные СущностиВ Сущностях пленены бродячие изгнанникиmemory line type hash [23679]",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "сущности",
+    "category": "essences",
+    "properties": {
+      "name": "сущности",
+      "уровень": "1",
+      "domain": "Tower",
+      "pre/suf": "Суффикс",
+      "description": "На ваших картах с увеличенным на (50–100)% шансом можно встретить сущности",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "{Кристаллизованный}{Кристаллизованная}{Кристаллизованное}{Кристаллизованные}{Кристаллизованные}{Кристаллизованные}",
+    "category": "essences",
+    "properties": {
+      "name": "{Кристаллизованный}{Кристаллизованная}{Кристаллизованное}{Кристаллизованные}{Кристаллизованные}{Кристаллизованные}",
+      "уровень": "1",
+      "domain": "Tower",
+      "pre/suf": "Префикс",
+      "description": "На ваших картах можно встретить дополнительную Сущность% увеличение количества путевых камней, находимых на ваших картах",
+      "weight": ""
+    }
+  },
+  {
+    "id": "",
+    "name": "кристаллов",
+    "category": "essences",
+    "properties": {
+      "name": "кристаллов",
+      "уровень": "1",
+      "domain": "Tower",
+      "pre/suf": "Суффикс",
+      "description": "В областях с [PowerfulMapBoss|боссами карт] можно встретить дополнительную сущность",
+      "weight": ""
+    }
+  }
+]

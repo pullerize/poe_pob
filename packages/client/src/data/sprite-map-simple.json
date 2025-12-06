@@ -1,0 +1,9082 @@
+{
+  "Undead": {
+    "normal": {
+      "file": "monster-categories_36_36_BC7.png",
+      "x": 72,
+      "y": 36,
+      "width": 36,
+      "height": 36
+    }
+  },
+  "Eldritch": {
+    "normal": {
+      "file": "monster-categories_36_36_BC7.png",
+      "x": 72,
+      "y": 0,
+      "width": 36,
+      "height": 36
+    }
+  },
+  "Humanoid": {
+    "normal": {
+      "file": "monster-categories_36_36_BC7.png",
+      "x": 36,
+      "y": 0,
+      "width": 36,
+      "height": 36
+    }
+  },
+  "Demon": {
+    "normal": {
+      "file": "monster-categories_36_36_BC7.png",
+      "x": 36,
+      "y": 36,
+      "width": 36,
+      "height": 36
+    }
+  },
+  "Construct": {
+    "normal": {
+      "file": "monster-categories_36_36_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 36,
+      "height": 36
+    }
+  },
+  "Beast": {
+    "normal": {
+      "file": "monster-categories_36_36_BC7.png",
+      "x": 0,
+      "y": 36,
+      "width": 36,
+      "height": 36
+    }
+  },
+  "EternalEmpireBlank": {
+    "normal": {
+      "file": "legion_64_64_BC1.png",
+      "x": 64,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "DevotionNode": {
+    "normal": {
+      "file": "legion_64_64_BC1.png",
+      "x": 0,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AbyssJewelNode": {
+    "normal": {
+      "file": "legion_64_64_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "VaalDefensive": {
+    "normal": {
+      "file": "legion_64_64_BC1.png",
+      "x": 64,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "VaalOffensive": {
+    "normal": {
+      "file": "legion_64_64_BC1.png",
+      "x": 128,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "WitchunterNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "lightningstr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "MinionElementalResistancesNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ChannellingAttacksNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "MinionChaosResistanceNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "PhysicalDamageChaosNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AcolyteOfChayulaNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "clustersLinknode2": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "manastr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "HeraldBuffEffectNode2": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "LightningDamagenode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "NodeDualWieldingDamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "CorpseDamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damagedualwield": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "GreenAttackSmallPassive": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "SpellSuppresionNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "axedmgspeed": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "2handeddamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "plusdexterity": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "InfernalistNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "InstillationsNode1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "lightningint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArchonCold": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "spellcritical": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ColdDamagenode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "life1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "projectilespeed": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "blankStr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArchonFire": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "SkillPoint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "MineAreaOfEffectNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "CursemitigationclusterNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "totemandbrandlife": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ChaosDamagenode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ReducedSkillEffectDurationNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ColdResistNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "LightningResistNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "RangedTotemDamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "CharmNode1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "trapsmax": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "accuracydex": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "criticalstrikechance": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "TemporalistNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "FireResistNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "attackspeedbow": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damagespells": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "trapdamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "increasedrunspeeddex": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "energyshield": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "mana": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "flaskstr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriSacredRabbit": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "TitanNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArmourAndEnergyShieldNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ExplosiveGrenade": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriWildBear": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArmourAndEvasionNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriPrimalOwl": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "GemlingNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "Rage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "LichNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriVividWolf": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "EvasionNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "plusintelligence": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "MarkNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "knockback": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "auraareaofeffect": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "StormweaverNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "FireDamagenode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ManaLeechThemedNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "SpearsNode1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriVividCat": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "castspeed": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriWildBoar": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "icongroundslam": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "flaskint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "EvasionandEnergyShieldNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "DeadeyeNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "lifepercentage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "criticalstrikechance2": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "manaregeneration": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ElementalDamagenode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "elementaldamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "onehanddamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "BloodMageNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "Remnant": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriWildOx": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "CompanionsNode1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "MeleeAoENode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "miniondamageBlue": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "BannerResourceAreaNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriPrimalMonkey": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriPrimalSnake": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AmazonNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "stunstr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "PrimalistNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "IncreasedProjectileSpeedNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "InvokerNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "WitchBoneStorm": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damagestaff": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "chargeint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "firedamagestr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriVividStag": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "flaskdex": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "IncreasedElementalDamageAttackCasteSpeed": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArchonGeneric": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 640,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damagesword": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "blankDex": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "tempint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "CurseEffectNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "firedamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "TacticianNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "areaofeffect": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "criticaldaggerint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "avoidchilling": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "stun2h": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "macedmg": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "colddamage": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "auraeffect": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "minionlife": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "chargestr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "plusstrength": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damage_blue": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "PhysicalDamageNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 128,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArmourBreak1BuffIcon": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "LifeRecoupNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "fireresist": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AreaDmgNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "damageaxe": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 576,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "accuracystr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "shieldblock": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ThornsNode1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "firedamageint": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 704,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "chargedex": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 448,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "MinionsandManaNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 512,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "evade": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "dmgreduction": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 640,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "EnergyShieldNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "WarCryEffect": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "blankInt": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "plusattribute": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "PhysicalDamageOverTimeNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 320,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "WarbringerNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 192,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "PathfinderNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 384,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 384,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AzmeriSacredFox": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 768,
+      "y": 192,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArchonLightning": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 320,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 640,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ShieldNodeOffensive": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 256,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "attackspeed": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 768,
+      "y": 512,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 448,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "blockstr": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 64,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 192,
+      "y": 128,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AbyssalLichNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 256,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 64,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "coldresist": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 128,
+      "y": 576,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 0,
+      "y": 448,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "BucklerNode1": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 0,
+      "y": 64,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 704,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "SmithofKitavaNode": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 576,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 320,
+      "y": 256,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "ArmourBreak2BuffIcon": {
+    "disabled": {
+      "file": "skills-disabled_64_64_BC1.png",
+      "x": 704,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    },
+    "normal": {
+      "file": "skills_64_64_BC1.png",
+      "x": 512,
+      "y": 384,
+      "width": 64,
+      "height": 64
+    }
+  },
+  "AscendancyMiddle": {
+    "normal": {
+      "file": "group-background_92_92_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 92,
+      "height": 92
+    }
+  },
+  "PSSkillFrameHighlighted": {
+    "normal": {
+      "file": "group-background_104_104_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 104
+    }
+  },
+  "PSSkillFrame": {
+    "normal": {
+      "file": "group-background_104_104_BC7.png",
+      "x": 0,
+      "y": 104,
+      "width": 104,
+      "height": 104
+    }
+  },
+  "PSSkillFrameActive": {
+    "normal": {
+      "file": "group-background_104_104_BC7.png",
+      "x": 104,
+      "y": 0,
+      "width": 104,
+      "height": 104
+    }
+  },
+  "Greed": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 324,
+      "y": 0,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Paranoia": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 216,
+      "y": 0,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Envy": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 216,
+      "y": 108,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Fear": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 324,
+      "y": 108,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Guilt": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 0,
+      "y": 108,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Suffering": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 108,
+      "y": 0,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Disgust": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 108,
+      "y": 216,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Despair": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 108,
+      "y": 108,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Isolation": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 0,
+      "y": 216,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "Ire": {
+    "normal": {
+      "file": "oils_108_108_RGBA.png",
+      "x": 0,
+      "y": 0,
+      "width": 108,
+      "height": 108
+    }
+  },
+  "FlaskNotableFlasksLastLonger": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "EternalYouth": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 640,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterDamageMonsterMissingFocus": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianProjectileBuildsPin": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonGainPhysicalDamageWeaponsAccuracy": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianGainStunThresholdArmour": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingLevelAllSkillGems": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingHighestAttributeSatisfiesGemRequirements": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "HollowPalmTechniqueKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerBlockChance": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaBreachFlameDoubles": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonExcessChancetoHitConvertedtoCritHitChance": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichManaRegenBasedOnMaxLife": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriSacredFoxNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "IncreasedPhysicalDamage": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaDarknessProtectsLonger": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageLeaveBloodOrbs": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "finesse": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingBuffSkillsReserveLessSpirit": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistPlusOneRingSlot": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithofKitavaTriggerFireSpellsMeleeWeapon": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaExtraChaosDamagePerDarkness": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterArmourEvasionConvertedSpellAegis": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistFasterRecoup": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "FireSpellsBecomeChaosSpellsKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistGrantsTemporalRiftSkill": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderBrewConcoctionLightning": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderMoreMovemenSpeedUsingSkills": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerWarcryExplodesCorpses": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ImprovedElementalStorm": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingMaxElementalResistanceSupportColour": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderAdditionalPoints": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeGrantsTwoAdditionalProjectiles": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodPhysicalDamageExtraGore": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeDealMoreProjectileDamageClose": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ElementalResistance2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeProjectileDamageChoose": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianMultipleBanners": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistIncreasedEffectOfJewellery": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageCurseInfiniteDuration": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneResoluteTechnique": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageGainLifeEnergyShield": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerEvasionGrantsPhysicalDamageReduction": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaUnravelling": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneUnwaveringStance": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Blood2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonDoubleEvasionfromGlovesBootsHelmsHalvedBodyArmour": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaExtraChaosDamage": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterMonsterHolyExplosion": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanMoreBodyArmour": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistDrainManaActivateCharms": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageLifeLoss": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalistInfernalHeat": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "executioner": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaFlameSelector": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterDrainMonsterFocus": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonConsumeFrenzyChargeGainElementalInstillation": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaFireResistAppliesToColdLightning": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneElementalEquilibrium": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderCanUseConcoctionSkillsMore": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichSpellsConsumePowerCharges": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterStrongerSpellAegis": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkHealthChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanMoreStunBuildupEnemies": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderEnemiesMultiplePoisons": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistSynchronisationofPain": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderEvasionDmgReducVsElementalDmg": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanSlamSkillsFistOfWar": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ChannellingAttacksNotable2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageHigherSpellBaseCritStrike": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistLifeLeechFromElementalOrChaos": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaBreachWalk": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichApplyAdditionalCurses": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderBrewConcoctionPoison": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ChillAddditionalTime": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PhysicalDamageOverTimeNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeDealMoreProjectileDamageFarAway": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Meleerange": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeMoreAccuracy": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "IncreasedMaximumLifeNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Annihilation": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerBreakEnemyArmour": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalistTransformIntoDemon1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MoltenFury": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalistConvertLifeToSpirit": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingLevelStrSkillGems": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerEnemyArmourBrokenBelowZero": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanSmallPassiveDoubled": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ArchonColdNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "FuryManifest": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus11": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneIronReflexes": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonIncreasedLifeRecoveryRatePerMissingLife": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "frostborn": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingSameSupportMultipleTimes": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ScorchTheEarth": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystonePainAttunement": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AllDamageCanChill": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "RemnantNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Harrier": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterCullingStrike": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonElementalDamageReductionperElementalInstillation": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ArchonLightningNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ArchonFireNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "flameborn": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "vaalpact": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus10": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerEnergyDoubled": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "newnewattackspeed": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AuraNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "NecromanticTalismanKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Warrior": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "bodysoul": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "legstrength": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "strongarm": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "stormborn": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianLessSpiritCostBuff": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GrantsElementalStorm": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BannerAreaNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerTotemsDefendedByAncestors": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AspectOfTheLynx": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriWildBearNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanYourHitsCrushEnemies": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "IncreasedChaosDamage": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaExtraChaosDamageRed": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerGrantsMeditate": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriWildOxNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerDamageTakenByTotems": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonRareUniqueBloodlusted": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneChaosInoculation": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonLifeFlasksRecoverManaViceVersa": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus9": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriSacredRabbitNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderBrewConcoctionBleed": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeTailwind": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "CharmNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriVividWolfNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "HeartstopperKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SpellMultiplyer2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichCursedEnemiesExplodeChaos": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ChainingProjectiles": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistGrantsTimeStopSkill": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalFamiliar": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerUnboundAvatar": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MovementSpeedandEvasion": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SpearsNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriVividCatNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriPrimalSnakeNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DancewithDeathKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriWildBoarNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderPoisonSpreadsNearbyEnemies": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerEncasedInJade": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ChaosDamage2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WarbringerCanBlockAllDamageShieldNotRaised": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ProjectilesNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GrantsArcaneSurge": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkManaChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaReplaceSpiritWithDarkness": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeFrenzyChargesHaveMoreEffect": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ashfrostandstorm": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaCanOnlyWearNormalRarityBodyArmour": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianTotems": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageSaguineTides": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriPrimalOwlNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistChanceSkillNoCooldownSkill": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistStabCorpse": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderFreezeImmunity": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Hearty": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerShockMagnitude": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeWindward": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus7": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaExtraChaosDamageBlue": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistGainMoreCastSpeed8Seconds": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "totemmax": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalistConvertLifeToMana": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ElementalManaLeechKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkStunChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderBrewConcoctionFire": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderIgniteImmunity": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "EvasionAndBlindNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkEnergyShieldChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageCritDamagePerLife": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Trap": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "StormweaverRemnant1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AbyssalLichBoneOffering": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BulwarkKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriPrimalMonkeyNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderShockImmunity": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaExtraChaosResistance": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerChillChanceBasedOnDamage": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BloodMageDamageLeechedLife": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianEvasionArmourHigher": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistNearbyEnemiesProjectilesSlowed": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistPlusOneMaxCharm": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "FlaskNotableCritStrikeRecharge": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkAccuracyChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "deepwisdom": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneConduit": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "steelspan": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "IncreasedManaCostNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "CrimsonAssaultKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "OasisKeystone2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ElementalDamagewithAttacks2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneEldritchBattery": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MultipleBeastCompanionsKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "CompanionsNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerCriticalStrikesIgnoreResistances": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianDeathFromAboveCommand": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderCannotBeSlowed": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SpellSupressionNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerEvasionEnergyShieldGrantsSpirit": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AbyssalLichBoneGraft": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "CursemitigationclusterNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderBrewConcoction": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmazonSpeedBloodlustedEnemy": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "HiredKiller2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeMarkEnemiesSpread": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AcolyteOfChayulaManaLeechInstant": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Poison": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BowDamage": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "BucklersNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "eagleeye": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "StunAvoidNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "CriticalStrikesNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GlancingBlows": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 128,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianPinnedEnemiesCannotAct": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SorceressInvocationSpellsKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MineManaReservationNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneBloodMagic": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Hunter": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichImprovedUnholyMight": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "StormweaverRemnant2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaImprovedFireResistAppliesToColdLightning": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichSpellCostESandMoreDMG": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneAvatarOfFire": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderBrewConcoctionCold": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PrimalistBloodBoils": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KeystoneWhispersOfDoom": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingSkillsAdditionalSupport": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingInherentBonusesFromAttributesDouble": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanSlamSkillsAftershock": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus5": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DeadeyeFrenzyChargesGeneration": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkStrengthChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus3": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanMoreMaxLife": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianAlliesGainAttack": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AzmeriVividStagNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterSpecPoints": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InvokerWildStrike": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AbyssalLichAbyssalApparition": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MonkElementalChakra": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 896,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 2048,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "icebite": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "MiracleMaker": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 512,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus8": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ArchonGenericNotable": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 384,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalistTransformIntoDemon2": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1408,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TacticianTotemAura": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PressurePoints": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 1920,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus6": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1792,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AllDamageCanShock": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaCreateMinionMeleeWeapon": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 128,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 512,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ResonanceKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 896,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "liferegentoenergyshield": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ThornsNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 0,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WitchunterRemovePercentageFullLifeEnemies": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 512,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaImbueMainHandWeapon": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 640,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "lifeleech": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GiantBloodKeystone": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1280,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus12": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PathfinderLifeFlasks": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichUnholyMight": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 2048,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemporalistGrantsReloadCooldownsSkill": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LethalAssault": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 128,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InfernalistConvertLifeToEnergyShield": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1152,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 2048,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingLevelIntSkillGems": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 384,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 768,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingLevelDexSkillGems": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1280,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TitanAdditionalInventory": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 256,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1792,
+      "y": 1536,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Storm Weaver": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1920,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1408,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "GemlingSkillGemQuality": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 0,
+      "y": 1152,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "LichLifeCannotChangeWhileES": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1536,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1536,
+      "y": 768,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "heroicspirit": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1280,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1664,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InstillationsNotable1": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1664,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1920,
+      "y": 1664,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ClawsOfTheMagpie": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 768,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 256,
+      "y": 1024,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SmithOfKitavaNormalArmourBonus4": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 640,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1408,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ImprovedArcaneSurge": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 896,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1024,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "ShockAddditionalTime": {
+    "normal": {
+      "file": "skills_128_128_BC1.png",
+      "x": 1024,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    },
+    "disabled": {
+      "file": "skills-disabled_128_128_BC1.png",
+      "x": 1152,
+      "y": 1792,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SupremeEgo": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 256,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "VaalNotableDefensive": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 128,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DivineFlesh": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 256,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "EternalEmpireDefensiveNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 768,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "CorruptedDefences": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 384,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SharpandBrittle": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 0,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KalguuranDexKeystone": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 384,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KalguuranStrKeystone": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 256,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TranscendenceKeystone": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 384,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KurgasAmbition": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 256,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SupremeProdigy": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 128,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "WindDancer": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 0,
+      "y": 640,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "VaalNotableOffensive": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 768,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "EternalEmpireOffensiveNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 640,
+      "y": 512,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TemperedByWar": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AbyssStrNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 640,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KalguuranStrNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 384,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AbyssIntNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 512,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "DevotionNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 640,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "InnerConviction": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 256,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SupremeDecadence": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 768,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AbyssDexNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 768,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "StrengthOfBlood": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 128,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "OasisKeystone": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 256,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "FocusedRage": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 512,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "PowerOfPurpose": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 512,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SupremeGrandstand": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 0,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KulemaksSovereignty": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 640,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "UlamansVision": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 0,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "AmanamusDefiance": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 768,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "SoulTetherKeystone": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 512,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KalguuranDexNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 0,
+      "y": 384,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TecrodsBrutality": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 128,
+      "y": 256,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KalguuranIntKeystone": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 384,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "KalguuranIntNotable": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 384,
+      "y": 128,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "TheBlindMonk": {
+    "normal": {
+      "file": "legion_128_128_BC1.png",
+      "x": 128,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    }
+  },
+  "Sapphire": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Undying Hate": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 304,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Megalomaniac": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 608,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Heart of the Well": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 152,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Diamond": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 456,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Time-Lost Emerald": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 456,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Emerald": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 152,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Time-Lost Diamond": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 456,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Timeless Jewel": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 456,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Time-Lost Sapphire": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 608,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "The Adorned": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 456,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Time-Lost Ruby": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 0,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Heroic Tragedy": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 304,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Against the Darkness": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 456,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Ruby": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 304,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Controlled Metamorphosis": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 152,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "Prism of Belief": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 0,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "From Nothing": {
+    "normal": {
+      "file": "jewel-sockets_152_156_BC7.png",
+      "x": 608,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "abysslichpassiveskillscreenjewelsocketcanallocate": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "abysslichpassiveskillscreenjewelsocketnormal": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 456,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "abysslichpassiveskillscreenjewelsocketactive": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 152,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "NotableFrameAllocated": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 304,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "lichpassiveskillscreenjewelsocketcanallocate": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 456,
+      "y": 0,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "JewelFrameAllocated": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 304,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "lichpassiveskillscreenjewelsocketnormal": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 152,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "NotableFrameCanAllocate": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 304,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "JewelFrameCanAllocate": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 0,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "NotableFrameUnallocated": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 152,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "lichpassiveskillscreenjewelsocketactive": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 0,
+      "y": 156,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "JewelFrameUnallocated": {
+    "normal": {
+      "file": "group-background_152_156_BC7.png",
+      "x": 456,
+      "y": 312,
+      "width": 152,
+      "height": 156
+    }
+  },
+  "AscendancyFrameSmallAllocated": {
+    "normal": {
+      "file": "group-background_160_164_BC7.png",
+      "x": 160,
+      "y": 0,
+      "width": 160,
+      "height": 164
+    }
+  },
+  "AscendancyFrameSmallNormal": {
+    "normal": {
+      "file": "group-background_160_164_BC7.png",
+      "x": 0,
+      "y": 164,
+      "width": 160,
+      "height": 164
+    }
+  },
+  "AscendancyFrameSmallCanAllocate": {
+    "normal": {
+      "file": "group-background_160_164_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 160,
+      "height": 164
+    }
+  },
+  "MasteryBlank": {
+    "normal": {
+      "file": "skills_172_172_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 172,
+      "height": 172
+    },
+    "disabled": {
+      "file": "skills-disabled_172_172_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 172,
+      "height": 172
+    }
+  },
+  "Fireblood": {
+    "disabled": {
+      "file": "skills-disabled_176_176_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 176,
+      "height": 176
+    },
+    "normal": {
+      "file": "skills_176_176_BC1.png",
+      "x": 0,
+      "y": 0,
+      "width": 176,
+      "height": 176
+    }
+  },
+  "AscendancyFrameLargeAllocated": {
+    "normal": {
+      "file": "group-background_208_208_BC7.png",
+      "x": 208,
+      "y": 0,
+      "width": 208,
+      "height": 208
+    }
+  },
+  "AscendancyFrameLargeCanAllocate": {
+    "normal": {
+      "file": "group-background_208_208_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 208,
+      "height": 208
+    }
+  },
+  "AscendancyFrameLargeNormal": {
+    "normal": {
+      "file": "group-background_208_208_BC7.png",
+      "x": 0,
+      "y": 208,
+      "width": 208,
+      "height": 208
+    }
+  },
+  "KeystoneFrameUnallocated": {
+    "normal": {
+      "file": "group-background_220_224_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 220,
+      "height": 224
+    }
+  },
+  "KeystoneFrameAllocated": {
+    "normal": {
+      "file": "group-background_220_224_BC7.png",
+      "x": 220,
+      "y": 0,
+      "width": 220,
+      "height": 224
+    }
+  },
+  "KeystoneFrameCanAllocate": {
+    "normal": {
+      "file": "group-background_220_224_BC7.png",
+      "x": 0,
+      "y": 224,
+      "width": 220,
+      "height": 224
+    }
+  },
+  "PSGroupBackground1": {
+    "normal": {
+      "file": "group-background_360_360_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 360
+    }
+  },
+  "PSGroupBackgroundSmallBlank": {
+    "normal": {
+      "file": "group-background_360_360_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 360
+    }
+  },
+  "PSGroupBackground2": {
+    "normal": {
+      "file": "group-background_468_468_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 468,
+      "height": 468
+    }
+  },
+  "PSGroupBackgroundMediumBlank": {
+    "normal": {
+      "file": "group-background_468_468_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 468,
+      "height": 468
+    }
+  },
+  "PSGroupBackground3": {
+    "normal": {
+      "file": "group-background_740_376_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 740,
+      "height": 376
+    }
+  },
+  "PSGroupBackgroundLargeBlank": {
+    "normal": {
+      "file": "group-background_740_376_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 740,
+      "height": 376
+    }
+  },
+  "PSStartNodeBackgroundInactive": {
+    "normal": {
+      "file": "group-background_528_528_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 528,
+      "height": 528
+    }
+  },
+  "passiveskillscreenmarakethjewelcircle2": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 1692,
+      "y": 0,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreeneternalempirejewelcircle2": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 1692,
+      "y": 564,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenkaruijewelcircle1": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 1692,
+      "y": 1128,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenvaaljewelcircle1": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 1128,
+      "y": 1128,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenkalguuranjewelcircle1": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 564,
+      "y": 1128,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreeneternalempirejewelcircle1": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 0,
+      "y": 1128,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenkalguuranjewelcircle2": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 1128,
+      "y": 564,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreentemplarjewelcircle2": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 564,
+      "y": 0,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenvaaljewelcircle2": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenkaruijewelcircle2": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 0,
+      "y": 564,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreenmarakethjewelcircle1": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 564,
+      "y": 564,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "passiveskillscreentemplarjewelcircle1": {
+    "normal": {
+      "file": "legion_564_564_BC7.png",
+      "x": 1128,
+      "y": 0,
+      "width": 564,
+      "height": 564
+    }
+  },
+  "MasteryLinkPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 5376,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryLifePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryEnergyPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 5376,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBlockPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 5376,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryEvasionAndEnergyShieldPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryCriticalsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 5376,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryFlaskPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryArmourAndEvasionPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryInstillationsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryMacePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryDurationPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryManaPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryThornsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryChargesPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 4608,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryImpalePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryCasterPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryArmourAndEnergyShieldPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryFirePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasterySwordPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryAxePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryAttackPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryPhysicalPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryMinionOffencePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBowPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBrandPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryEvasionPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryArmourPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryElementalPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryTotemPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryStunPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryShieldPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasterySpearsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBannerPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryFortifyPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 4656,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryMinionDefencePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 3840,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBucklersPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryReservationPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryAttributesPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryCharmsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryDamageOverTimePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 3072,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryDualWieldPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryResistancesAndAilmentProtectionPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryCompanionsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryCursePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasterySpellSuppressionPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 5432,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryStaffPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBlindPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryPoisonPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryWarcryPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryLightningPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryTwoHandsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryChaosPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 2328,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryBleedingPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 1536,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryTrapsPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 0,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryMarkPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 0,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryLeechPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 1552,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryProjectilePattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryColdPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 776,
+      "y": 768,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryAccuracyPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3880,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "MasteryRecoveryPattern": {
+    "normal": {
+      "file": "mastery-active-effect_776_768_BC7.png",
+      "x": 3104,
+      "y": 2304,
+      "width": 776,
+      "height": 768
+    }
+  },
+  "Background2": {
+    "normal": {
+      "file": "background_1024_1024_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "abysspassiveskillscreenjewelcircle1": {
+    "normal": {
+      "file": "legion_1024_1024_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "CurvesNormal": {
+    "normal": {
+      "file": "lines_1436_1436_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 1436,
+      "height": 1436
+    }
+  },
+  "CurvesIntermediate": {
+    "normal": {
+      "file": "lines_1436_1436_BC7.png",
+      "x": 1436,
+      "y": 0,
+      "width": 1436,
+      "height": 1436
+    }
+  },
+  "CurvesActive": {
+    "normal": {
+      "file": "lines_1436_1436_BC7.png",
+      "x": 0,
+      "y": 1436,
+      "width": 1436,
+      "height": 1436
+    }
+  },
+  "ClassesSmith of Kitava": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesAcolyte of Chayula": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 7500,
+      "y": 6000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesStormweaver": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 3000,
+      "y": 1500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesMonk": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 7500,
+      "y": 0,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesChronomancer": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 1500,
+      "y": 1500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesMercenary": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 7500,
+      "y": 1500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesDeadeye": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 4500,
+      "y": 0,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesTitan": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 6000,
+      "y": 6000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesAmazon": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 4500,
+      "y": 6000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesWarbringer": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 1500,
+      "y": 3000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesWitch": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 6000,
+      "y": 3000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesRanger": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 1500,
+      "y": 6000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesHuntress": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 6000,
+      "y": 0,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesInvoker": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 1500,
+      "y": 0,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesInfernalist": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 4500,
+      "y": 3000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesWarrior": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 7500,
+      "y": 4500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesLich": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 3000,
+      "y": 0,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesMarauder": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 3000,
+      "y": 6000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesWitchhunter": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 3000,
+      "y": 4500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesGemling Legionnaire": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 1500,
+      "y": 4500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesDuelist": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 0,
+      "y": 3000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesAbyssal Lich": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 6000,
+      "y": 1500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesPathfinder": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 4500,
+      "y": 4500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesRitualist": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 6000,
+      "y": 4500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesTactician": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 0,
+      "y": 6000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesBlood Mage": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 3000,
+      "y": 3000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesSorceress": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 4500,
+      "y": 1500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesShadow": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 0,
+      "y": 1500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesDruid": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 7500,
+      "y": 3000,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "ClassesTemplar": {
+    "normal": {
+      "file": "ascendancy-background_1500_1500_BC7.png",
+      "x": 0,
+      "y": 4500,
+      "width": 1500,
+      "height": 1500
+    }
+  },
+  "BGTree": {
+    "normal": {
+      "file": "ascendancy-background_4000_4000_BC7.png",
+      "x": 0,
+      "y": 0,
+      "width": 4000,
+      "height": 4000
+    }
+  },
+  "BGTreeActive": {
+    "normal": {
+      "file": "ascendancy-background_4000_4000_BC7.png",
+      "x": 4000,
+      "y": 0,
+      "width": 4000,
+      "height": 4000
+    }
+  }
+}

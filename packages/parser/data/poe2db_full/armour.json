@@ -1,0 +1,12 @@
+[
+  {
+    "id": "",
+    "name": "Копья",
+    "category": "bucklers",
+    "properties": {
+      "name": "Копья",
+      "off_hand": "Баклеры",
+      "melee_skills": "Удар копьём, Бросок копья"
+    }
+  }
+]

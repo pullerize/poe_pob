@@ -1,0 +1,138 @@
+// Prisma schema for parser package (SQLite for local development)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./poe2_data.db"
+}
+
+// POE2 Game Data - for AI build generation
+
+model SkillGem {
+  id           String   @id
+  name         String
+  nameRu       String
+  type         String   // skill | support
+  tags         String   // JSON array stored as string
+  damageTypes  String   // JSON array stored as string
+  requiredLevel Int     @default(1)
+  requiredStr  Int?
+  requiredDex  Int?
+  requiredInt  Int?
+  spirit       Int?
+  description  String?
+  stats        String   // JSON array stored as string
+  qualityStats String?  // JSON quality bonus stats
+  levels       String?  // JSON level progression data
+  iconUrl      String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model BaseItem {
+  id           String   @id
+  name         String
+  nameRu       String
+  type         String   // weapon, armour, accessory, flask, jewel, charm
+  subType      String   // sword, axe, body, helmet, etc.
+  requiredLevel Int     @default(1)
+  requiredStr  Int?
+  requiredDex  Int?
+  requiredInt  Int?
+  implicitMods String   // JSON array stored as string
+  properties   String   // JSON array stored as string
+  iconUrl      String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model UniqueItem {
+  id           String   @id
+  name         String
+  nameRu       String
+  type         String
+  subType      String
+  baseName     String
+  baseId       String
+  requiredLevel Int     @default(1)
+  requiredStr  Int?
+  requiredDex  Int?
+  requiredInt  Int?
+  implicitMods String   // JSON array stored as string
+  explicitMods String   // JSON array stored as string
+  flavourText  String?
+  dropSource   String?
+  iconUrl      String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ItemModifier {
+  id           String   @id
+  name         String
+  type         String   // prefix, suffix, implicit, enchant, corrupted
+  tier         Int      @default(1)
+  requiredLevel Int     @default(1)
+  stats        String   // JSON array stored as string
+  weight       Int      @default(1000)
+  tags         String   // JSON array stored as string
+  applicableTo String   // JSON array stored as string
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model PassiveNode {
+  id             String   @id
+  name           String
+  type           String   // normal, notable, keystone, mastery, ascendancy
+  stats          String   // JSON array stored as string
+  positionX      Float    @default(0)
+  positionY      Float    @default(0)
+  connections    String   // JSON array stored as string
+  ascendancyClass String?
+  iconUrl        String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model CharacterClass {
+  id           String   @id
+  name         String
+  nameRu       String
+  baseStr      Int      @default(0)
+  baseDex      Int      @default(0)
+  baseInt      Int      @default(0)
+  startingNode String?
+  ascendancies String   // JSON array stored as string
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Ascendancy {
+  id          String   @id
+  name        String
+  nameRu      String
+  classId     String   // parent class ID
+  nodes       String   // JSON array stored as string
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+// Metadata about the parsed data
+model GameDataMeta {
+  id           String   @id @default("current")
+  version      String
+  lastUpdated  DateTime @default(now())
+  skillGems    Int      @default(0)
+  supportGems  Int      @default(0)
+  baseItems    Int      @default(0)
+  uniqueItems  Int      @default(0)
+  modifiers    Int      @default(0)
+  passiveNodes Int      @default(0)
+  classes      Int      @default(0)
+  ascendancies Int      @default(0)
+}

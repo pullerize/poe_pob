@@ -1,0 +1,54 @@
+{
+  "name": "@pob-web/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Path of Building 2 Core - Calculation engine",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./mod": {
+      "import": "./dist/mod/index.js",
+      "types": "./dist/mod/index.d.ts"
+    },
+    "./tree": {
+      "import": "./dist/tree/index.js",
+      "types": "./dist/tree/index.d.ts"
+    },
+    "./calc": {
+      "import": "./dist/calc/index.js",
+      "types": "./dist/calc/index.d.ts"
+    },
+    "./item": {
+      "import": "./dist/item/index.js",
+      "types": "./dist/item/index.d.ts"
+    },
+    "./data": {
+      "import": "./dist/data/index.js",
+      "types": "./dist/data/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0"
+  },
+  "dependencies": {
+    "pako": "^2.1.0"
+  }
+}

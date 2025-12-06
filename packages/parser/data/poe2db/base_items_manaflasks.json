@@ -1,0 +1,26 @@
+{
+  "category": "ManaFlasks",
+  "baseItems": [],
+  "modifiers": {
+    "prefixes": [
+      {
+        "tier": "ID",
+        "effect": "life_flasks41"
+      },
+      {
+        "tier": "Icon",
+        "effect": "Art/2DArt/SkillIcons/passives/flaskint.png"
+      },
+      {
+        "tier": "PassiveSkillsHash",
+        "effect": "1973"
+      },
+      {
+        "tier": "Tags",
+        "effect": "isKeystone: false isNotable: false isAscendancyStart: false isMultipleChoice: false isMultipleChoiceOption: false isBlighted: false isJewelSocket: false isMastery: false isProxy: false isUsed: true isRoyale: false"
+      }
+    ],
+    "suffixes": [],
+    "implicits": []
+  }
+}
